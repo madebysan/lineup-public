@@ -1,0 +1,105 @@
+{
+  "name": "Hannibal Buress",
+  "slug": "hannibal-buress",
+  "primary_category": "standup",
+  "mood_tags": [
+    "witty",
+    "charming",
+    "rewatchable",
+    "absurd",
+    "raw",
+    "smart",
+    "silly"
+  ],
+  "persona": [
+    "deadpan",
+    "absurd",
+    "charming",
+    "intellectual"
+  ],
+  "delivery": [
+    "deadpan",
+    "conversational",
+    "riff-heavy",
+    "measured"
+  ],
+  "edge": "mainstream-edgy",
+  "first_year": 2011,
+  "last_year": 2020,
+  "active_years_label": "2009–present",
+  "style_description": "Hannibal Buress delivers deadpan, conversational stand-up with a self-deprecating and charmingly neurotic persona. His material often revolves around everyday observations, personal anecdotes, and absurd logic, delivered with a slow-burn style that rewards attentive listening. He maintains a laid-back, cool stage presence, weaving sly riffs and witty commentary on race, relationships, and current events.",
+  "topics": [
+    "touring, writing for SNL and being a working comedian",
+    "absurd encounters with cops, bureaucracy and rules",
+    "race and being a Black man navigating authority",
+    "dating, rejection and weird interactions",
+    "minor everyday annoyances dissected at length"
+  ],
+  "similar": [
+    {
+      "name": "Tig Notaro",
+      "slug": "tig-notaro",
+      "shared_mood_tags": [
+        "absurd",
+        "charming",
+        "deadpan",
+        "conversational",
+        "measured",
+        "bit-driven"
+      ],
+      "score": 0.619
+    },
+    {
+      "name": "Nate Bargatze",
+      "slug": "nate-bargatze",
+      "shared_mood_tags": [
+        "charming",
+        "deadpan",
+        "conversational",
+        "measured",
+        "bit-driven",
+        "long-form storytelling"
+      ],
+      "score": 0.575
+    },
+    {
+      "name": "Eddie Izzard",
+      "slug": "eddie-izzard",
+      "shared_mood_tags": [
+        "absurd",
+        "charming",
+        "intellectual",
+        "conversational",
+        "riff-heavy",
+        "bit-driven"
+      ],
+      "score": 0.561
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "rant / escalation",
+      "story",
+      "act-out / character voice",
+      "observational",
+      "whimsical hypothetical",
+      "misdirection"
+    ],
+    "act_out_density": "moderate",
+    "callback_use": "moderate",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "moderate"
+  },
+  "videos": [
+    {
+      "key": "Zy2PNTE2td4",
+      "name": "Hannibal Buress: Live from Chicago - Full Special",
+      "kind": "clip"
+    },
+    {
+      "key": "AzcvtW3zj7I",
+      "name": "Hannibal Buress: Animal Furnace - Full Special",
+      "kind": "clip"
+    }
+  ]
+}

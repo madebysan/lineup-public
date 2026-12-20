@@ -1,0 +1,168 @@
+{
+  "name": "Jim Gaffigan",
+  "slug": "jim-gaffigan",
+  "primary_category": "standup",
+  "mood_tags": [
+    "lighthearted",
+    "charming",
+    "witty",
+    "feel-good",
+    "rewatchable",
+    "warm",
+    "dark humor",
+    "edgy"
+  ],
+  "persona": [
+    "self-deprecating",
+    "lovable",
+    "charming"
+  ],
+  "delivery": [
+    "conversational",
+    "measured",
+    "story-driven"
+  ],
+  "edge": "clean",
+  "first_year": 2009,
+  "last_year": 2024,
+  "active_years_label": "1999–present",
+  "style_description": "Jim Gaffigan is a master of clean, observational comedy, finding hilarious absurdity in everyday topics like food, laziness, and fatherhood. His delightfully self-deprecating persona and signature inner-voice asides create a warm, conversational rhythm. While predominantly lighthearted and family-friendly, recent work shows a willingness to explore darker edges. His material is joke-dense and bit-driven, consistently earning him acclaim as one of the most reliable stand-ups in the business.",
+  "topics": [
+    "weight, appetite, food and bourbon and drinking",
+    "laziness and avoiding exercise",
+    "marriage and being out-of-his-league and a lazy husband",
+    "parenting five kids, travel and middle-class consumer life",
+    "pale appearance and being a clean comedian"
+  ],
+  "similar": [
+    {
+      "name": "Ellen DeGeneres",
+      "slug": "ellen-degeneres",
+      "shared_mood_tags": [
+        "clean",
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "measured"
+      ],
+      "score": 0.692
+    },
+    {
+      "name": "Nate Bargatze",
+      "slug": "nate-bargatze",
+      "shared_mood_tags": [
+        "clean",
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "measured"
+      ],
+      "score": 0.705
+    },
+    {
+      "name": "Jeff Foxworthy",
+      "slug": "jeff-foxworthy",
+      "shared_mood_tags": [
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "story-driven",
+        "bit-driven"
+      ],
+      "score": 0.674
+    },
+    {
+      "name": "Ryan Hamilton",
+      "slug": "ryan-hamilton",
+      "shared_mood_tags": [
+        "clean",
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "measured"
+      ],
+      "score": 0.699
+    },
+    {
+      "name": "Michael McIntyre",
+      "slug": "michael-mcintyre",
+      "shared_mood_tags": [
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "bit-driven",
+        "joke-dense"
+      ],
+      "score": 0.647
+    },
+    {
+      "name": "Billy Gardell",
+      "slug": "billy-gardell",
+      "shared_mood_tags": [
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "measured",
+        "story-driven"
+      ],
+      "score": 0.766
+    },
+    {
+      "name": "Seth Meyers",
+      "slug": "seth-meyers",
+      "shared_mood_tags": [
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "story-driven",
+        "bit-driven"
+      ],
+      "score": 0.634
+    },
+    {
+      "name": "Dusty Slay",
+      "slug": "dusty-slay",
+      "shared_mood_tags": [
+        "clean",
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "measured"
+      ],
+      "score": 0.692
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "observational",
+      "self-deprecation",
+      "act-out / character voice",
+      "misdirection",
+      "rant / escalation"
+    ],
+    "act_out_density": "high",
+    "callback_use": "moderate",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "low"
+  },
+  "videos": [
+    {
+      "key": "1hyn_iw1N5c",
+      "name": "Jim Gaffigan: The Skinny — Childfree Adults",
+      "kind": "clip"
+    },
+    {
+      "key": "55RrllLhxK0",
+      "name": "Jim Gaffigan: The Skinny — Reactions to Weight Loss",
+      "kind": "clip"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "name": "D.L. Hughley",
+  "slug": "d-l-hughley",
+  "primary_category": "standup",
+  "mood_tags": [
+    "warm",
+    "charming",
+    "rewatchable"
+  ],
+  "persona": [
+    "confrontational",
+    "political",
+    "vulgar",
+    "abrasive"
+  ],
+  "delivery": [
+    "high-energy",
+    "physical",
+    "ranting",
+    "story-driven"
+  ],
+  "edge": "taboo-heavy",
+  "first_year": 2000,
+  "last_year": 2000,
+  "active_years_label": "1991–present",
+  "style_description": "D.L. Hughley delivers high-energy, conversational stand-up that blends sharp social observation with a charming, self-deprecating persona. His set in The Original Kings of Comedy is a mix of relatable anecdotes and pointed commentary on race and relationships, delivered with a charismatic, crowd-pleasing flair. The R-rated material is playful yet punchy, creating a warm and rowdy atmosphere.",
+  "topics": [
+    "race and racial double standards",
+    "2008 presidential candidates and Obama",
+    "immigration and a Mexican 'wall'",
+    "use of the n-word and political correctness",
+    "celebrity scandals",
+    "Hurricane Katrina and class",
+    "marriage, sex, and men vs women",
+    "erectile-dysfunction drugs",
+    "extended audience crowd-work"
+  ],
+  "similar": [
+    {
+      "name": "Bill Hicks",
+      "slug": "bill-hicks",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "confrontational",
+        "political",
+        "vulgar",
+        "high-energy"
+      ],
+      "score": 0.656
+    },
+    {
+      "name": "Patrice O'Neal",
+      "slug": "patrice-o-neal",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "confrontational",
+        "vulgar",
+        "physical",
+        "story-driven"
+      ],
+      "score": 0.638
+    },
+    {
+      "name": "Paul Mooney",
+      "slug": "paul-mooney",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "confrontational",
+        "political",
+        "ranting",
+        "bit-driven"
+      ],
+      "score": 0.597
+    },
+    {
+      "name": "Jim Jefferies",
+      "slug": "jim-jefferies",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "confrontational",
+        "vulgar",
+        "ranting",
+        "story-driven"
+      ],
+      "score": 0.556
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "act-out / character voice",
+      "rant / escalation",
+      "observational",
+      "crowd-work",
+      "shock / taboo",
+      "story"
+    ],
+    "act_out_density": "very high",
+    "callback_use": "moderate",
+    "crowd_work_ratio": "high",
+    "profanity_rate": "very high"
+  },
+  "videos": [
+    {
+      "key": "JAa2gANm4KM",
+      "name": "The Original Kings of Comedy — The Original Kings of Comedy - Trailer",
+      "kind": "trailer"
+    },
+    {
+      "key": "AivvsAyad-M",
+      "name": "D.L. Hughley: Reset",
+      "kind": "clip"
+    }
+  ]
+}

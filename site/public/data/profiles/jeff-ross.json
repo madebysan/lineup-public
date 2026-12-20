@@ -1,0 +1,114 @@
+{
+  "name": "Jeff Ross",
+  "slug": "jeff-ross",
+  "primary_category": "standup",
+  "mood_tags": [
+    "dark humor",
+    "raw",
+    "unsettling",
+    "gritty",
+    "intense",
+    "bleak",
+    "unhinged",
+    "edgy"
+  ],
+  "persona": [
+    "confrontational",
+    "abrasive",
+    "charming"
+  ],
+  "delivery": [
+    "conversational",
+    "riff-heavy",
+    "fast"
+  ],
+  "edge": "mainstream-edgy",
+  "first_year": 2008,
+  "last_year": 2025,
+  "active_years_label": "1986–present",
+  "style_description": "Jeff Ross is the 'Roastmaster General,' delivering blistering insult comedy with a dark, unapologetic edge. His specials often see him roasting willing and unwilling participants, from celebrities to prison inmates, with a raw intensity that borders on confrontational. Expect rapid-fire jabs, taboo topics, and a chaotic energy that leaves no one unscathed. Not for the faint of heart, but cathartic for those who appreciate comedy without guardrails.",
+  "topics": [
+    "roasting an audience volunteer",
+    "insult riffs on appearance and jobs",
+    "mock-romantic love poems performed to a piano",
+    "playful gay-panic ribbing of a male audience member"
+  ],
+  "similar": [
+    {
+      "name": "Matt Rife",
+      "slug": "matt-rife",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "charming",
+        "confrontational",
+        "conversational",
+        "riff-heavy",
+        "bit-driven"
+      ],
+      "score": 0.589
+    },
+    {
+      "name": "Michelle Wolf",
+      "slug": "michelle-wolf",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "abrasive",
+        "confrontational",
+        "conversational",
+        "fast",
+        "riff-heavy"
+      ],
+      "score": 0.549
+    },
+    {
+      "name": "Big Jay Oakerson",
+      "slug": "big-jay-oakerson",
+      "shared_mood_tags": [
+        "abrasive",
+        "charming",
+        "confrontational",
+        "conversational",
+        "fast",
+        "riff-heavy"
+      ],
+      "score": 0.647
+    },
+    {
+      "name": "Michael Che",
+      "slug": "michael-che",
+      "shared_mood_tags": [
+        "charming",
+        "confrontational",
+        "conversational",
+        "fast",
+        "riff-heavy",
+        "bit-driven"
+      ],
+      "score": 0.504
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "crowd-work",
+      "one-liner",
+      "misdirection",
+      "rant / escalation"
+    ],
+    "act_out_density": "moderate",
+    "callback_use": "moderate",
+    "crowd_work_ratio": "high",
+    "profanity_rate": "moderate"
+  },
+  "videos": [
+    {
+      "key": "ZFqmR1KW0is",
+      "name": "Jeff Ross - No Offense - Larry the Toll booth operator",
+      "kind": "clip"
+    },
+    {
+      "key": "r-sagEnTXI4",
+      "name": "Why Would Anyone Want to Become a Police Officer Today? - Jeff Ross Roasts Cops",
+      "kind": "clip"
+    }
+  ]
+}

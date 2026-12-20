@@ -1,0 +1,121 @@
+{
+  "name": "Ramy Youssef",
+  "slug": "ramy-youssef",
+  "primary_category": "standup",
+  "mood_tags": [
+    "witty",
+    "charming",
+    "intimate",
+    "nostalgic",
+    "smart"
+  ],
+  "persona": [
+    "confessional",
+    "charming",
+    "political",
+    "intellectual",
+    "self-deprecating"
+  ],
+  "delivery": [
+    "conversational",
+    "story-driven",
+    "measured",
+    "riff-heavy"
+  ],
+  "edge": "mainstream-edgy",
+  "first_year": 2019,
+  "last_year": 2019,
+  "active_years_label": "2009–present",
+  "style_description": "Ramy Youssef delivers personal, conversational stand-up that combines cultural observations with heartfelt vulnerability. His comedy is intimate and charming, drawing on his Egyptian-American background to offer sharp yet warm reflections on identity, family, and modern life. The pacing is measured, and the tone is both smart and accessible, making his special feel like a candid conversation with a witty friend.",
+  "topics": [
+    "Muslim in post-9 and 11 America",
+    "faith, God, prayer, and the discipline of Islam",
+    "Israel-Palestine conflict",
+    "Trump Biden and American politics",
+    "immigrant father and family dynamics",
+    "sex, condoms, consent, and his own contradictions",
+    "Saudi wife and dating Jewish women",
+    "therapy and emotional avoidance",
+    "race and confronting his own prejudices"
+  ],
+  "similar": [
+    {
+      "name": "Beth Stelling",
+      "slug": "beth-stelling",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "charming",
+        "confessional",
+        "political",
+        "self-deprecating",
+        "conversational"
+      ],
+      "score": 0.667
+    },
+    {
+      "name": "John Mulaney",
+      "slug": "john-mulaney",
+      "shared_mood_tags": [
+        "charming",
+        "confessional",
+        "self-deprecating",
+        "riff-heavy",
+        "story-driven",
+        "bit-driven"
+      ],
+      "score": 0.548
+    },
+    {
+      "name": "Taylor Tomlinson",
+      "slug": "taylor-tomlinson",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "charming",
+        "confessional",
+        "self-deprecating",
+        "conversational",
+        "riff-heavy"
+      ],
+      "score": 0.566
+    },
+    {
+      "name": "Dave Chappelle",
+      "slug": "dave-chappelle",
+      "shared_mood_tags": [
+        "intellectual",
+        "conversational",
+        "measured",
+        "story-driven",
+        "bit-driven",
+        "long-form storytelling"
+      ],
+      "score": 0.508
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "story",
+      "observational",
+      "rant / escalation",
+      "act-out / character voice",
+      "self-deprecation",
+      "misdirection"
+    ],
+    "act_out_density": "high",
+    "callback_use": "high",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "high"
+  },
+  "videos": [
+    {
+      "key": "_7pwsKYwa50",
+      "name": "Ramy Youssef: Feelings — Ramy Youssef: Feelings (2019) | How to beat the dream team (Clip) | HBO",
+      "kind": "clip"
+    },
+    {
+      "key": "bMXTRyatORQ",
+      "name": "Ramy Youssef: Feelings — Ramy Youssef: Feelings (2019) | Uncle Donald (Clip) | HBO",
+      "kind": "clip"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "name": "Nate Jackson",
+  "slug": "nate-jackson",
+  "primary_category": "standup",
+  "mood_tags": [
+    "loose",
+    "stand-up",
+    "podcast"
+  ],
+  "persona": [
+    "confrontational",
+    "charming",
+    "vulgar",
+    "abrasive"
+  ],
+  "delivery": [
+    "fast",
+    "riff-heavy",
+    "high-energy",
+    "conversational"
+  ],
+  "edge": "taboo-heavy",
+  "first_year": null,
+  "last_year": null,
+  "active_years_label": "",
+  "style_description": "Nate Jackson is a high-energy stand-up whose live shows lean heavily on improvised crowd work, a skill that earned him a large TikTok and YouTube following through viral clips. His sets are story-driven, riffing on family, culture, and internet life with fast pacing and tight tags, often built on the spot from audience interaction. A Tacoma native who founded the Super Funny Comedy Club, he balances polished written material with spontaneous bits, and released the Netflix special Super Funny; he also hosts the OpinioNATEd podcast and has appeared in series like Curb Your Enthusiasm and Wild 'N Out, but his core identity remains the interactive club performer.",
+  "topics": [
+    "relationship crowd work",
+    "race and ethnicity of crowd members",
+    "interracial couples and mixed-race identity",
+    "sex and relationship advice to men",
+    "white-people culture and stereotypes",
+    "ghosts and witchcraft by ethnicity",
+    "recurring 'clone' and imagined inner-monologue voice"
+  ],
+  "similar": [
+    {
+      "name": "Andrew Schulz",
+      "slug": "andrew-schulz",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "charming",
+        "confrontational",
+        "vulgar",
+        "fast"
+      ],
+      "score": 0.689
+    },
+    {
+      "name": "Andrew Santino",
+      "slug": "andrew-santino",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "charming",
+        "confrontational",
+        "vulgar",
+        "conversational"
+      ],
+      "score": 0.664
+    },
+    {
+      "name": "Matt Rife",
+      "slug": "matt-rife",
+      "shared_mood_tags": [
+        "charming",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "high-energy",
+        "riff-heavy"
+      ],
+      "score": 0.639
+    },
+    {
+      "name": "Big Jay Oakerson",
+      "slug": "big-jay-oakerson",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "charming",
+        "confrontational",
+        "vulgar",
+        "conversational"
+      ],
+      "score": 0.768
+    },
+    {
+      "name": "Michael Che",
+      "slug": "michael-che",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "charming",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "fast"
+      ],
+      "score": 0.562
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "crowd-work",
+      "act-out / character voice",
+      "rant / escalation",
+      "shock / taboo",
+      "misdirection"
+    ],
+    "act_out_density": "high",
+    "callback_use": "high",
+    "crowd_work_ratio": "high",
+    "profanity_rate": "very high"
+  },
+  "videos": [
+    {
+      "key": "fCiZBJXsYHw",
+      "name": "Nate Jackson's Netflix Is A Joke Fest Edition Crowd Work Joint",
+      "kind": "clip"
+    },
+    {
+      "key": "eARA_fHKRSA",
+      "name": "Hilarious Crowd Work By Nate Jackson - Comedian Nate Jackson - Chocolate Sundaes Stand Up Comedy",
+      "kind": "clip"
+    }
+  ]
+}

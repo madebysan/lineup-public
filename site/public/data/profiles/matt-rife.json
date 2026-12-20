@@ -1,0 +1,115 @@
+{
+  "name": "Matt Rife",
+  "slug": "matt-rife",
+  "primary_category": "standup",
+  "mood_tags": [
+    "lighthearted",
+    "rewatchable",
+    "witty",
+    "chaotic",
+    "charming",
+    "silly",
+    "edgy"
+  ],
+  "persona": [
+    "charming",
+    "confrontational",
+    "vulgar"
+  ],
+  "delivery": [
+    "conversational",
+    "riff-heavy",
+    "high-energy"
+  ],
+  "edge": "mainstream-edgy",
+  "first_year": 2021,
+  "last_year": 2025,
+  "active_years_label": "2010–present",
+  "style_description": "Matt Rife's comedy is high-energy and riff-heavy, centered on crowd work and cheeky self-awareness. His material often tackles dating, social media, and his own good looks with a blend of charm and confrontation. Expect chaotic, laugh-out-loud moments driven by audience interaction and a rapid-fire delivery.",
+  "topics": [
+    "dating red flags",
+    "gym culture and masculinity,",
+    "gay men admired in an envy frame",
+    "cancel culture and offense",
+    "family and sexual embarrassment"
+  ],
+  "similar": [
+    {
+      "name": "Katt Williams",
+      "slug": "katt-williams",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "charming",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "high-energy"
+      ],
+      "score": 0.63
+    },
+    {
+      "name": "Andrew Schulz",
+      "slug": "andrew-schulz",
+      "shared_mood_tags": [
+        "charming",
+        "confrontational",
+        "vulgar",
+        "high-energy",
+        "riff-heavy",
+        "bit-driven"
+      ],
+      "score": 0.598
+    },
+    {
+      "name": "Jeff Ross",
+      "slug": "jeff-ross",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "charming",
+        "confrontational",
+        "conversational",
+        "riff-heavy",
+        "bit-driven"
+      ],
+      "score": 0.589
+    },
+    {
+      "name": "Michael Che",
+      "slug": "michael-che",
+      "shared_mood_tags": [
+        "charming",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "riff-heavy",
+        "bit-driven"
+      ],
+      "score": 0.555
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "crowd-work",
+      "shock / taboo",
+      "observational",
+      "rant / escalation",
+      "act-out / character voice"
+    ],
+    "act_out_density": "moderate",
+    "callback_use": "moderate",
+    "crowd_work_ratio": "high",
+    "profanity_rate": "very high"
+  },
+  "videos": [
+    {
+      "key": "H6EY0Ct3bvw",
+      "name": "Matt Rife: Unwrapped - A Christmas Crowd Work Special — UNWRAPPED CHRISTMAS SPECIAL | Matt Rife",
+      "kind": "trailer"
+    },
+    {
+      "key": "YW-IMRc0Agg",
+      "name": "Matt Rife: Lucid - A Crowd Work Special — Official Trailer",
+      "kind": "trailer"
+    }
+  ]
+}

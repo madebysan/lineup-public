@@ -1,0 +1,91 @@
+{
+  "name": "Eddie Izzard",
+  "slug": "eddie-izzard",
+  "primary_category": "standup",
+  "mood_tags": [
+    "witty",
+    "absurd",
+    "rewatchable",
+    "smart",
+    "charming",
+    "nostalgic",
+    "silly"
+  ],
+  "persona": [
+    "absurd",
+    "intellectual",
+    "theatrical",
+    "charming"
+  ],
+  "delivery": [
+    "riff-heavy",
+    "conversational",
+    "theatrical",
+    "physical"
+  ],
+  "edge": "soft-to-medium",
+  "first_year": 1994,
+  "last_year": 2003,
+  "active_years_label": "1982–present",
+  "style_description": "Eddie Izzard's stand-up is a whirlwind of intellectual absurdity, weaving historical and religious tangents into a stream-of-consciousness monologue. Her theatrical flair—often in full makeup and heels—adds a layer of playful gender-bending to her erudite comedy. Expect rapid-fire riffs on everything from ancient empires to modern language, delivered with charm and a wink.",
+  "topics": [
+    "history, empires and the World Wars",
+    "religion, the Church of England and the Pope",
+    "pop culture",
+    "transvestite and executive transvestite identity",
+    "absurdity of everyday objects, animals and institutions"
+  ],
+  "similar": [
+    {
+      "name": "Hannibal Buress",
+      "slug": "hannibal-buress",
+      "shared_mood_tags": [
+        "absurd",
+        "charming",
+        "intellectual",
+        "conversational",
+        "riff-heavy",
+        "bit-driven"
+      ],
+      "score": 0.561
+    },
+    {
+      "name": "Jeff Dunham",
+      "slug": "jeff-dunham",
+      "shared_mood_tags": [
+        "absurd",
+        "theatrical",
+        "conversational",
+        "physical",
+        "bit-driven",
+        "sketch-adjacent"
+      ],
+      "score": 0.531
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "whimsical hypothetical",
+      "act-out / character voice",
+      "rant / escalation",
+      "misdirection",
+      "observational"
+    ],
+    "act_out_density": "very high",
+    "callback_use": "moderate",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "moderate"
+  },
+  "videos": [
+    {
+      "key": "QRB_GhLXCds",
+      "name": "Eddie Izzard - Dress To Kill Show in1999.",
+      "kind": "clip"
+    },
+    {
+      "key": "PVH0gZO5lq0",
+      "name": "Eddie Izzard \"Cake or Death\" Sketch From Dress to Kill",
+      "kind": "clip"
+    }
+  ]
+}

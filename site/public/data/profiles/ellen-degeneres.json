@@ -1,0 +1,131 @@
+{
+  "name": "Ellen DeGeneres",
+  "slug": "ellen-degeneres",
+  "primary_category": "standup",
+  "mood_tags": [
+    "witty",
+    "charming",
+    "lighthearted",
+    "intimate",
+    "nostalgic",
+    "bittersweet",
+    "warm",
+    "smart"
+  ],
+  "persona": [
+    "charming",
+    "self-deprecating",
+    "confessional",
+    "lovable"
+  ],
+  "delivery": [
+    "conversational",
+    "measured",
+    "story-driven"
+  ],
+  "edge": "clean",
+  "first_year": 2000,
+  "last_year": 2024,
+  "active_years_label": "1978–present",
+  "style_description": "Ellen DeGeneres is a master of warm, conversational standup, blending self-deprecating humor with sharp observations about daily life and fame. Her delivery is charming and inviting, often making audiences feel like they're sharing an intimate conversation with a friend. She excels at finding the funny in mundane situations, from parallel parking to the need for approval. With a career spanning decades, her specials chronicle personal evolution while maintaining a feel-good, accessible tone.",
+  "topics": [
+    "pointless features and buttons in cars",
+    "windshield wipers and the parking brake",
+    "'mean' and toxic-workplace cancellation",
+    "coming out and being gay in show business",
+    "keeping chickens as pets",
+    "party invitation times and social rules",
+    "aging and Botox"
+  ],
+  "similar": [
+    {
+      "name": "Jim Gaffigan",
+      "slug": "jim-gaffigan",
+      "shared_mood_tags": [
+        "clean",
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "measured"
+      ],
+      "score": 0.692
+    },
+    {
+      "name": "Nate Bargatze",
+      "slug": "nate-bargatze",
+      "shared_mood_tags": [
+        "clean",
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "measured"
+      ],
+      "score": 0.643
+    },
+    {
+      "name": "Kathleen Madigan",
+      "slug": "kathleen-madigan",
+      "shared_mood_tags": [
+        "charming",
+        "confessional",
+        "lovable",
+        "conversational",
+        "measured",
+        "story-driven"
+      ],
+      "score": 0.621
+    },
+    {
+      "name": "Ryan Hamilton",
+      "slug": "ryan-hamilton",
+      "shared_mood_tags": [
+        "clean",
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "measured"
+      ],
+      "score": 0.655
+    },
+    {
+      "name": "Billy Gardell",
+      "slug": "billy-gardell",
+      "shared_mood_tags": [
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "measured",
+        "story-driven"
+      ],
+      "score": 0.696
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "observational",
+      "self-deprecation",
+      "story",
+      "misdirection"
+    ],
+    "act_out_density": "low",
+    "callback_use": "moderate",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "low"
+  },
+  "videos": [
+    {
+      "key": "2lyfX0yhFfs",
+      "name": "Ellen DeGeneres: For Your Approval — Official Trailer",
+      "kind": "trailer"
+    },
+    {
+      "key": "bWJvNd9JMlU",
+      "name": "Ellen DeGeneres: Relatable — Ellen DeGeneres: Relatable | Official Trailer [HD] | Netflix",
+      "kind": "trailer"
+    }
+  ]
+}

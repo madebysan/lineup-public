@@ -1,0 +1,138 @@
+{
+  "name": "Katherine Ryan",
+  "slug": "katherine-ryan",
+  "primary_category": "standup",
+  "mood_tags": [
+    "witty",
+    "smart",
+    "edgy",
+    "intimate",
+    "hopeful",
+    "silly",
+    "charming",
+    "lighthearted"
+  ],
+  "persona": [
+    "confrontational",
+    "charming",
+    "political",
+    "abrasive",
+    "confessional"
+  ],
+  "delivery": [
+    "conversational",
+    "high-energy",
+    "riff-heavy",
+    "theatrical"
+  ],
+  "edge": "dark",
+  "first_year": 2017,
+  "last_year": 2019,
+  "active_years_label": "2017–2019",
+  "style_description": "Katherine Ryan delivers a sharp, cynical brand of stand-up that is equally charming and vulnerable. Her material draws on personal experiences with relationships, aging, and motherhood, delivered with a conversational precision that feels both spontaneous and meticulously crafted. She balances dark observations with an upbeat, self-deprecating energy.",
+  "topics": [
+    "single mother by choice",
+    "men, dating and refusing to settle down",
+    "feminism, double standards and the male gaze",
+    "precocious British daughter Violet",
+    "celebrity culture",
+    "rape culture and powerful predators",
+    "trashy Canadian hometown of Sarnia and her family",
+    "aging as liberation for women",
+    "school-run rivalry with 'Jane'"
+  ],
+  "similar": [
+    {
+      "name": "Bill Burr",
+      "slug": "bill-burr",
+      "shared_mood_tags": [
+        "dark",
+        "abrasive",
+        "confessional",
+        "confrontational",
+        "conversational",
+        "high-energy"
+      ],
+      "score": 0.631
+    },
+    {
+      "name": "Beth Stelling",
+      "slug": "beth-stelling",
+      "shared_mood_tags": [
+        "charming",
+        "confessional",
+        "political",
+        "conversational",
+        "riff-heavy",
+        "bit-driven"
+      ],
+      "score": 0.568
+    },
+    {
+      "name": "Bill Hicks",
+      "slug": "bill-hicks",
+      "shared_mood_tags": [
+        "abrasive",
+        "confrontational",
+        "political",
+        "high-energy",
+        "riff-heavy",
+        "theatrical"
+      ],
+      "score": 0.53
+    },
+    {
+      "name": "Jim Jefferies",
+      "slug": "jim-jefferies",
+      "shared_mood_tags": [
+        "abrasive",
+        "charming",
+        "confrontational",
+        "conversational",
+        "bit-driven",
+        "long-form storytelling"
+      ],
+      "score": 0.499
+    },
+    {
+      "name": "Aziz Ansari",
+      "slug": "aziz-ansari",
+      "shared_mood_tags": [
+        "charming",
+        "confessional",
+        "conversational",
+        "high-energy",
+        "riff-heavy",
+        "bit-driven"
+      ],
+      "score": 0.5
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "crowd-work",
+      "rant / escalation",
+      "self-deprecation",
+      "act-out / character voice",
+      "story",
+      "shock / taboo",
+      "misdirection"
+    ],
+    "act_out_density": "high",
+    "callback_use": "high",
+    "crowd_work_ratio": "high",
+    "profanity_rate": "high"
+  },
+  "videos": [
+    {
+      "key": "DIQWyUhFh-k",
+      "name": "Katherine Ryan: Glitter Room — Katherine Ryan: Glitter Room | Official Trailer [HD] | Netflix",
+      "kind": "trailer"
+    },
+    {
+      "key": "i1iNZ4XukhE",
+      "name": "Katherine Ryan: In Trouble — Katherine Ryan: In Trouble | Official Trailer [HD] | Netflix",
+      "kind": "trailer"
+    }
+  ]
+}

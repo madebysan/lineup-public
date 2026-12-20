@@ -1,0 +1,91 @@
+{
+  "name": "Michael McIntyre",
+  "slug": "michael-mcintyre",
+  "primary_category": "standup",
+  "mood_tags": [
+    "lighthearted",
+    "feel-good",
+    "charming",
+    "witty",
+    "silly",
+    "rewatchable"
+  ],
+  "persona": [
+    "charming",
+    "lovable",
+    "self-deprecating",
+    "theatrical"
+  ],
+  "delivery": [
+    "high-energy",
+    "physical",
+    "riff-heavy",
+    "conversational"
+  ],
+  "edge": "soft-to-medium",
+  "first_year": 2008,
+  "last_year": 2020,
+  "active_years_label": "Active: 2008–2020",
+  "style_description": "Michael McIntyre delivers high-energy, charming observational comedy with a relatable and lighthearted touch. His upbeat performances focus on everyday life, family, and modern annoyances, making them feel-good and rewatchable. Known for his dynamic stage presence and infectious enthusiasm, McIntyre's humor is clean and broadly appealing.",
+  "topics": [
+    "middle-class British domestic life",
+    "marriage, his wife and her shopping and cosmetics",
+    "parenting his young sons",
+    "everyday technology and TV",
+    "relatable indignities of haircuts, hand-shaking, swine flu"
+  ],
+  "similar": [
+    {
+      "name": "Jeff Foxworthy",
+      "slug": "jeff-foxworthy",
+      "shared_mood_tags": [
+        "soft-to-medium",
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "physical"
+      ],
+      "score": 0.687
+    },
+    {
+      "name": "Jim Gaffigan",
+      "slug": "jim-gaffigan",
+      "shared_mood_tags": [
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "bit-driven",
+        "joke-dense"
+      ],
+      "score": 0.647
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "observational",
+      "act-out / character voice",
+      "rant / escalation",
+      "self-deprecation",
+      "story",
+      "misdirection"
+    ],
+    "act_out_density": "high",
+    "callback_use": "moderate",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "moderate"
+  },
+  "videos": [
+    {
+      "key": "-7-40nXd1YA",
+      "name": "Michael McIntyre: Showman — Michael McIntyre: Showman | Official Trailer | Netflix",
+      "kind": "trailer"
+    },
+    {
+      "key": "BdUTD5q4gtw",
+      "name": "Michael McIntyre's Best Stories | Stand Up Comedy",
+      "kind": "clip"
+    }
+  ]
+}

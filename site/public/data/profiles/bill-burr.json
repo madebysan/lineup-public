@@ -1,0 +1,174 @@
+{
+  "name": "Bill Burr",
+  "slug": "bill-burr",
+  "primary_category": "standup",
+  "mood_tags": [
+    "raw",
+    "dark humor",
+    "unhinged",
+    "edgy",
+    "witty",
+    "intense",
+    "gritty",
+    "intimate"
+  ],
+  "persona": [
+    "abrasive",
+    "confrontational",
+    "confessional",
+    "self-aware",
+    "neurotic"
+  ],
+  "delivery": [
+    "ranting",
+    "high-energy",
+    "riff-heavy",
+    "conversational"
+  ],
+  "edge": "dark",
+  "first_year": 2008,
+  "last_year": 2025,
+  "active_years_label": "1992–present",
+  "style_description": "Bill Burr delivers blistering, profanity-laced stand-up that blends sharp social commentary with self-deprecating vulnerability. His confrontational rants on relationships, cancel culture, and modern absurdities are delivered with a physical, high-energy style. Known for his unflinching honesty and dark humor, Burr has cultivated a dedicated following through specials and his podcast. While undeniably edgy, his material often reveals a thoughtful, introspective core.",
+  "topics": [
+    "masculinity and men not being allowed emotions",
+    "marriage, dating and his temper",
+    "feminism, #MeToo and 'white women'",
+    "angry 1970s and 80s childhood and his father",
+    "psychedelics and working through his 'demons'",
+    "celebrity worship"
+  ],
+  "similar": [
+    {
+      "name": "Katherine Ryan",
+      "slug": "katherine-ryan",
+      "shared_mood_tags": [
+        "dark",
+        "abrasive",
+        "confessional",
+        "confrontational",
+        "conversational",
+        "high-energy"
+      ],
+      "score": 0.631
+    },
+    {
+      "name": "Bill Hicks",
+      "slug": "bill-hicks",
+      "shared_mood_tags": [
+        "abrasive",
+        "confrontational",
+        "high-energy",
+        "ranting",
+        "riff-heavy",
+        "bit-driven"
+      ],
+      "score": 0.565
+    },
+    {
+      "name": "Christina Pazsitzky",
+      "slug": "christina-pazsitzky",
+      "shared_mood_tags": [
+        "abrasive",
+        "confessional",
+        "confrontational",
+        "conversational",
+        "high-energy",
+        "ranting"
+      ],
+      "score": 0.594
+    },
+    {
+      "name": "Jim Jefferies",
+      "slug": "jim-jefferies",
+      "shared_mood_tags": [
+        "abrasive",
+        "confrontational",
+        "conversational",
+        "ranting",
+        "bit-driven",
+        "long-form storytelling"
+      ],
+      "score": 0.531
+    },
+    {
+      "name": "Doug Stanhope",
+      "slug": "doug-stanhope",
+      "shared_mood_tags": [
+        "abrasive",
+        "confessional",
+        "confrontational",
+        "conversational",
+        "ranting",
+        "riff-heavy"
+      ],
+      "score": 0.565
+    },
+    {
+      "name": "Earthquake",
+      "slug": "earthquake",
+      "shared_mood_tags": [
+        "confessional",
+        "confrontational",
+        "conversational",
+        "high-energy",
+        "ranting",
+        "bit-driven"
+      ],
+      "score": 0.586
+    },
+    {
+      "name": "Paul Mooney",
+      "slug": "paul-mooney",
+      "shared_mood_tags": [
+        "abrasive",
+        "confrontational",
+        "conversational",
+        "ranting",
+        "riff-heavy",
+        "bit-driven"
+      ],
+      "score": 0.536
+    },
+    {
+      "name": "Dave Chappelle",
+      "slug": "dave-chappelle",
+      "shared_mood_tags": [
+        "confrontational",
+        "conversational",
+        "bit-driven",
+        "long-form storytelling",
+        "thematic hour",
+        "act-out / character voice"
+      ],
+      "score": 0.489
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "rant / escalation",
+      "act-out / character voice",
+      "self-deprecation",
+      "story",
+      "crowd-work",
+      "shock / taboo",
+      "misdirection"
+    ],
+    "act_out_density": "high",
+    "callback_use": "moderate",
+    "crowd_work_ratio": "moderate",
+    "profanity_rate": "very high"
+  },
+  "videos": [
+    {
+      "key": "4ucWkz1a2z0",
+      "name": "Bill Burr: Drop Dead Years — HOV Lanes",
+      "kind": "clip"
+    },
+    {
+      "key": "syEux9_ZB7E",
+      "name": "Bill Burr: Drop Dead Years — Official Trailer",
+      "kind": "trailer"
+    }
+  ]
+}

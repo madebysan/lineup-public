@@ -1,0 +1,121 @@
+{
+  "name": "Bill Hicks",
+  "slug": "bill-hicks",
+  "primary_category": "standup",
+  "mood_tags": [
+    "smart",
+    "dark humor",
+    "unhinged",
+    "raw",
+    "intense",
+    "edgy",
+    "gripping",
+    "bittersweet"
+  ],
+  "persona": [
+    "abrasive",
+    "confrontational",
+    "intellectual",
+    "political",
+    "vulgar"
+  ],
+  "delivery": [
+    "ranting",
+    "riff-heavy",
+    "high-energy",
+    "theatrical"
+  ],
+  "edge": "dark",
+  "first_year": 1988,
+  "last_year": 2004,
+  "active_years_label": "1978–present",
+  "style_description": "Bill Hicks delivered blistering, philosophical rants against consumerism, religion, and political hypocrisy. His style blended righteous anger with absurdity, delivered at a rapid-fire pace that kept audiences off-balance. A master of dark, taboo-heavy comedy, he aimed to provoke thought as much as laughter.",
+  "topics": [
+    "smoking, death and non-smokers' false sense of immortality",
+    "war, the military and government",
+    "religious hypocrisy",
+    "drugs and anti-corporate rage",
+    "sex, pornography, censorship and the body",
+    "American ignorance, the South and media and news"
+  ],
+  "similar": [
+    {
+      "name": "D.L. Hughley",
+      "slug": "d-l-hughley",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "confrontational",
+        "political",
+        "vulgar",
+        "high-energy"
+      ],
+      "score": 0.656
+    },
+    {
+      "name": "Jim Jefferies",
+      "slug": "jim-jefferies",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "confrontational",
+        "vulgar",
+        "ranting",
+        "bit-driven"
+      ],
+      "score": 0.598
+    },
+    {
+      "name": "Doug Stanhope",
+      "slug": "doug-stanhope",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "confrontational",
+        "political",
+        "vulgar",
+        "ranting"
+      ],
+      "score": 0.64
+    },
+    {
+      "name": "Bill Burr",
+      "slug": "bill-burr",
+      "shared_mood_tags": [
+        "abrasive",
+        "confrontational",
+        "high-energy",
+        "ranting",
+        "riff-heavy",
+        "bit-driven"
+      ],
+      "score": 0.565
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "rant / escalation",
+      "act-out / character voice",
+      "shock / taboo",
+      "observational",
+      "story",
+      "crowd-work"
+    ],
+    "act_out_density": "high",
+    "callback_use": "moderate",
+    "crowd_work_ratio": "moderate",
+    "profanity_rate": "very high"
+  },
+  "videos": [
+    {
+      "key": "fSnp_DxHNyE",
+      "name": "Bill Hicks: Sane Man — Bill Hicks—Pockets of Humanity",
+      "kind": "clip"
+    },
+    {
+      "key": "LfkykU1EfJM",
+      "name": "30 Minutes of Bill Hicks: Relentless",
+      "kind": "clip"
+    }
+  ]
+}

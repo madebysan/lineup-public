@@ -1,0 +1,93 @@
+{
+  "name": "Michelle Wolf",
+  "slug": "michelle-wolf",
+  "primary_category": "standup",
+  "mood_tags": [
+    "witty",
+    "smart",
+    "edgy",
+    "raw",
+    "dark humor",
+    "gross",
+    "silly",
+    "warm"
+  ],
+  "persona": [
+    "abrasive",
+    "intellectual",
+    "confrontational",
+    "vulgar"
+  ],
+  "delivery": [
+    "fast",
+    "riff-heavy",
+    "high-energy",
+    "conversational"
+  ],
+  "edge": "mainstream-edgy",
+  "first_year": 2017,
+  "last_year": 2025,
+  "active_years_label": "2017–present",
+  "style_description": "Michelle Wolf delivers biting social commentary with a peppy, conversational delivery that masks the sharpness of her jokes. Her material spans feminism, outrage culture, and the absurdities of modern life, often leaning into coarse, scatological territory. She combines a polished joke-writing craft with a willingness to go dark, resulting in stand-up that’s both hilarious and provocative. Her specials are densely packed with punchlines, balancing thematic cohesion with pure joke-telling.",
+  "topics": [
+    "sex, bodies and nudity",
+    "gender, feminism and relationships",
+    "lesbians and gay men",
+    "marriage and being a wife",
+    "men and male violence",
+    "living abroad"
+  ],
+  "similar": [
+    {
+      "name": "Taylor Tomlinson",
+      "slug": "taylor-tomlinson",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "conversational",
+        "fast",
+        "riff-heavy",
+        "bit-driven",
+        "joke-dense"
+      ],
+      "score": 0.53
+    },
+    {
+      "name": "Matt Rife",
+      "slug": "matt-rife",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "high-energy",
+        "riff-heavy"
+      ],
+      "score": 0.539
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "observational",
+      "rant / escalation",
+      "misdirection",
+      "one-liner",
+      "act-out / character voice"
+    ],
+    "act_out_density": "moderate",
+    "callback_use": "moderate",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "high"
+  },
+  "videos": [
+    {
+      "key": "5iabAJNKoQg",
+      "name": "Michelle Wolf: The Well — Trailer",
+      "kind": "trailer"
+    },
+    {
+      "key": "k8Nfw75QASU",
+      "name": "Michelle Wolf: Joke Show — Michelle Wolf: Joke Show | Netflix Standup Comedy Special Trailer",
+      "kind": "trailer"
+    }
+  ]
+}

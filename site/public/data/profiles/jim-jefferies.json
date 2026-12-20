@@ -1,0 +1,159 @@
+{
+  "name": "Jim Jefferies",
+  "slug": "jim-jefferies",
+  "primary_category": "standup",
+  "mood_tags": [
+    "raw",
+    "unhinged",
+    "dark humor",
+    "edgy",
+    "witty",
+    "silly",
+    "rewatchable",
+    "gritty"
+  ],
+  "persona": [
+    "abrasive",
+    "vulgar",
+    "confrontational",
+    "charming"
+  ],
+  "delivery": [
+    "conversational",
+    "ranting",
+    "story-driven",
+    "deadpan"
+  ],
+  "edge": "taboo-heavy",
+  "first_year": 2009,
+  "last_year": 2025,
+  "active_years_label": "2009–Present",
+  "style_description": "Jim Jefferies delivers abrasive, unapologetic stand-up that rants about religion, politics, and personal failings. His style blends dark, taboo-heavy material with raw storytelling, often leaving audiences shocked and laughing. He embodies a confrontational, ranty delivery that pushes boundaries while remaining oddly charming.",
+  "topics": [
+    "drinking and alcoholism",
+    "sex, dating and men vs women",
+    "gun control and America",
+    "disabled friend and the brothel trip",
+    "religion and atheism",
+    "Australian-abroad observations"
+  ],
+  "similar": [
+    {
+      "name": "Tom Segura",
+      "slug": "tom-segura",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "story-driven"
+      ],
+      "score": 0.673
+    },
+    {
+      "name": "Dave Chappelle",
+      "slug": "dave-chappelle",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "story-driven",
+        "bit-driven"
+      ],
+      "score": 0.598
+    },
+    {
+      "name": "Christina Pazsitzky",
+      "slug": "christina-pazsitzky",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "ranting"
+      ],
+      "score": 0.676
+    },
+    {
+      "name": "Earthquake",
+      "slug": "earthquake",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "charming",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "ranting"
+      ],
+      "score": 0.683
+    },
+    {
+      "name": "Bill Hicks",
+      "slug": "bill-hicks",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "confrontational",
+        "vulgar",
+        "ranting",
+        "bit-driven"
+      ],
+      "score": 0.598
+    },
+    {
+      "name": "Patrice O'Neal",
+      "slug": "patrice-o-neal",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "charming",
+        "confrontational",
+        "vulgar",
+        "conversational"
+      ],
+      "score": 0.632
+    },
+    {
+      "name": "Ali Wong",
+      "slug": "ali-wong",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "charming",
+        "confrontational",
+        "vulgar",
+        "story-driven",
+        "bit-driven"
+      ],
+      "score": 0.607
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "story",
+      "rant / escalation",
+      "shock / taboo",
+      "act-out / character voice",
+      "observational",
+      "self-deprecation"
+    ],
+    "act_out_density": "high",
+    "callback_use": "moderate",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "very high"
+  },
+  "videos": [
+    {
+      "key": "078p_FjZC_4",
+      "name": "Jim Jefferies: Two Limb Policy — Official Trailer",
+      "kind": "trailer"
+    },
+    {
+      "key": "-5eVxm35ItI",
+      "name": "Jim Jefferies: High n' Dry — Official Trailer",
+      "kind": "trailer"
+    }
+  ]
+}

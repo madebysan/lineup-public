@@ -1,0 +1,127 @@
+{
+  "name": "Paul Mooney",
+  "slug": "paul-mooney",
+  "primary_category": "standup",
+  "mood_tags": [
+    "dark humor",
+    "edgy",
+    "raw",
+    "unhinged",
+    "witty"
+  ],
+  "persona": [
+    "confrontational",
+    "political",
+    "abrasive",
+    "theatrical"
+  ],
+  "delivery": [
+    "riff-heavy",
+    "conversational",
+    "ranting"
+  ],
+  "edge": "taboo-heavy",
+  "first_year": 1979,
+  "last_year": 2014,
+  "active_years_label": "",
+  "style_description": "Paul Mooney's comedy is confrontational, political, and unflinchingly honest. He delivers blistering rants on race, religion, and celebrity with a raw, taboo-heavy edge. His persona is abrasive yet intellectual, turning uncomfortable truths into cathartic laughter. A master writer for Richard Pryor, Mooney's own stand-up carries that same fearless DNA.",
+  "topics": [
+    "race and American racism",
+    "white behavior and privilege",
+    "celebrities and Hollywood",
+    "n-word, slavery and Black history",
+    "media portrayals of Black people"
+  ],
+  "similar": [
+    {
+      "name": "Michael Che",
+      "slug": "michael-che",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "confrontational",
+        "political",
+        "conversational",
+        "riff-heavy",
+        "bit-driven"
+      ],
+      "score": 0.611
+    },
+    {
+      "name": "Bill Hicks",
+      "slug": "bill-hicks",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "confrontational",
+        "political",
+        "ranting",
+        "riff-heavy"
+      ],
+      "score": 0.579
+    },
+    {
+      "name": "Doug Stanhope",
+      "slug": "doug-stanhope",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "confrontational",
+        "political",
+        "conversational",
+        "ranting"
+      ],
+      "score": 0.597
+    },
+    {
+      "name": "D.L. Hughley",
+      "slug": "d-l-hughley",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "confrontational",
+        "political",
+        "ranting",
+        "bit-driven"
+      ],
+      "score": 0.597
+    },
+    {
+      "name": "Bill Burr",
+      "slug": "bill-burr",
+      "shared_mood_tags": [
+        "abrasive",
+        "confrontational",
+        "conversational",
+        "ranting",
+        "riff-heavy",
+        "bit-driven"
+      ],
+      "score": 0.536
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "rant / escalation",
+      "observational",
+      "act-out / character voice",
+      "shock / taboo",
+      "crowd-work"
+    ],
+    "act_out_density": "moderate",
+    "callback_use": "moderate",
+    "crowd_work_ratio": "moderate",
+    "profanity_rate": "very high"
+  },
+  "videos": [
+    {
+      "key": "5Y2q31vVCck",
+      "name": "🎟️ Paul Mooney: A Piece of My Mind - RAW Stand-Up Comedy Special!",
+      "kind": "clip"
+    },
+    {
+      "key": "ecc90ykI5sY",
+      "name": "Paul Mooney: It's the End of the World!",
+      "kind": "clip"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "name": "Kevin Bridges",
+  "slug": "kevin-bridges",
+  "primary_category": "standup",
+  "mood_tags": [
+    "witty",
+    "rewatchable"
+  ],
+  "persona": [
+    "confessional",
+    "self-deprecating",
+    "anxious",
+    "charming"
+  ],
+  "delivery": [
+    "conversational",
+    "story-driven",
+    "riff-heavy"
+  ],
+  "edge": "mainstream-edgy",
+  "first_year": 2010,
+  "last_year": 2010,
+  "active_years_label": "2010",
+  "style_description": "Kevin Bridges is a Scottish stand-up known for his astute social observations and sharp one-liners. His comedic style is conversational and joke-dense, often focusing on everyday situations and cultural commentary with a self-deprecating charm. His debut special, recorded at just 22, showcases a quick-witted, feel-good performance that appeals to fans of rewatchable, witty comedy.",
+  "topics": [
+    "working-class Glasgow upbringing",
+    "class mobility and middle-class culture",
+    "fatherhood and marriage",
+    "anxiety, mortality and bedtime overthinking",
+    "social media and phone addiction",
+    "COVID and lockdown",
+    "men's psychology and conflict-avoidance",
+    "getting older and the youth and generations",
+    "body image and weight loss",
+    "cancel culture and topical politics"
+  ],
+  "similar": [
+    {
+      "name": "Beth Stelling",
+      "slug": "beth-stelling",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "charming",
+        "confessional",
+        "self-deprecating",
+        "conversational",
+        "riff-heavy"
+      ],
+      "score": 0.683
+    },
+    {
+      "name": "Aziz Ansari",
+      "slug": "aziz-ansari",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "anxious",
+        "charming",
+        "confessional",
+        "conversational",
+        "riff-heavy"
+      ],
+      "score": 0.592
+    },
+    {
+      "name": "Taylor Tomlinson",
+      "slug": "taylor-tomlinson",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "anxious",
+        "charming",
+        "confessional",
+        "self-deprecating",
+        "conversational"
+      ],
+      "score": 0.588
+    },
+    {
+      "name": "Ramy Youssef",
+      "slug": "ramy-youssef",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "charming",
+        "confessional",
+        "self-deprecating",
+        "conversational",
+        "riff-heavy"
+      ],
+      "score": 0.596
+    },
+    {
+      "name": "Craig Ferguson",
+      "slug": "craig-ferguson",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "charming",
+        "self-deprecating",
+        "conversational",
+        "riff-heavy",
+        "story-driven"
+      ],
+      "score": 0.554
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "story",
+      "observational",
+      "self-deprecation",
+      "rant / escalation",
+      "act-out / character voice",
+      "crowd-work",
+      "misdirection"
+    ],
+    "act_out_density": "high",
+    "callback_use": "high",
+    "crowd_work_ratio": "moderate",
+    "profanity_rate": "very high"
+  },
+  "videos": [
+    {
+      "key": "TeKN4CP1KGQ",
+      "name": "Kevin Bridges’ FUNNIEST Stand-Up Comedy | Jokes On Us",
+      "kind": "clip"
+    },
+    {
+      "key": "uYnbBOQj1H8",
+      "name": "Kevin Bridges' Hilarious Jokes About Life In Scotland | Universal Comedy",
+      "kind": "clip"
+    }
+  ]
+}

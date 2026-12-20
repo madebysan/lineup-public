@@ -1,0 +1,93 @@
+{
+  "name": "John Mulaney",
+  "slug": "john-mulaney",
+  "primary_category": "standup",
+  "mood_tags": [
+    "witty",
+    "smart",
+    "intimate",
+    "charming",
+    "rewatchable",
+    "heavy",
+    "raw",
+    "joyful"
+  ],
+  "persona": [
+    "theatrical",
+    "charming",
+    "self-deprecating",
+    "neurotic",
+    "confessional"
+  ],
+  "delivery": [
+    "story-driven",
+    "theatrical",
+    "riff-heavy",
+    "high-energy"
+  ],
+  "edge": "soft-to-medium",
+  "first_year": 2012,
+  "last_year": 2023,
+  "active_years_label": "2002–present",
+  "style_description": "John Mulaney’s comedy is a blend of meticulous writing and effortless delivery, often turning personal anecdotes into extended, perfectly structured stories. His humor is clean yet incisive, drawing on nostalgia, social observations, and his own vulnerabilities. With a theatrical flair and boyish charm, he dissects everything from childhood mishaps to adult failings. His specials build from charming absurdities to deeper emotional truths.",
+  "topics": [
+    "cocaine and Adderall addiction, intervention and rehab",
+    "teenage substance use",
+    "$120,000 college tuition grievance",
+    "self-image, attention-seeking and being a recovering addict",
+    "celebrity anecdotes"
+  ],
+  "similar": [
+    {
+      "name": "Jen Kirkman",
+      "slug": "jen-kirkman",
+      "shared_mood_tags": [
+        "soft-to-medium",
+        "charming",
+        "confessional",
+        "neurotic",
+        "self-deprecating",
+        "story-driven"
+      ],
+      "score": 0.591
+    },
+    {
+      "name": "Taylor Tomlinson",
+      "slug": "taylor-tomlinson",
+      "shared_mood_tags": [
+        "charming",
+        "confessional",
+        "neurotic",
+        "self-deprecating",
+        "riff-heavy",
+        "bit-driven"
+      ],
+      "score": 0.551
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "story",
+      "act-out / character voice",
+      "self-deprecation",
+      "misdirection",
+      "rant / escalation"
+    ],
+    "act_out_density": "high",
+    "callback_use": "high",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "moderate"
+  },
+  "videos": [
+    {
+      "key": "Ss9nFwhqMNw",
+      "name": "John Mulaney: Baby J — John, John, and John",
+      "kind": "clip"
+    },
+    {
+      "key": "3AbUKThX95g",
+      "name": "John Mulaney: Baby J — Not Getting Recognized in Rehab",
+      "kind": "clip"
+    }
+  ]
+}

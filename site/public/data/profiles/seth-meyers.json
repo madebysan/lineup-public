@@ -1,0 +1,101 @@
+{
+  "name": "Seth Meyers",
+  "slug": "seth-meyers",
+  "primary_category": "standup",
+  "mood_tags": [
+    "warm",
+    "intimate",
+    "charming",
+    "cozy",
+    "lighthearted"
+  ],
+  "persona": [
+    "charming",
+    "self-deprecating",
+    "lovable"
+  ],
+  "delivery": [
+    "conversational",
+    "story-driven",
+    "theatrical"
+  ],
+  "edge": "soft-to-medium",
+  "first_year": 2019,
+  "last_year": 2024,
+  "active_years_label": "1995–present",
+  "style_description": "Seth Meyers delivers polished, conversational stand-up that feels like an extension of his late-night persona. His specials are warm and anecdotal, drawing heavily from his experiences as a husband and father. The humor is clean and charming, with a self-deprecating edge. While not groundbreaking, it's consistently funny and endearing.",
+  "topics": [
+    "parenting and three young kids",
+    "marriage and his lawyer wife",
+    "raising kids in NYC",
+    "in-laws and being Jew-ish",
+    "light political and topical roasting",
+    "comedian self-awareness"
+  ],
+  "similar": [
+    {
+      "name": "Jim Gaffigan",
+      "slug": "jim-gaffigan",
+      "shared_mood_tags": [
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "story-driven",
+        "bit-driven"
+      ],
+      "score": 0.634
+    },
+    {
+      "name": "Jeff Foxworthy",
+      "slug": "jeff-foxworthy",
+      "shared_mood_tags": [
+        "soft-to-medium",
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "story-driven"
+      ],
+      "score": 0.639
+    },
+    {
+      "name": "Billy Gardell",
+      "slug": "billy-gardell",
+      "shared_mood_tags": [
+        "soft-to-medium",
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "story-driven"
+      ],
+      "score": 0.726
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "story",
+      "observational",
+      "self-deprecation",
+      "act-out / character voice",
+      "misdirection"
+    ],
+    "act_out_density": "moderate",
+    "callback_use": "high",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "moderate"
+  },
+  "videos": [
+    {
+      "key": "-EU0Kj-hCZY",
+      "name": "Seth Meyers: Dad Man Walking — Official Trailer",
+      "kind": "trailer"
+    },
+    {
+      "key": "7FrHgiO2Jpo",
+      "name": "Seth Meyers: Lobby Baby — Seth Meyers Netflix Standup Special Trailer - Lobby Baby - Fake Toy",
+      "kind": "trailer"
+    }
+  ]
+}

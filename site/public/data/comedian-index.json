@@ -1,0 +1,7152 @@
+[
+  {
+    "name": "Patrice O'Neal",
+    "slug": "patrice-o-neal",
+    "primary_category": "standup",
+    "mood_tags": [
+      "absurd",
+      "smart",
+      "raw",
+      "unhinged",
+      "rewatchable"
+    ],
+    "persona": [
+      "confrontational",
+      "abrasive",
+      "charming",
+      "vulgar",
+      "intellectual"
+    ],
+    "delivery": [
+      "conversational",
+      "story-driven",
+      "physical",
+      "riff-heavy"
+    ],
+    "edge": "taboo-heavy",
+    "first_year": 2011,
+    "last_year": 2011,
+    "active_years_label": "2011",
+    "style_description": "Patrice O'Neal's comedy is confrontational and intellectually provocative, blending absurdist riffs with unflinching takes on race and gender. His delivery is measured and conversational, yet crackles with raw honesty and unhinged tangents. The hour feels like a brutally funny and smart conversation with a larger-than-life personality.",
+    "topics": [
+      "race and racial double-standards",
+      "gender war and the truth about men vs women",
+      "relationships, love vs 'like', and cheating",
+      "sexual harassment and dating dynamics",
+      "aging, his own mortality, diabetes and bad health habits"
+    ],
+    "similar": [
+      {
+        "name": "Jim Jefferies",
+        "slug": "jim-jefferies",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational"
+        ],
+        "score": 0.632
+      },
+      {
+        "name": "Michael Che",
+        "slug": "michael-che",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "riff-heavy"
+        ],
+        "score": 0.648
+      },
+      {
+        "name": "Dave Chappelle",
+        "slug": "dave-chappelle",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "confrontational",
+          "intellectual",
+          "vulgar",
+          "conversational",
+          "story-driven"
+        ],
+        "score": 0.585
+      },
+      {
+        "name": "Tom Segura",
+        "slug": "tom-segura",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "riff-heavy"
+        ],
+        "score": 0.609
+      },
+      {
+        "name": "D.L. Hughley",
+        "slug": "d-l-hughley",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confrontational",
+          "vulgar",
+          "physical",
+          "story-driven"
+        ],
+        "score": 0.638
+      },
+      {
+        "name": "Andrew Santino",
+        "slug": "andrew-santino",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational"
+        ],
+        "score": 0.642
+      },
+      {
+        "name": "Ricky Gervais",
+        "slug": "ricky-gervais",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "confrontational",
+          "intellectual",
+          "vulgar",
+          "conversational",
+          "riff-heavy"
+        ],
+        "score": 0.559
+      },
+      {
+        "name": "Andrew Schulz",
+        "slug": "andrew-schulz",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "riff-heavy"
+        ],
+        "score": 0.619
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "crowd-work",
+        "act-out / character voice",
+        "rant / escalation",
+        "observational",
+        "story",
+        "shock / taboo"
+      ],
+      "act_out_density": "high",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "high",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "d5YUPG3O0A8",
+        "name": "Patrice O'Neal - Elephant in the Room (2011) 1080p Full Comedy Stand Up Show",
+        "kind": "clip"
+      },
+      {
+        "key": "3Xlk99mQW4Y",
+        "name": "Patrice O'Neal 'HBO One Night Stand'",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Bill Burr",
+    "slug": "bill-burr",
+    "primary_category": "standup",
+    "mood_tags": [
+      "raw",
+      "dark humor",
+      "unhinged",
+      "edgy",
+      "witty",
+      "intense",
+      "gritty",
+      "intimate"
+    ],
+    "persona": [
+      "abrasive",
+      "confrontational",
+      "confessional",
+      "self-aware",
+      "neurotic"
+    ],
+    "delivery": [
+      "ranting",
+      "high-energy",
+      "riff-heavy",
+      "conversational"
+    ],
+    "edge": "dark",
+    "first_year": 2008,
+    "last_year": 2025,
+    "active_years_label": "1992–present",
+    "style_description": "Bill Burr delivers blistering, profanity-laced stand-up that blends sharp social commentary with self-deprecating vulnerability. His confrontational rants on relationships, cancel culture, and modern absurdities are delivered with a physical, high-energy style. Known for his unflinching honesty and dark humor, Burr has cultivated a dedicated following through specials and his podcast. While undeniably edgy, his material often reveals a thoughtful, introspective core.",
+    "topics": [
+      "masculinity and men not being allowed emotions",
+      "marriage, dating and his temper",
+      "feminism, #MeToo and 'white women'",
+      "angry 1970s and 80s childhood and his father",
+      "psychedelics and working through his 'demons'",
+      "celebrity worship"
+    ],
+    "similar": [
+      {
+        "name": "Katherine Ryan",
+        "slug": "katherine-ryan",
+        "shared_mood_tags": [
+          "dark",
+          "abrasive",
+          "confessional",
+          "confrontational",
+          "conversational",
+          "high-energy"
+        ],
+        "score": 0.631
+      },
+      {
+        "name": "Bill Hicks",
+        "slug": "bill-hicks",
+        "shared_mood_tags": [
+          "abrasive",
+          "confrontational",
+          "high-energy",
+          "ranting",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.565
+      },
+      {
+        "name": "Christina Pazsitzky",
+        "slug": "christina-pazsitzky",
+        "shared_mood_tags": [
+          "abrasive",
+          "confessional",
+          "confrontational",
+          "conversational",
+          "high-energy",
+          "ranting"
+        ],
+        "score": 0.594
+      },
+      {
+        "name": "Jim Jefferies",
+        "slug": "jim-jefferies",
+        "shared_mood_tags": [
+          "abrasive",
+          "confrontational",
+          "conversational",
+          "ranting",
+          "bit-driven",
+          "long-form storytelling"
+        ],
+        "score": 0.531
+      },
+      {
+        "name": "Doug Stanhope",
+        "slug": "doug-stanhope",
+        "shared_mood_tags": [
+          "abrasive",
+          "confessional",
+          "confrontational",
+          "conversational",
+          "ranting",
+          "riff-heavy"
+        ],
+        "score": 0.565
+      },
+      {
+        "name": "Earthquake",
+        "slug": "earthquake",
+        "shared_mood_tags": [
+          "confessional",
+          "confrontational",
+          "conversational",
+          "high-energy",
+          "ranting",
+          "bit-driven"
+        ],
+        "score": 0.586
+      },
+      {
+        "name": "Paul Mooney",
+        "slug": "paul-mooney",
+        "shared_mood_tags": [
+          "abrasive",
+          "confrontational",
+          "conversational",
+          "ranting",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.536
+      },
+      {
+        "name": "Dave Chappelle",
+        "slug": "dave-chappelle",
+        "shared_mood_tags": [
+          "confrontational",
+          "conversational",
+          "bit-driven",
+          "long-form storytelling",
+          "thematic hour",
+          "act-out / character voice"
+        ],
+        "score": 0.489
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "rant / escalation",
+        "act-out / character voice",
+        "self-deprecation",
+        "story",
+        "crowd-work",
+        "shock / taboo",
+        "misdirection"
+      ],
+      "act_out_density": "high",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "moderate",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "4ucWkz1a2z0",
+        "name": "Bill Burr: Drop Dead Years — HOV Lanes",
+        "kind": "clip"
+      },
+      {
+        "key": "syEux9_ZB7E",
+        "name": "Bill Burr: Drop Dead Years — Official Trailer",
+        "kind": "trailer"
+      }
+    ]
+  },
+  {
+    "name": "Ali Wong",
+    "slug": "ali-wong",
+    "primary_category": "standup",
+    "mood_tags": [
+      "raw",
+      "intimate",
+      "witty",
+      "unhinged",
+      "rewatchable"
+    ],
+    "persona": [
+      "vulgar",
+      "confrontational",
+      "confessional",
+      "charming"
+    ],
+    "delivery": [
+      "high-energy",
+      "fast",
+      "physical",
+      "story-driven"
+    ],
+    "edge": "taboo-heavy",
+    "first_year": 2022,
+    "last_year": 2024,
+    "active_years_label": "2005–present",
+    "style_description": "Ali Wong's comedy is confessional and high-energy, tackling taboo topics like sex, marriage, and divorce with unflinching honesty. Her style blends a conversational delivery with sharp, joke-dense writing, often delivering laugh-out-loud moments from deeply personal experiences. She balances raw vulnerability with an unapologetic edge, making her specials both intimate and riotously funny.",
+    "topics": [
+      "sex, the body and porn",
+      "marriage and gender roles",
+      "aging and the body breaking down",
+      "immigrant family and her mother",
+      "money, breadwinning and wanting to be a housewife"
+    ],
+    "similar": [
+      {
+        "name": "Earthquake",
+        "slug": "earthquake",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "confessional",
+          "confrontational",
+          "vulgar",
+          "high-energy"
+        ],
+        "score": 0.757
+      },
+      {
+        "name": "Jim Jefferies",
+        "slug": "jim-jefferies",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.607
+      },
+      {
+        "name": "Dave Chappelle",
+        "slug": "dave-chappelle",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "confrontational",
+          "vulgar",
+          "story-driven",
+          "bit-driven",
+          "long-form storytelling"
+        ],
+        "score": 0.57
+      },
+      {
+        "name": "Eddie Murphy",
+        "slug": "eddie-murphy",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "vulgar",
+          "high-energy",
+          "physical",
+          "story-driven"
+        ],
+        "score": 0.592
+      },
+      {
+        "name": "Christina Pazsitzky",
+        "slug": "christina-pazsitzky",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "confessional",
+          "confrontational",
+          "vulgar",
+          "high-energy",
+          "story-driven"
+        ],
+        "score": 0.646
+      },
+      {
+        "name": "Bert Kreischer",
+        "slug": "bert-kreischer",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "confessional",
+          "vulgar",
+          "high-energy",
+          "physical",
+          "story-driven"
+        ],
+        "score": 0.604
+      },
+      {
+        "name": "Ken Jeong",
+        "slug": "ken-jeong",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "confessional",
+          "vulgar",
+          "high-energy",
+          "physical"
+        ],
+        "score": 0.617
+      },
+      {
+        "name": "Ron White",
+        "slug": "ron-white",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "confessional",
+          "vulgar",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.585
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "shock / taboo",
+        "story",
+        "self-deprecation",
+        "rant / escalation",
+        "observational",
+        "act-out / character voice"
+      ],
+      "act_out_density": "moderate",
+      "callback_use": "high",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "QC6jhhlzpiw",
+        "name": "Ali Wong: Single Lady — Official Trailer",
+        "kind": "trailer"
+      },
+      {
+        "key": "i9oV16vAt60",
+        "name": "Ali Wong: Don Wong — Official Trailer",
+        "kind": "trailer"
+      }
+    ]
+  },
+  {
+    "name": "Big Jay Oakerson",
+    "slug": "big-jay-oakerson",
+    "primary_category": "podcast",
+    "mood_tags": [
+      "loose",
+      "character-driven",
+      "stand-up",
+      "podcast"
+    ],
+    "persona": [
+      "vulgar",
+      "confrontational",
+      "abrasive",
+      "charming"
+    ],
+    "delivery": [
+      "conversational",
+      "riff-heavy",
+      "fast"
+    ],
+    "edge": "taboo-heavy",
+    "first_year": null,
+    "last_year": null,
+    "active_years_label": "",
+    "style_description": "Oakerson is a stand-up known for crude, off-color, and shock humor delivered with comedic precision, with the New York Times calling him a master of the dirty joke. His material mixes observational comedy, insult comedy, and blue and black comedy, drawing on sex, race relations, current events, pop culture, and self-deprecating observations. He is closely associated with crowd work and an unfiltered, adult-oriented sensibility that embraces vulgarity as a core tool; he also co-hosts the long-running SiriusXM live talk show The Bonfire, a loose, conversational format that extends his off-the-cuff style beyond the stage.",
+    "topics": [
+      "audience members' jobs, relationships and bodies",
+      "race and interracial dynamics in the room",
+      "sex, genitals, porn and bodies",
+      "drinking and 'girl drunk'",
+      "relationship and aging"
+    ],
+    "similar": [
+      {
+        "name": "Andrew Schulz",
+        "slug": "andrew-schulz",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "fast"
+        ],
+        "score": 0.715
+      },
+      {
+        "name": "Michael Che",
+        "slug": "michael-che",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "fast"
+        ],
+        "score": 0.689
+      },
+      {
+        "name": "Matt Rife",
+        "slug": "matt-rife",
+        "shared_mood_tags": [
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.66
+      },
+      {
+        "name": "Andrew Santino",
+        "slug": "andrew-santino",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational"
+        ],
+        "score": 0.662
+      },
+      {
+        "name": "Nate Jackson",
+        "slug": "nate-jackson",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational"
+        ],
+        "score": 0.768
+      },
+      {
+        "name": "Jeff Ross",
+        "slug": "jeff-ross",
+        "shared_mood_tags": [
+          "abrasive",
+          "charming",
+          "confrontational",
+          "conversational",
+          "fast",
+          "riff-heavy"
+        ],
+        "score": 0.647
+      },
+      {
+        "name": "Patrice O'Neal",
+        "slug": "patrice-o-neal",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational"
+        ],
+        "score": 0.645
+      },
+      {
+        "name": "Deon Cole",
+        "slug": "deon-cole",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "riff-heavy"
+        ],
+        "score": 0.623
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "crowd-work",
+        "shock / taboo",
+        "rant / escalation",
+        "act-out / character voice",
+        "observational",
+        "misdirection"
+      ],
+      "act_out_density": "moderate",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "high",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "T12MMZ69Z2Y",
+        "name": "Big Jay Oakerson: THEM (2025) - FULL CROWD WORK SPECIAL P.1",
+        "kind": "clip"
+      },
+      {
+        "key": "1e9GH83u_Gc",
+        "name": "Big Jay Oakerson | Them/They (Full Crowd Work Special)",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Adam Sandler",
+    "slug": "adam-sandler",
+    "primary_category": "standup",
+    "mood_tags": [
+      "surreal",
+      "chaotic",
+      "weird",
+      "warm",
+      "bittersweet",
+      "witty",
+      "charming",
+      "feel-good"
+    ],
+    "persona": [
+      "absurd",
+      "lovable",
+      "vulgar",
+      "theatrical"
+    ],
+    "delivery": [
+      "riff-heavy",
+      "conversational",
+      "physical"
+    ],
+    "edge": "mainstream-edgy",
+    "first_year": 2018,
+    "last_year": 2024,
+    "active_years_label": "1987–present",
+    "style_description": "Adam Sandler's standup is a mix of musical comedy and personal storytelling, delivered with a loose, high-energy charm. His specials balance silly songs with candid reflections, creating a feel-good atmosphere. While later work becomes more raw and chaotic, his core style remains warm and self-deprecating, appealing to fans of his film comedy.",
+    "topics": [
+      "marriage and sex",
+      "kids and parenting",
+      "aging body",
+      "musical-comedy songs",
+      "Chris Farley and friendship tribute",
+      "absurd hypotheticals",
+      "bodily functions and crude sex jokes"
+    ],
+    "similar": [
+      {
+        "name": "Jeff Dunham",
+        "slug": "jeff-dunham",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "absurd",
+          "theatrical",
+          "vulgar",
+          "conversational",
+          "physical"
+        ],
+        "score": 0.581
+      },
+      {
+        "name": "Brian Posehn",
+        "slug": "brian-posehn",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "lovable",
+          "theatrical",
+          "vulgar",
+          "conversational",
+          "riff-heavy"
+        ],
+        "score": 0.529
+      },
+      {
+        "name": "Pablo Francisco",
+        "slug": "pablo-francisco",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "absurd",
+          "theatrical",
+          "vulgar",
+          "physical",
+          "riff-heavy"
+        ],
+        "score": 0.542
+      },
+      {
+        "name": "Eddie Izzard",
+        "slug": "eddie-izzard",
+        "shared_mood_tags": [
+          "absurd",
+          "theatrical",
+          "conversational",
+          "physical",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.478
+      },
+      {
+        "name": "Chelsea Peretti",
+        "slug": "chelsea-peretti",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "absurd",
+          "theatrical",
+          "conversational",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.465
+      },
+      {
+        "name": "Katt Williams",
+        "slug": "katt-williams",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "theatrical",
+          "vulgar",
+          "conversational",
+          "physical",
+          "riff-heavy"
+        ],
+        "score": 0.459
+      },
+      {
+        "name": "Craig Ferguson",
+        "slug": "craig-ferguson",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "lovable",
+          "theatrical",
+          "conversational",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.472
+      },
+      {
+        "name": "Dan Soder",
+        "slug": "dan-soder",
+        "shared_mood_tags": [
+          "absurd",
+          "lovable",
+          "vulgar",
+          "conversational",
+          "physical",
+          "riff-heavy"
+        ],
+        "score": 0.518
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "whimsical hypothetical",
+        "rant / escalation",
+        "act-out / character voice",
+        "shock / taboo",
+        "self-deprecation",
+        "observational"
+      ],
+      "act_out_density": "high",
+      "callback_use": "high",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "FwZ_0YCd8qw",
+        "name": "Adam Sandler: Love You — Official Trailer",
+        "kind": "trailer"
+      },
+      {
+        "key": "e9N6_Tj9u2U",
+        "name": "Adam Sandler: 100% Fresh — Adam Sandler: 100% Fresh | Phone Wallet Keys Official Music Video [HD] | Netflix",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Jim Gaffigan",
+    "slug": "jim-gaffigan",
+    "primary_category": "standup",
+    "mood_tags": [
+      "lighthearted",
+      "charming",
+      "witty",
+      "feel-good",
+      "rewatchable",
+      "warm",
+      "dark humor",
+      "edgy"
+    ],
+    "persona": [
+      "self-deprecating",
+      "lovable",
+      "charming"
+    ],
+    "delivery": [
+      "conversational",
+      "measured",
+      "story-driven"
+    ],
+    "edge": "clean",
+    "first_year": 2009,
+    "last_year": 2024,
+    "active_years_label": "1999–present",
+    "style_description": "Jim Gaffigan is a master of clean, observational comedy, finding hilarious absurdity in everyday topics like food, laziness, and fatherhood. His delightfully self-deprecating persona and signature inner-voice asides create a warm, conversational rhythm. While predominantly lighthearted and family-friendly, recent work shows a willingness to explore darker edges. His material is joke-dense and bit-driven, consistently earning him acclaim as one of the most reliable stand-ups in the business.",
+    "topics": [
+      "weight, appetite, food and bourbon and drinking",
+      "laziness and avoiding exercise",
+      "marriage and being out-of-his-league and a lazy husband",
+      "parenting five kids, travel and middle-class consumer life",
+      "pale appearance and being a clean comedian"
+    ],
+    "similar": [
+      {
+        "name": "Ellen DeGeneres",
+        "slug": "ellen-degeneres",
+        "shared_mood_tags": [
+          "clean",
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "measured"
+        ],
+        "score": 0.692
+      },
+      {
+        "name": "Nate Bargatze",
+        "slug": "nate-bargatze",
+        "shared_mood_tags": [
+          "clean",
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "measured"
+        ],
+        "score": 0.705
+      },
+      {
+        "name": "Jeff Foxworthy",
+        "slug": "jeff-foxworthy",
+        "shared_mood_tags": [
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.674
+      },
+      {
+        "name": "Ryan Hamilton",
+        "slug": "ryan-hamilton",
+        "shared_mood_tags": [
+          "clean",
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "measured"
+        ],
+        "score": 0.699
+      },
+      {
+        "name": "Michael McIntyre",
+        "slug": "michael-mcintyre",
+        "shared_mood_tags": [
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "bit-driven",
+          "joke-dense"
+        ],
+        "score": 0.647
+      },
+      {
+        "name": "Billy Gardell",
+        "slug": "billy-gardell",
+        "shared_mood_tags": [
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "measured",
+          "story-driven"
+        ],
+        "score": 0.766
+      },
+      {
+        "name": "Seth Meyers",
+        "slug": "seth-meyers",
+        "shared_mood_tags": [
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.634
+      },
+      {
+        "name": "Dusty Slay",
+        "slug": "dusty-slay",
+        "shared_mood_tags": [
+          "clean",
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "measured"
+        ],
+        "score": 0.692
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "observational",
+        "self-deprecation",
+        "act-out / character voice",
+        "misdirection",
+        "rant / escalation"
+      ],
+      "act_out_density": "high",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "low"
+    },
+    "videos": [
+      {
+        "key": "1hyn_iw1N5c",
+        "name": "Jim Gaffigan: The Skinny — Childfree Adults",
+        "kind": "clip"
+      },
+      {
+        "key": "55RrllLhxK0",
+        "name": "Jim Gaffigan: The Skinny — Reactions to Weight Loss",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Nate Bargatze",
+    "slug": "nate-bargatze",
+    "primary_category": "standup",
+    "mood_tags": [
+      "charming",
+      "rewatchable",
+      "lighthearted",
+      "warm",
+      "witty",
+      "nostalgic"
+    ],
+    "persona": [
+      "deadpan",
+      "self-deprecating",
+      "lovable",
+      "charming"
+    ],
+    "delivery": [
+      "deadpan",
+      "conversational",
+      "story-driven",
+      "measured"
+    ],
+    "edge": "clean",
+    "first_year": 2015,
+    "last_year": 2024,
+    "active_years_label": "2015–2024",
+    "style_description": "Nate Bargatze delivers clean, deadpan stand-up that finds humor in the mundane details of everyday life. His conversational style and understated delivery make even the simplest observations—like ordering coffee or navigating marriage—hilarious. With a charming, everyman persona, he avoids controversy and instead focuses on universally relatable topics from family to food. The result is a feel-good, highly rewatchable comedy experience that appeals to a wide audience.",
+    "topics": [
+      "marriage and his wife",
+      "dad to his young daughter",
+      "laziness and being out of shape",
+      "self-described stupidity",
+      "drinking mishaps",
+      "chain restaurants and Walmart culture",
+      "distrust of science",
+      "dad the magician and clown",
+      "travel and air-travel hassles",
+      "COVID-era life"
+    ],
+    "similar": [
+      {
+        "name": "Dusty Slay",
+        "slug": "dusty-slay",
+        "shared_mood_tags": [
+          "clean",
+          "charming",
+          "deadpan",
+          "lovable",
+          "self-deprecating",
+          "conversational"
+        ],
+        "score": 0.811
+      },
+      {
+        "name": "Jim Gaffigan",
+        "slug": "jim-gaffigan",
+        "shared_mood_tags": [
+          "clean",
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "measured"
+        ],
+        "score": 0.705
+      },
+      {
+        "name": "Tig Notaro",
+        "slug": "tig-notaro",
+        "shared_mood_tags": [
+          "charming",
+          "deadpan",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "measured"
+        ],
+        "score": 0.697
+      },
+      {
+        "name": "Ellen DeGeneres",
+        "slug": "ellen-degeneres",
+        "shared_mood_tags": [
+          "clean",
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "measured"
+        ],
+        "score": 0.643
+      },
+      {
+        "name": "Kathleen Madigan",
+        "slug": "kathleen-madigan",
+        "shared_mood_tags": [
+          "charming",
+          "deadpan",
+          "lovable",
+          "conversational",
+          "measured",
+          "story-driven"
+        ],
+        "score": 0.649
+      },
+      {
+        "name": "Ryan Hamilton",
+        "slug": "ryan-hamilton",
+        "shared_mood_tags": [
+          "clean",
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "measured"
+        ],
+        "score": 0.628
+      },
+      {
+        "name": "Seth Meyers",
+        "slug": "seth-meyers",
+        "shared_mood_tags": [
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.594
+      },
+      {
+        "name": "Hannibal Buress",
+        "slug": "hannibal-buress",
+        "shared_mood_tags": [
+          "charming",
+          "deadpan",
+          "conversational",
+          "measured",
+          "bit-driven",
+          "long-form storytelling"
+        ],
+        "score": 0.575
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "story",
+        "self-deprecation",
+        "observational",
+        "rant / escalation",
+        "whimsical hypothetical",
+        "misdirection"
+      ],
+      "act_out_density": "moderate",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "low"
+    },
+    "videos": [
+      {
+        "key": "GxrrH8gra_k",
+        "name": "Your Friend, Nate Bargatze — Official Trailer",
+        "kind": "trailer"
+      },
+      {
+        "key": "NHlkP0E62MU",
+        "name": "Nate Bargatze: The Tennessee Kid — Nate Bargatze: The Tennessee Kid | Official Trailer [HD] | Netflix",
+        "kind": "trailer"
+      }
+    ]
+  },
+  {
+    "name": "Taylor Tomlinson",
+    "slug": "taylor-tomlinson",
+    "primary_category": "standup",
+    "mood_tags": [
+      "witty",
+      "charming",
+      "smart",
+      "lighthearted",
+      "rewatchable",
+      "intimate",
+      "cozy"
+    ],
+    "persona": [
+      "confessional",
+      "neurotic",
+      "self-deprecating",
+      "anxious",
+      "charming"
+    ],
+    "delivery": [
+      "conversational",
+      "fast",
+      "riff-heavy"
+    ],
+    "edge": "mainstream-edgy",
+    "first_year": 2020,
+    "last_year": 2026,
+    "active_years_label": "2020–present",
+    "style_description": "Tomlinson delivers candid, confessional stand-up that mines her personal life for self-deprecating and relatable humor. Her material often tackles dating, mental health, and the anxieties of adulthood with a mix of sharp wit and genuine vulnerability. While her edge is clean-to-mainstream, she earns consistent praise for turning personal upheaval into cathartic, funny reflections.",
+    "topics": [
+      "dating apps and single life",
+      "married vs single friends",
+      "therapy and self-sabotage",
+      "anxiety and panic attacks",
+      "bipolar diagnosis and psychiatric medication",
+      "dead mom and family",
+      "introversion",
+      "dad's blunt parenting"
+    ],
+    "similar": [
+      {
+        "name": "Aziz Ansari",
+        "slug": "aziz-ansari",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "anxious",
+          "charming",
+          "confessional",
+          "neurotic",
+          "conversational"
+        ],
+        "score": 0.602
+      },
+      {
+        "name": "John Mulaney",
+        "slug": "john-mulaney",
+        "shared_mood_tags": [
+          "charming",
+          "confessional",
+          "neurotic",
+          "self-deprecating",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.551
+      },
+      {
+        "name": "Beth Stelling",
+        "slug": "beth-stelling",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "charming",
+          "confessional",
+          "self-deprecating",
+          "conversational",
+          "riff-heavy"
+        ],
+        "score": 0.564
+      },
+      {
+        "name": "Kevin Bridges",
+        "slug": "kevin-bridges",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "anxious",
+          "charming",
+          "confessional",
+          "self-deprecating",
+          "conversational"
+        ],
+        "score": 0.588
+      },
+      {
+        "name": "Nikki Glaser",
+        "slug": "nikki-glaser",
+        "shared_mood_tags": [
+          "anxious",
+          "confessional",
+          "self-deprecating",
+          "conversational",
+          "fast",
+          "riff-heavy"
+        ],
+        "score": 0.55
+      },
+      {
+        "name": "Michelle Wolf",
+        "slug": "michelle-wolf",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "conversational",
+          "fast",
+          "riff-heavy",
+          "bit-driven",
+          "joke-dense"
+        ],
+        "score": 0.53
+      },
+      {
+        "name": "Jen Kirkman",
+        "slug": "jen-kirkman",
+        "shared_mood_tags": [
+          "charming",
+          "confessional",
+          "neurotic",
+          "self-deprecating",
+          "conversational",
+          "thematic hour"
+        ],
+        "score": 0.54
+      },
+      {
+        "name": "Ramy Youssef",
+        "slug": "ramy-youssef",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "charming",
+          "confessional",
+          "self-deprecating",
+          "conversational",
+          "riff-heavy"
+        ],
+        "score": 0.566
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "self-deprecation",
+        "story",
+        "observational",
+        "act-out / character voice",
+        "misdirection",
+        "rant / escalation"
+      ],
+      "act_out_density": "moderate",
+      "callback_use": "high",
+      "crowd_work_ratio": "moderate",
+      "profanity_rate": "moderate"
+    },
+    "videos": [
+      {
+        "key": "e4Vj7pAEaiM",
+        "name": "Taylor Tomlinson: Prodigal Daughter — Official Trailer",
+        "kind": "trailer"
+      },
+      {
+        "key": "CsSk1ykuCBo",
+        "name": "Taylor Tomlinson: Have It All — Official Trailer",
+        "kind": "trailer"
+      }
+    ]
+  },
+  {
+    "name": "Jim Jefferies",
+    "slug": "jim-jefferies",
+    "primary_category": "standup",
+    "mood_tags": [
+      "raw",
+      "unhinged",
+      "dark humor",
+      "edgy",
+      "witty",
+      "silly",
+      "rewatchable",
+      "gritty"
+    ],
+    "persona": [
+      "abrasive",
+      "vulgar",
+      "confrontational",
+      "charming"
+    ],
+    "delivery": [
+      "conversational",
+      "ranting",
+      "story-driven",
+      "deadpan"
+    ],
+    "edge": "taboo-heavy",
+    "first_year": 2009,
+    "last_year": 2025,
+    "active_years_label": "2009–Present",
+    "style_description": "Jim Jefferies delivers abrasive, unapologetic stand-up that rants about religion, politics, and personal failings. His style blends dark, taboo-heavy material with raw storytelling, often leaving audiences shocked and laughing. He embodies a confrontational, ranty delivery that pushes boundaries while remaining oddly charming.",
+    "topics": [
+      "drinking and alcoholism",
+      "sex, dating and men vs women",
+      "gun control and America",
+      "disabled friend and the brothel trip",
+      "religion and atheism",
+      "Australian-abroad observations"
+    ],
+    "similar": [
+      {
+        "name": "Tom Segura",
+        "slug": "tom-segura",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "story-driven"
+        ],
+        "score": 0.673
+      },
+      {
+        "name": "Dave Chappelle",
+        "slug": "dave-chappelle",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.598
+      },
+      {
+        "name": "Christina Pazsitzky",
+        "slug": "christina-pazsitzky",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "ranting"
+        ],
+        "score": 0.676
+      },
+      {
+        "name": "Earthquake",
+        "slug": "earthquake",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "ranting"
+        ],
+        "score": 0.683
+      },
+      {
+        "name": "Bill Hicks",
+        "slug": "bill-hicks",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confrontational",
+          "vulgar",
+          "ranting",
+          "bit-driven"
+        ],
+        "score": 0.598
+      },
+      {
+        "name": "Patrice O'Neal",
+        "slug": "patrice-o-neal",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational"
+        ],
+        "score": 0.632
+      },
+      {
+        "name": "Ali Wong",
+        "slug": "ali-wong",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.607
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "story",
+        "rant / escalation",
+        "shock / taboo",
+        "act-out / character voice",
+        "observational",
+        "self-deprecation"
+      ],
+      "act_out_density": "high",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "078p_FjZC_4",
+        "name": "Jim Jefferies: Two Limb Policy — Official Trailer",
+        "kind": "trailer"
+      },
+      {
+        "key": "-5eVxm35ItI",
+        "name": "Jim Jefferies: High n' Dry — Official Trailer",
+        "kind": "trailer"
+      }
+    ]
+  },
+  {
+    "name": "Michael Che",
+    "slug": "michael-che",
+    "primary_category": "standup",
+    "mood_tags": [
+      "smart",
+      "witty",
+      "intimate",
+      "edgy"
+    ],
+    "persona": [
+      "confrontational",
+      "charming",
+      "political",
+      "vulgar"
+    ],
+    "delivery": [
+      "conversational",
+      "riff-heavy",
+      "fast"
+    ],
+    "edge": "taboo-heavy",
+    "first_year": 2016,
+    "last_year": 2018,
+    "active_years_label": "2016–2018",
+    "style_description": "Michael Che combines deadpan delivery with sharp, intellectual wit. His material tackles social issues—inequality, race, politics—with a demand for honesty that is both edgy and absurd. He balances raw observations with a silly undercurrent, never resorting to shouty rants.",
+    "topics": [
+      "race and the N-word",
+      "police and Black Lives Matter",
+      "homophobia and being a 'creep'",
+      "religion and a black Jesus",
+      "Donald Trump",
+      "white women and gentrification",
+      "porn and gender double standards"
+    ],
+    "similar": [
+      {
+        "name": "Andrew Schulz",
+        "slug": "andrew-schulz",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "fast",
+          "riff-heavy"
+        ],
+        "score": 0.653
+      },
+      {
+        "name": "Patrice O'Neal",
+        "slug": "patrice-o-neal",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "riff-heavy"
+        ],
+        "score": 0.648
+      },
+      {
+        "name": "Paul Mooney",
+        "slug": "paul-mooney",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "confrontational",
+          "political",
+          "conversational",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.611
+      },
+      {
+        "name": "Nikki Glaser",
+        "slug": "nikki-glaser",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "vulgar",
+          "conversational",
+          "fast",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.613
+      },
+      {
+        "name": "Deon Cole",
+        "slug": "deon-cole",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "riff-heavy"
+        ],
+        "score": 0.599
+      },
+      {
+        "name": "Big Jay Oakerson",
+        "slug": "big-jay-oakerson",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "fast"
+        ],
+        "score": 0.689
+      },
+      {
+        "name": "Matt Rife",
+        "slug": "matt-rife",
+        "shared_mood_tags": [
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.555
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "crowd-work",
+        "rant / escalation",
+        "observational",
+        "shock / taboo",
+        "whimsical hypothetical"
+      ],
+      "act_out_density": "moderate",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "high",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "BuWmelfSTHI",
+        "name": "Michael Che Matters — Michael Che Matters | Official Trailer [HD] | Netflix",
+        "kind": "trailer"
+      },
+      {
+        "key": "9V1HVfeFpq8",
+        "name": "Michael Che: “Marriage Is for Poor People”",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Dave Chappelle",
+    "slug": "dave-chappelle",
+    "primary_category": "standup",
+    "mood_tags": [
+      "unhinged",
+      "dark humor",
+      "raw",
+      "edgy",
+      "witty",
+      "smart",
+      "rewatchable",
+      "intense"
+    ],
+    "persona": [
+      "theatrical",
+      "confrontational",
+      "intellectual",
+      "vulgar"
+    ],
+    "delivery": [
+      "conversational",
+      "story-driven",
+      "measured"
+    ],
+    "edge": "taboo-heavy",
+    "first_year": 2000,
+    "last_year": 2025,
+    "active_years_label": "1987–present",
+    "style_description": "Dave Chappelle blends razor-sharp observational humor with fearless social commentary, often tackling race, politics, and societal taboos with a mix of deadpan charm and confrontational energy. His specials range from intimate club sets to arena spectacles, featuring long-form stories, absurdist digressions, and an unflinching willingness to push boundaries. While some specials spark controversy for transgressive material, his comic timing and cultural insight remain formidable. At his best, he weaves personal anecdotes with sharp satire, creating some of the most memorable stand-up of his generation.",
+    "topics": [
+      "race and policing in America",
+      "celebrity and his own fame",
+      "transgender and LGBTQ debates",
+      "Bill Cosby and OJ Simpson",
+      "marriage, kids and family life",
+      "Ohio hometown and being heckled"
+    ],
+    "similar": [
+      {
+        "name": "Ricky Gervais",
+        "slug": "ricky-gervais",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "confrontational",
+          "intellectual",
+          "theatrical",
+          "vulgar",
+          "conversational"
+        ],
+        "score": 0.636
+      },
+      {
+        "name": "Jim Jefferies",
+        "slug": "jim-jefferies",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.598
+      },
+      {
+        "name": "Ron White",
+        "slug": "ron-white",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "vulgar",
+          "conversational",
+          "measured",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.618
+      },
+      {
+        "name": "Tom Segura",
+        "slug": "tom-segura",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.593
+      },
+      {
+        "name": "Christina Pazsitzky",
+        "slug": "christina-pazsitzky",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.617
+      },
+      {
+        "name": "Earthquake",
+        "slug": "earthquake",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.619
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "story",
+        "act-out / character voice",
+        "shock / taboo",
+        "observational",
+        "self-deprecation",
+        "misdirection"
+      ],
+      "act_out_density": "high",
+      "callback_use": "high",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "yWDhs-xyC2c",
+        "name": "Dave Chappelle: The Unstoppable... — Now Playing",
+        "kind": "trailer"
+      },
+      {
+        "key": "RWgL63c80X4",
+        "name": "Dave Chappelle: The Dreamer — Official Trailer",
+        "kind": "trailer"
+      }
+    ]
+  },
+  {
+    "name": "Tom Segura",
+    "slug": "tom-segura",
+    "primary_category": "standup",
+    "mood_tags": [
+      "dark humor",
+      "raw",
+      "rewatchable",
+      "witty",
+      "silly",
+      "unhinged",
+      "intimate",
+      "warm"
+    ],
+    "persona": [
+      "abrasive",
+      "vulgar",
+      "confrontational",
+      "deadpan"
+    ],
+    "delivery": [
+      "conversational",
+      "story-driven",
+      "riff-heavy"
+    ],
+    "edge": "taboo-heavy",
+    "first_year": 2014,
+    "last_year": 2025,
+    "active_years_label": "2014–2025",
+    "style_description": "Tom Segura combines a deadpan, conversational delivery with unflinchingly honest stories about family, marriage, and bodily functions. His humor is dark and often taboo, finding catharsis in life's most uncomfortable moments. Drawing from personal experience, he presents himself as a schlubby everyman whose affable demeanor masks a wicked, cynical perspective.",
+    "topics": [
+      "fast food, fatness and shame",
+      "parenting and his kids",
+      "Peruvian mother and aging father",
+      "offending groups and outrage culture",
+      "graphic sex and bodily taboo",
+      "drug overdose stories"
+    ],
+    "similar": [
+      {
+        "name": "Jim Jefferies",
+        "slug": "jim-jefferies",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "story-driven"
+        ],
+        "score": 0.673
+      },
+      {
+        "name": "Ricky Gervais",
+        "slug": "ricky-gervais",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "riff-heavy",
+          "story-driven"
+        ],
+        "score": 0.604
+      },
+      {
+        "name": "Dave Chappelle",
+        "slug": "dave-chappelle",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.593
+      },
+      {
+        "name": "Christina Pazsitzky",
+        "slug": "christina-pazsitzky",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "story-driven"
+        ],
+        "score": 0.626
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "story",
+        "rant / escalation",
+        "shock / taboo",
+        "act-out / character voice",
+        "observational",
+        "self-deprecation"
+      ],
+      "act_out_density": "high",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "Ro_GA5GaJwI",
+        "name": "Tom Segura: Teacher — Official Trailer",
+        "kind": "trailer"
+      },
+      {
+        "key": "DJktsLoUPfY",
+        "name": "Tom Segura: Teacher — The Making of Tom Segura: Teacher | Netflix is a Joke",
+        "kind": "behind the scenes"
+      }
+    ]
+  },
+  {
+    "name": "D.L. Hughley",
+    "slug": "d-l-hughley",
+    "primary_category": "standup",
+    "mood_tags": [
+      "warm",
+      "charming",
+      "rewatchable"
+    ],
+    "persona": [
+      "confrontational",
+      "political",
+      "vulgar",
+      "abrasive"
+    ],
+    "delivery": [
+      "high-energy",
+      "physical",
+      "ranting",
+      "story-driven"
+    ],
+    "edge": "taboo-heavy",
+    "first_year": 2000,
+    "last_year": 2000,
+    "active_years_label": "1991–present",
+    "style_description": "D.L. Hughley delivers high-energy, conversational stand-up that blends sharp social observation with a charming, self-deprecating persona. His set in The Original Kings of Comedy is a mix of relatable anecdotes and pointed commentary on race and relationships, delivered with a charismatic, crowd-pleasing flair. The R-rated material is playful yet punchy, creating a warm and rowdy atmosphere.",
+    "topics": [
+      "race and racial double standards",
+      "2008 presidential candidates and Obama",
+      "immigration and a Mexican 'wall'",
+      "use of the n-word and political correctness",
+      "celebrity scandals",
+      "Hurricane Katrina and class",
+      "marriage, sex, and men vs women",
+      "erectile-dysfunction drugs",
+      "extended audience crowd-work"
+    ],
+    "similar": [
+      {
+        "name": "Bill Hicks",
+        "slug": "bill-hicks",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confrontational",
+          "political",
+          "vulgar",
+          "high-energy"
+        ],
+        "score": 0.656
+      },
+      {
+        "name": "Patrice O'Neal",
+        "slug": "patrice-o-neal",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confrontational",
+          "vulgar",
+          "physical",
+          "story-driven"
+        ],
+        "score": 0.638
+      },
+      {
+        "name": "Paul Mooney",
+        "slug": "paul-mooney",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confrontational",
+          "political",
+          "ranting",
+          "bit-driven"
+        ],
+        "score": 0.597
+      },
+      {
+        "name": "Jim Jefferies",
+        "slug": "jim-jefferies",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confrontational",
+          "vulgar",
+          "ranting",
+          "story-driven"
+        ],
+        "score": 0.556
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "act-out / character voice",
+        "rant / escalation",
+        "observational",
+        "crowd-work",
+        "shock / taboo",
+        "story"
+      ],
+      "act_out_density": "very high",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "high",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "JAa2gANm4KM",
+        "name": "The Original Kings of Comedy — The Original Kings of Comedy - Trailer",
+        "kind": "trailer"
+      },
+      {
+        "key": "AivvsAyad-M",
+        "name": "D.L. Hughley: Reset",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Andrew Santino",
+    "slug": "andrew-santino",
+    "primary_category": "standup",
+    "mood_tags": [
+      "witty",
+      "lighthearted",
+      "rewatchable",
+      "unhinged",
+      "raw",
+      "edgy"
+    ],
+    "persona": [
+      "abrasive",
+      "confrontational",
+      "vulgar",
+      "charming"
+    ],
+    "delivery": [
+      "high-energy",
+      "conversational",
+      "riff-heavy",
+      "physical"
+    ],
+    "edge": "taboo-heavy",
+    "first_year": 2019,
+    "last_year": 2025,
+    "active_years_label": "2019–present",
+    "style_description": "Andrew Santino delivers high-energy, conversational stand-up with a sharp, confrontational edge. He veers between unhinged rants about politics and sex, and lighthearted, self-deprecating takes on modern life. His background as a podcaster infuses his specials with a loose, riff-heavy feel, making each hour feel like a chaotic yet intimate hang. Santino’s comedy is best suited for those who enjoy a blend of raw honesty and witty charm.",
+    "topics": [
+      "COVID and antivaxxers",
+      "prostate exams and his own anal and masturbation habits",
+      "political both-sidesing",
+      "race and 'white people shit'",
+      "comedian-audience complicity contract",
+      "marriage, fertility struggles and porn",
+      "men vs. women and gender dynamics",
+      "growing up Irish-Catholic in Chicago",
+      "homelessness LA vs Chicago"
+    ],
+    "similar": [
+      {
+        "name": "Jim Jefferies",
+        "slug": "jim-jefferies",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational"
+        ],
+        "score": 0.596
+      },
+      {
+        "name": "Andrew Schulz",
+        "slug": "andrew-schulz",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "high-energy"
+        ],
+        "score": 0.641
+      },
+      {
+        "name": "Patrice O'Neal",
+        "slug": "patrice-o-neal",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational"
+        ],
+        "score": 0.642
+      },
+      {
+        "name": "Ali Wong",
+        "slug": "ali-wong",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "high-energy",
+          "physical"
+        ],
+        "score": 0.609
+      },
+      {
+        "name": "Christina Pazsitzky",
+        "slug": "christina-pazsitzky",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "high-energy"
+        ],
+        "score": 0.614
+      },
+      {
+        "name": "Eddie Murphy",
+        "slug": "eddie-murphy",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "charming",
+          "vulgar",
+          "high-energy",
+          "physical"
+        ],
+        "score": 0.549
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "shock / taboo",
+        "act-out / character voice",
+        "rant / escalation",
+        "self-deprecation",
+        "misdirection",
+        "crowd-work"
+      ],
+      "act_out_density": "high",
+      "callback_use": "high",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "-y2zTo8R3Jg",
+        "name": "Andrew Santino: White Noise — Official Trailer",
+        "kind": "trailer"
+      },
+      {
+        "key": "hU8mcSyTXd8",
+        "name": "Cheeseburger — Andrew Santino on extinct animals.",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Ricky Gervais",
+    "slug": "ricky-gervais",
+    "primary_category": "standup",
+    "mood_tags": [
+      "witty",
+      "dark humor",
+      "edgy",
+      "unhinged",
+      "absurd",
+      "silly",
+      "raw",
+      "bleak"
+    ],
+    "persona": [
+      "confrontational",
+      "intellectual",
+      "vulgar",
+      "theatrical"
+    ],
+    "delivery": [
+      "conversational",
+      "theatrical",
+      "story-driven",
+      "riff-heavy"
+    ],
+    "edge": "taboo-heavy",
+    "first_year": 2006,
+    "last_year": 2025,
+    "active_years_label": "1983–present",
+    "style_description": "Ricky Gervais is a master of deadpan provocation, wielding an unapologetic stage persona to dissect celebrity culture, mortality, and political correctness. His comedy blends intellectual superiority with childish glee, often pushing the boundaries of taste to elicit nervous laughs. Each special feels like a curated argument, where long setups lead to audacious payoffs that challenge audience sensibilities. While undeniably witty and sharp, his material can veer into mean-spirited territory for those unprepared for the ride.",
+    "topics": [
+      "free speech, offense and backlash to his own jokes",
+      "atheism, religion and death",
+      "trans and identity politics and 'woke'",
+      "dogs and animals vs humans",
+      "celebrity and the Golden Globes",
+      "AI and the end of humanity"
+    ],
+    "similar": [
+      {
+        "name": "Dave Chappelle",
+        "slug": "dave-chappelle",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "confrontational",
+          "intellectual",
+          "theatrical",
+          "vulgar",
+          "conversational"
+        ],
+        "score": 0.636
+      },
+      {
+        "name": "Tom Segura",
+        "slug": "tom-segura",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "riff-heavy",
+          "story-driven"
+        ],
+        "score": 0.604
+      },
+      {
+        "name": "Jim Jefferies",
+        "slug": "jim-jefferies",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.532
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "whimsical hypothetical",
+        "act-out / character voice",
+        "shock / taboo",
+        "observational",
+        "rant / escalation",
+        "misdirection"
+      ],
+      "act_out_density": "high",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "oboycGuXtuI",
+        "name": "Ricky Gervais: Mortality — Sneak Peek",
+        "kind": "clip"
+      },
+      {
+        "key": "sm9AG0TCQ9E",
+        "name": "Ricky Gervais: Armageddon — Official Clip",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Andrew Schulz",
+    "slug": "andrew-schulz",
+    "primary_category": "standup",
+    "mood_tags": [
+      "raw",
+      "witty",
+      "intimate",
+      "rewatchable",
+      "edgy",
+      "unhinged",
+      "dark humor"
+    ],
+    "persona": [
+      "confrontational",
+      "abrasive",
+      "vulgar",
+      "charming"
+    ],
+    "delivery": [
+      "high-energy",
+      "fast",
+      "riff-heavy"
+    ],
+    "edge": "mainstream-edgy",
+    "first_year": 2022,
+    "last_year": 2025,
+    "active_years_label": "2022–2025",
+    "style_description": "Andrew Schulz delivers high-energy, unapologetic stand-up with a heavy emphasis on crowd work. His material dives into taboo topics like race and gender with a confrontational yet playful edge. Recent special LIFE shows a more personal, intimate side while maintaining his raw comedic voice.",
+    "topics": [
+      "politics and Trump-era culture",
+      "race and racial stereotypes",
+      "abortion and gender politics",
+      "sex, birth control, and male and female dynamics",
+      "true-crime and serial killers",
+      "audience couples"
+    ],
+    "similar": [
+      {
+        "name": "Michael Che",
+        "slug": "michael-che",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "fast",
+          "riff-heavy"
+        ],
+        "score": 0.653
+      },
+      {
+        "name": "Andrew Santino",
+        "slug": "andrew-santino",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "high-energy"
+        ],
+        "score": 0.641
+      },
+      {
+        "name": "Patrice O'Neal",
+        "slug": "patrice-o-neal",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "riff-heavy"
+        ],
+        "score": 0.619
+      },
+      {
+        "name": "Matt Rife",
+        "slug": "matt-rife",
+        "shared_mood_tags": [
+          "charming",
+          "confrontational",
+          "vulgar",
+          "high-energy",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.598
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "crowd-work",
+        "shock / taboo",
+        "rant / escalation",
+        "observational"
+      ],
+      "act_out_density": "moderate",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "high",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "03LyjOA3ztM",
+        "name": "Andrew Schulz: LIFE — Trailer",
+        "kind": "trailer"
+      },
+      {
+        "key": "rCZkp023MdY",
+        "name": "Andrew Schulz - INFAMOUS (2022) FULL SPECIAL",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Katherine Ryan",
+    "slug": "katherine-ryan",
+    "primary_category": "standup",
+    "mood_tags": [
+      "witty",
+      "smart",
+      "edgy",
+      "intimate",
+      "hopeful",
+      "silly",
+      "charming",
+      "lighthearted"
+    ],
+    "persona": [
+      "confrontational",
+      "charming",
+      "political",
+      "abrasive",
+      "confessional"
+    ],
+    "delivery": [
+      "conversational",
+      "high-energy",
+      "riff-heavy",
+      "theatrical"
+    ],
+    "edge": "dark",
+    "first_year": 2017,
+    "last_year": 2019,
+    "active_years_label": "2017–2019",
+    "style_description": "Katherine Ryan delivers a sharp, cynical brand of stand-up that is equally charming and vulnerable. Her material draws on personal experiences with relationships, aging, and motherhood, delivered with a conversational precision that feels both spontaneous and meticulously crafted. She balances dark observations with an upbeat, self-deprecating energy.",
+    "topics": [
+      "single mother by choice",
+      "men, dating and refusing to settle down",
+      "feminism, double standards and the male gaze",
+      "precocious British daughter Violet",
+      "celebrity culture",
+      "rape culture and powerful predators",
+      "trashy Canadian hometown of Sarnia and her family",
+      "aging as liberation for women",
+      "school-run rivalry with 'Jane'"
+    ],
+    "similar": [
+      {
+        "name": "Bill Burr",
+        "slug": "bill-burr",
+        "shared_mood_tags": [
+          "dark",
+          "abrasive",
+          "confessional",
+          "confrontational",
+          "conversational",
+          "high-energy"
+        ],
+        "score": 0.631
+      },
+      {
+        "name": "Beth Stelling",
+        "slug": "beth-stelling",
+        "shared_mood_tags": [
+          "charming",
+          "confessional",
+          "political",
+          "conversational",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.568
+      },
+      {
+        "name": "Bill Hicks",
+        "slug": "bill-hicks",
+        "shared_mood_tags": [
+          "abrasive",
+          "confrontational",
+          "political",
+          "high-energy",
+          "riff-heavy",
+          "theatrical"
+        ],
+        "score": 0.53
+      },
+      {
+        "name": "Jim Jefferies",
+        "slug": "jim-jefferies",
+        "shared_mood_tags": [
+          "abrasive",
+          "charming",
+          "confrontational",
+          "conversational",
+          "bit-driven",
+          "long-form storytelling"
+        ],
+        "score": 0.499
+      },
+      {
+        "name": "Aziz Ansari",
+        "slug": "aziz-ansari",
+        "shared_mood_tags": [
+          "charming",
+          "confessional",
+          "conversational",
+          "high-energy",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.5
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "crowd-work",
+        "rant / escalation",
+        "self-deprecation",
+        "act-out / character voice",
+        "story",
+        "shock / taboo",
+        "misdirection"
+      ],
+      "act_out_density": "high",
+      "callback_use": "high",
+      "crowd_work_ratio": "high",
+      "profanity_rate": "high"
+    },
+    "videos": [
+      {
+        "key": "DIQWyUhFh-k",
+        "name": "Katherine Ryan: Glitter Room — Katherine Ryan: Glitter Room | Official Trailer [HD] | Netflix",
+        "kind": "trailer"
+      },
+      {
+        "key": "i1iNZ4XukhE",
+        "name": "Katherine Ryan: In Trouble — Katherine Ryan: In Trouble | Official Trailer [HD] | Netflix",
+        "kind": "trailer"
+      }
+    ]
+  },
+  {
+    "name": "Bill Hicks",
+    "slug": "bill-hicks",
+    "primary_category": "standup",
+    "mood_tags": [
+      "smart",
+      "dark humor",
+      "unhinged",
+      "raw",
+      "intense",
+      "edgy",
+      "gripping",
+      "bittersweet"
+    ],
+    "persona": [
+      "abrasive",
+      "confrontational",
+      "intellectual",
+      "political",
+      "vulgar"
+    ],
+    "delivery": [
+      "ranting",
+      "riff-heavy",
+      "high-energy",
+      "theatrical"
+    ],
+    "edge": "dark",
+    "first_year": 1988,
+    "last_year": 2004,
+    "active_years_label": "1978–present",
+    "style_description": "Bill Hicks delivered blistering, philosophical rants against consumerism, religion, and political hypocrisy. His style blended righteous anger with absurdity, delivered at a rapid-fire pace that kept audiences off-balance. A master of dark, taboo-heavy comedy, he aimed to provoke thought as much as laughter.",
+    "topics": [
+      "smoking, death and non-smokers' false sense of immortality",
+      "war, the military and government",
+      "religious hypocrisy",
+      "drugs and anti-corporate rage",
+      "sex, pornography, censorship and the body",
+      "American ignorance, the South and media and news"
+    ],
+    "similar": [
+      {
+        "name": "D.L. Hughley",
+        "slug": "d-l-hughley",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confrontational",
+          "political",
+          "vulgar",
+          "high-energy"
+        ],
+        "score": 0.656
+      },
+      {
+        "name": "Jim Jefferies",
+        "slug": "jim-jefferies",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confrontational",
+          "vulgar",
+          "ranting",
+          "bit-driven"
+        ],
+        "score": 0.598
+      },
+      {
+        "name": "Doug Stanhope",
+        "slug": "doug-stanhope",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confrontational",
+          "political",
+          "vulgar",
+          "ranting"
+        ],
+        "score": 0.64
+      },
+      {
+        "name": "Bill Burr",
+        "slug": "bill-burr",
+        "shared_mood_tags": [
+          "abrasive",
+          "confrontational",
+          "high-energy",
+          "ranting",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.565
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "rant / escalation",
+        "act-out / character voice",
+        "shock / taboo",
+        "observational",
+        "story",
+        "crowd-work"
+      ],
+      "act_out_density": "high",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "moderate",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "fSnp_DxHNyE",
+        "name": "Bill Hicks: Sane Man — Bill Hicks—Pockets of Humanity",
+        "kind": "clip"
+      },
+      {
+        "key": "LfkykU1EfJM",
+        "name": "30 Minutes of Bill Hicks: Relentless",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Christina Pazsitzky",
+    "slug": "christina-pazsitzky",
+    "primary_category": "standup",
+    "mood_tags": [
+      "raw",
+      "dark humor",
+      "warm"
+    ],
+    "persona": [
+      "abrasive",
+      "confessional",
+      "vulgar",
+      "confrontational"
+    ],
+    "delivery": [
+      "high-energy",
+      "conversational",
+      "ranting",
+      "story-driven"
+    ],
+    "edge": "taboo-heavy",
+    "first_year": 2017,
+    "last_year": 2022,
+    "active_years_label": "2017–2022",
+    "style_description": "Christina Pazsitzky delivers a raw, darkly hilarious brand of stand-up rooted in her own life experiences. She blends unflinching honesty about motherhood and aging with a warm, confessional delivery that reveals a generous heart beneath the filth. Her comedy feels like an intimate, unhinged conversation with a brutally funny friend.",
+    "topics": [
+      "motherhood, childbirth and 'mom tits'",
+      "marriage and post-marriage sex and blow jobs",
+      "Midwestern dads",
+      "millennials vs Gen X latchkey upbringing",
+      "Eastern Bloc immigrant parents and a racist dad",
+      "non-binary gender and political correctness",
+      "grammar pet peeves",
+      "death, celebrities and a fantasy 'last cruise'"
+    ],
+    "similar": [
+      {
+        "name": "Jim Jefferies",
+        "slug": "jim-jefferies",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "ranting"
+        ],
+        "score": 0.676
+      },
+      {
+        "name": "Earthquake",
+        "slug": "earthquake",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "confessional",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "high-energy"
+        ],
+        "score": 0.75
+      },
+      {
+        "name": "Dave Chappelle",
+        "slug": "dave-chappelle",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.617
+      },
+      {
+        "name": "Tom Segura",
+        "slug": "tom-segura",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "story-driven"
+        ],
+        "score": 0.626
+      },
+      {
+        "name": "Bill Burr",
+        "slug": "bill-burr",
+        "shared_mood_tags": [
+          "abrasive",
+          "confessional",
+          "confrontational",
+          "conversational",
+          "high-energy",
+          "ranting"
+        ],
+        "score": 0.594
+      },
+      {
+        "name": "Ali Wong",
+        "slug": "ali-wong",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "confessional",
+          "confrontational",
+          "vulgar",
+          "high-energy",
+          "story-driven"
+        ],
+        "score": 0.646
+      },
+      {
+        "name": "Bert Kreischer",
+        "slug": "bert-kreischer",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confessional",
+          "vulgar",
+          "conversational",
+          "high-energy"
+        ],
+        "score": 0.597
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "self-deprecation",
+        "shock / taboo",
+        "rant / escalation",
+        "act-out / character voice",
+        "observational",
+        "story"
+      ],
+      "act_out_density": "high",
+      "callback_use": "high",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "1NDyzCzg40E",
+        "name": "Christina P: Mother Inferior — Christina P: Mother Inferior | Official Trailer [HD] | Netflix",
+        "kind": "trailer"
+      },
+      {
+        "key": "bqU7DX1vQNY",
+        "name": "Christina Pazsitzky - Middle School Girl Fight - This Is Not Happening - Uncensored",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Doug Stanhope",
+    "slug": "doug-stanhope",
+    "primary_category": "standup",
+    "mood_tags": [
+      "dark humor",
+      "raw",
+      "unhinged",
+      "gritty",
+      "edgy",
+      "intense",
+      "witty",
+      "silly"
+    ],
+    "persona": [
+      "abrasive",
+      "confrontational",
+      "confessional",
+      "vulgar",
+      "political"
+    ],
+    "delivery": [
+      "ranting",
+      "conversational",
+      "riff-heavy"
+    ],
+    "edge": "taboo-heavy",
+    "first_year": 2002,
+    "last_year": 2017,
+    "active_years_label": "2002–2017",
+    "style_description": "Doug Stanhope delivers unhinged, taboo-heavy rants with a self-destructive edge. His comedy feels like a booze-soaked, late-night confession, tackling subjects from anti-conformity to vasectomies without filter. Fans of dark, intense stand-up will find his anger and absurdity both cathartic and challenging.",
+    "topics": [
+      "drinking and self-destruction",
+      "mother's assisted suicide",
+      "atheism and AA and rehab as fraud",
+      "anti-natalism and overpopulation",
+      "charity and 'raising awareness' as empty symbolism",
+      "drugs and addiction-as-choice",
+      "death and aging",
+      "taboo provocation"
+    ],
+    "similar": [
+      {
+        "name": "Bill Hicks",
+        "slug": "bill-hicks",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confrontational",
+          "political",
+          "vulgar",
+          "ranting"
+        ],
+        "score": 0.64
+      },
+      {
+        "name": "Jim Jefferies",
+        "slug": "jim-jefferies",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "ranting"
+        ],
+        "score": 0.602
+      },
+      {
+        "name": "Bill Burr",
+        "slug": "bill-burr",
+        "shared_mood_tags": [
+          "abrasive",
+          "confessional",
+          "confrontational",
+          "conversational",
+          "ranting",
+          "riff-heavy"
+        ],
+        "score": 0.565
+      },
+      {
+        "name": "Paul Mooney",
+        "slug": "paul-mooney",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confrontational",
+          "political",
+          "conversational",
+          "ranting"
+        ],
+        "score": 0.597
+      },
+      {
+        "name": "Tom Segura",
+        "slug": "tom-segura",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "riff-heavy"
+        ],
+        "score": 0.575
+      },
+      {
+        "name": "Christina Pazsitzky",
+        "slug": "christina-pazsitzky",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confessional",
+          "confrontational",
+          "vulgar",
+          "conversational"
+        ],
+        "score": 0.596
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "rant / escalation",
+        "shock / taboo",
+        "self-deprecation",
+        "story",
+        "act-out / character voice"
+      ],
+      "act_out_density": "moderate",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "Ssojwbvb7RE",
+        "name": "Doug Stanhope: Beer Hall Putsch — Doug Stanhope: Beer Hall Putsch",
+        "kind": "trailer"
+      },
+      {
+        "key": "H_rbBF2DvIs",
+        "name": "Doug Stanhope: No Refunds — Doug Stanhope: No Refunds - Trailer",
+        "kind": "trailer"
+      }
+    ]
+  },
+  {
+    "name": "Earthquake",
+    "slug": "earthquake",
+    "primary_category": "standup",
+    "mood_tags": [
+      "silly",
+      "lighthearted",
+      "rewatchable"
+    ],
+    "persona": [
+      "confessional",
+      "vulgar",
+      "confrontational",
+      "charming"
+    ],
+    "delivery": [
+      "high-energy",
+      "story-driven",
+      "ranting",
+      "conversational"
+    ],
+    "edge": "taboo-heavy",
+    "first_year": 2022,
+    "last_year": 2022,
+    "active_years_label": "2022",
+    "style_description": "Earthquake delivers conversational stand-up with a warm, silly energy. His material often draws on personal experiences about health, aging, and celebrity culture, finding humor in everyday life. With a likable, self-deprecating persona, he connects easily with audiences. His compact sets feel intimate and easygoing.",
+    "topics": [
+      "marriage and never leaving and commitment",
+      "race and being Black in America",
+      "kids, child support and bad parenting",
+      "jail, the justice system and the death penalty",
+      "health, aging and working out"
+    ],
+    "similar": [
+      {
+        "name": "Ali Wong",
+        "slug": "ali-wong",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "confessional",
+          "confrontational",
+          "vulgar",
+          "high-energy"
+        ],
+        "score": 0.757
+      },
+      {
+        "name": "Jim Jefferies",
+        "slug": "jim-jefferies",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "ranting"
+        ],
+        "score": 0.683
+      },
+      {
+        "name": "Christina Pazsitzky",
+        "slug": "christina-pazsitzky",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "confessional",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "high-energy"
+        ],
+        "score": 0.75
+      },
+      {
+        "name": "Dave Chappelle",
+        "slug": "dave-chappelle",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.619
+      },
+      {
+        "name": "Bill Burr",
+        "slug": "bill-burr",
+        "shared_mood_tags": [
+          "confessional",
+          "confrontational",
+          "conversational",
+          "high-energy",
+          "ranting",
+          "bit-driven"
+        ],
+        "score": 0.586
+      },
+      {
+        "name": "Ron White",
+        "slug": "ron-white",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "confessional",
+          "vulgar",
+          "conversational",
+          "story-driven"
+        ],
+        "score": 0.607
+      },
+      {
+        "name": "Tom Segura",
+        "slug": "tom-segura",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.589
+      },
+      {
+        "name": "Bert Kreischer",
+        "slug": "bert-kreischer",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "confessional",
+          "vulgar",
+          "conversational",
+          "high-energy",
+          "story-driven"
+        ],
+        "score": 0.59
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "rant / escalation",
+        "act-out / character voice",
+        "story",
+        "observational",
+        "shock / taboo",
+        "self-deprecation"
+      ],
+      "act_out_density": "high",
+      "callback_use": "high",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "no39xUWqhQk",
+        "name": "Keep Ya Head Up, And Ya Ass Down”- Earthquake - Full Special",
+        "kind": "clip"
+      },
+      {
+        "key": "-XqH24X-7gM",
+        "name": "Earthquake - About Got Damn Time Show",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Paul Mooney",
+    "slug": "paul-mooney",
+    "primary_category": "standup",
+    "mood_tags": [
+      "dark humor",
+      "edgy",
+      "raw",
+      "unhinged",
+      "witty"
+    ],
+    "persona": [
+      "confrontational",
+      "political",
+      "abrasive",
+      "theatrical"
+    ],
+    "delivery": [
+      "riff-heavy",
+      "conversational",
+      "ranting"
+    ],
+    "edge": "taboo-heavy",
+    "first_year": 1979,
+    "last_year": 2014,
+    "active_years_label": "",
+    "style_description": "Paul Mooney's comedy is confrontational, political, and unflinchingly honest. He delivers blistering rants on race, religion, and celebrity with a raw, taboo-heavy edge. His persona is abrasive yet intellectual, turning uncomfortable truths into cathartic laughter. A master writer for Richard Pryor, Mooney's own stand-up carries that same fearless DNA.",
+    "topics": [
+      "race and American racism",
+      "white behavior and privilege",
+      "celebrities and Hollywood",
+      "n-word, slavery and Black history",
+      "media portrayals of Black people"
+    ],
+    "similar": [
+      {
+        "name": "Michael Che",
+        "slug": "michael-che",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "confrontational",
+          "political",
+          "conversational",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.611
+      },
+      {
+        "name": "Bill Hicks",
+        "slug": "bill-hicks",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confrontational",
+          "political",
+          "ranting",
+          "riff-heavy"
+        ],
+        "score": 0.579
+      },
+      {
+        "name": "Doug Stanhope",
+        "slug": "doug-stanhope",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confrontational",
+          "political",
+          "conversational",
+          "ranting"
+        ],
+        "score": 0.597
+      },
+      {
+        "name": "D.L. Hughley",
+        "slug": "d-l-hughley",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confrontational",
+          "political",
+          "ranting",
+          "bit-driven"
+        ],
+        "score": 0.597
+      },
+      {
+        "name": "Bill Burr",
+        "slug": "bill-burr",
+        "shared_mood_tags": [
+          "abrasive",
+          "confrontational",
+          "conversational",
+          "ranting",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.536
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "rant / escalation",
+        "observational",
+        "act-out / character voice",
+        "shock / taboo",
+        "crowd-work"
+      ],
+      "act_out_density": "moderate",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "moderate",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "5Y2q31vVCck",
+        "name": "🎟️ Paul Mooney: A Piece of My Mind - RAW Stand-Up Comedy Special!",
+        "kind": "clip"
+      },
+      {
+        "key": "ecc90ykI5sY",
+        "name": "Paul Mooney: It's the End of the World!",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Eddie Murphy",
+    "slug": "eddie-murphy",
+    "primary_category": "standup",
+    "mood_tags": [
+      "raw",
+      "edgy",
+      "intense",
+      "unhinged",
+      "wild",
+      "witty"
+    ],
+    "persona": [
+      "theatrical",
+      "vulgar",
+      "abrasive",
+      "charming"
+    ],
+    "delivery": [
+      "physical",
+      "high-energy",
+      "story-driven",
+      "theatrical"
+    ],
+    "edge": "taboo-heavy",
+    "first_year": 1983,
+    "last_year": 1987,
+    "active_years_label": "1976–present",
+    "style_description": "Eddie Murphy's stand-up is a high-octane, profane roller coaster of sharp observations and spot-on impressions. He commands the stage with swaggering confidence, delivering taboo-heavy rants on sex, relationships, and family life that defined the 1980s comedy landscape. His rapid-fire delivery and physicality make even dated material land with infectious energy. Raw and Delirious remain essential viewing for fans of confrontational, in-your-face humor.",
+    "topics": [
+      "sex and sexual prime",
+      "fear of gay people and AIDS",
+      "childhood discipline",
+      "family cookouts and relatives",
+      "race and anatomy stereotypes",
+      "singers vs comedians",
+      "celebrity impressions",
+      "horror movies and 'white people stay in the house'"
+    ],
+    "similar": [
+      {
+        "name": "Ken Jeong",
+        "slug": "ken-jeong",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "charming",
+          "theatrical",
+          "vulgar",
+          "high-energy"
+        ],
+        "score": 0.627
+      },
+      {
+        "name": "Bert Kreischer",
+        "slug": "bert-kreischer",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "vulgar",
+          "high-energy",
+          "physical",
+          "story-driven"
+        ],
+        "score": 0.596
+      },
+      {
+        "name": "Jim Jefferies",
+        "slug": "jim-jefferies",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "charming",
+          "vulgar",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.549
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "act-out / character voice",
+        "story",
+        "shock / taboo",
+        "observational",
+        "rant / escalation"
+      ],
+      "act_out_density": "very high",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "rZu7bYiXryg",
+        "name": "Eddie Murphy Raw — Eddie Murphy Raw - Trailer",
+        "kind": "trailer"
+      },
+      {
+        "key": "v6bCxkkR_Vw",
+        "name": "Eddie Murphy Raw — Eddie Murphy: Raw (1987) - Trailer [4K]",
+        "kind": "trailer"
+      }
+    ]
+  },
+  {
+    "name": "Bert Kreischer",
+    "slug": "bert-kreischer",
+    "primary_category": "standup",
+    "mood_tags": [
+      "rewatchable",
+      "silly",
+      "lighthearted",
+      "wild",
+      "charming",
+      "feel-good",
+      "gross",
+      "unhinged"
+    ],
+    "persona": [
+      "confessional",
+      "vulgar",
+      "self-deprecating",
+      "lovable",
+      "abrasive"
+    ],
+    "delivery": [
+      "high-energy",
+      "story-driven",
+      "physical",
+      "conversational"
+    ],
+    "edge": "taboo-heavy",
+    "first_year": 2016,
+    "last_year": 2025,
+    "active_years_label": "1997–present",
+    "style_description": "Bert Kreischer is a high-energy storyteller who mines his own life for outrageous, often embarrassing anecdotes. His shirtless, sweaty persona and infectious laugh create a party atmosphere, with a mix of self-deprecation and exaggerated bravado. The comedy leans less on tight punchlines and more on immersive, long-form tales that feel like a friend recounting wild experiences.",
+    "topics": [
+      "blunt brutally-honest wife LeeAnn",
+      "two daughters",
+      "body and being fat and gross",
+      "buying guns in LA",
+      "sex and graphic porn",
+      "rescue pets and a purebred dog",
+      "weed and getting too high",
+      "weed-eating dad and the owl",
+      "race and getting recognized",
+      "bad parent"
+    ],
+    "similar": [
+      {
+        "name": "Eddie Murphy",
+        "slug": "eddie-murphy",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "vulgar",
+          "high-energy",
+          "physical",
+          "story-driven"
+        ],
+        "score": 0.596
+      },
+      {
+        "name": "Ali Wong",
+        "slug": "ali-wong",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "confessional",
+          "vulgar",
+          "high-energy",
+          "physical",
+          "story-driven"
+        ],
+        "score": 0.604
+      },
+      {
+        "name": "Tom Segura",
+        "slug": "tom-segura",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "vulgar",
+          "conversational",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.559
+      },
+      {
+        "name": "Jim Jefferies",
+        "slug": "jim-jefferies",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "vulgar",
+          "conversational",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.543
+      },
+      {
+        "name": "Christina Pazsitzky",
+        "slug": "christina-pazsitzky",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confessional",
+          "vulgar",
+          "conversational",
+          "high-energy"
+        ],
+        "score": 0.597
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "story",
+        "self-deprecation",
+        "shock / taboo",
+        "act-out / character voice",
+        "rant / escalation",
+        "whimsical hypothetical"
+      ],
+      "act_out_density": "high",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "i53yLgI8Hq0",
+        "name": "Bert Kreischer: Lucky — Official Trailer",
+        "kind": "trailer"
+      },
+      {
+        "key": "TOy3HSracQE",
+        "name": "Bert Kreischer: Razzle Dazzle — Official Trailer",
+        "kind": "trailer"
+      }
+    ]
+  },
+  {
+    "name": "Ken Jeong",
+    "slug": "ken-jeong",
+    "primary_category": "standup",
+    "mood_tags": [
+      "witty",
+      "intimate",
+      "inspiring",
+      "raw"
+    ],
+    "persona": [
+      "theatrical",
+      "abrasive",
+      "vulgar",
+      "confessional",
+      "charming"
+    ],
+    "delivery": [
+      "high-energy",
+      "riff-heavy",
+      "story-driven",
+      "physical"
+    ],
+    "edge": "taboo-heavy",
+    "first_year": 2019,
+    "last_year": 2019,
+    "active_years_label": "1997–present",
+    "style_description": "Ken Jeong delivers high-energy, conversational stand-up that leans into personal stories from his acting career and medical past. His style is intimate and confessional, blending feel-good charm with occasional rawness. The comedy is more story-driven than joke-dense, with a charismatic stage presence.",
+    "topics": [
+      "quitting medicine for acting",
+      "Hangover and playing Mr. Chow",
+      "wife 'Tran Ho' and their marriage",
+      "Asian-American identity and representation",
+      "meeting presidents and celebrities",
+      "small-penis self-deprecation",
+      "doing real medicine at gigs",
+      "wife's breast cancer survival"
+    ],
+    "similar": [
+      {
+        "name": "Eddie Murphy",
+        "slug": "eddie-murphy",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "charming",
+          "theatrical",
+          "vulgar",
+          "high-energy"
+        ],
+        "score": 0.627
+      },
+      {
+        "name": "Ali Wong",
+        "slug": "ali-wong",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "confessional",
+          "vulgar",
+          "high-energy",
+          "physical"
+        ],
+        "score": 0.617
+      },
+      {
+        "name": "Andrew Santino",
+        "slug": "andrew-santino",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "charming",
+          "vulgar",
+          "high-energy",
+          "physical"
+        ],
+        "score": 0.576
+      },
+      {
+        "name": "Bert Kreischer",
+        "slug": "bert-kreischer",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "confessional",
+          "vulgar",
+          "high-energy",
+          "physical"
+        ],
+        "score": 0.548
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "crowd-work",
+        "story",
+        "self-deprecation",
+        "act-out / character voice",
+        "shock / taboo",
+        "one-liner"
+      ],
+      "act_out_density": "high",
+      "callback_use": "high",
+      "crowd_work_ratio": "high",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "P2sYRVhO9VA",
+        "name": "Ken Jeong: You Complete Me, Ho — Ken Jeong: You Complete Me, Ho | Official Trailer [HD] | Netflix",
+        "kind": "trailer"
+      },
+      {
+        "key": "f3m2_i16V1E",
+        "name": "Ken Jeong - Best Medicine | FULL COMEDY SPECIAL",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Ron White",
+    "slug": "ron-white",
+    "primary_category": "standup",
+    "mood_tags": [
+      "witty",
+      "rewatchable",
+      "raw",
+      "silly",
+      "lighthearted",
+      "warm",
+      "unhinged",
+      "feel-good"
+    ],
+    "persona": [
+      "charming",
+      "vulgar",
+      "confessional"
+    ],
+    "delivery": [
+      "conversational",
+      "story-driven",
+      "measured"
+    ],
+    "edge": "taboo-heavy",
+    "first_year": 2003,
+    "last_year": 2025,
+    "active_years_label": "2003–2025",
+    "style_description": "Ron White blends Southern charm with sharp observational humor, often delivered with a cigar in hand and a glass of scotch. His storytelling style weaves personal anecdotes into hilarious rants about marriage, life on the road, and the absurdities of everyday life. A Blue Collar Comedy Tour veteran, White's signature punchline 'You can't fix stupid' epitomizes his no-nonsense, irreverent approach.",
+    "topics": [
+      "drinking and DUI checkpoints",
+      "aging and being 61",
+      "wealth and Beverly Hills life",
+      "wife and marriage friction",
+      "gay culture and his ownsexuality",
+      "geese and animal observations",
+      "porn and sex toys and crude anatomy bits",
+      "stand-up career and comedy peers"
+    ],
+    "similar": [
+      {
+        "name": "Dave Chappelle",
+        "slug": "dave-chappelle",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "vulgar",
+          "conversational",
+          "measured",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.618
+      },
+      {
+        "name": "Jim Jefferies",
+        "slug": "jim-jefferies",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "vulgar",
+          "conversational",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.552
+      },
+      {
+        "name": "Ali Wong",
+        "slug": "ali-wong",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "confessional",
+          "vulgar",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.585
+      },
+      {
+        "name": "Earthquake",
+        "slug": "earthquake",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "confessional",
+          "vulgar",
+          "conversational",
+          "story-driven"
+        ],
+        "score": 0.607
+      },
+      {
+        "name": "Eddie Murphy",
+        "slug": "eddie-murphy",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "vulgar",
+          "story-driven",
+          "bit-driven",
+          "long-form storytelling"
+        ],
+        "score": 0.526
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "story",
+        "one-liner",
+        "observational",
+        "self-deprecation",
+        "shock / taboo"
+      ],
+      "act_out_density": "moderate",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "68hvA_vR-0Q",
+        "name": "Ron White: If You Quit Listening, I'll Shut Up — Ron White: If You Quit Listening I’ll Shut Up | Stand-up Special Trailer [HD] | Netflix",
+        "kind": "trailer"
+      },
+      {
+        "key": "UbXeskHuAA0",
+        "name": "Ron White: A Little Unprofessional — Ron White - A Little Unprofessional Preview",
+        "kind": "teaser"
+      }
+    ]
+  },
+  {
+    "name": "Matt Rife",
+    "slug": "matt-rife",
+    "primary_category": "standup",
+    "mood_tags": [
+      "lighthearted",
+      "rewatchable",
+      "witty",
+      "chaotic",
+      "charming",
+      "silly",
+      "edgy"
+    ],
+    "persona": [
+      "charming",
+      "confrontational",
+      "vulgar"
+    ],
+    "delivery": [
+      "conversational",
+      "riff-heavy",
+      "high-energy"
+    ],
+    "edge": "mainstream-edgy",
+    "first_year": 2021,
+    "last_year": 2025,
+    "active_years_label": "2010–present",
+    "style_description": "Matt Rife's comedy is high-energy and riff-heavy, centered on crowd work and cheeky self-awareness. His material often tackles dating, social media, and his own good looks with a blend of charm and confrontation. Expect chaotic, laugh-out-loud moments driven by audience interaction and a rapid-fire delivery.",
+    "topics": [
+      "dating red flags",
+      "gym culture and masculinity,",
+      "gay men admired in an envy frame",
+      "cancel culture and offense",
+      "family and sexual embarrassment"
+    ],
+    "similar": [
+      {
+        "name": "Katt Williams",
+        "slug": "katt-williams",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "high-energy"
+        ],
+        "score": 0.63
+      },
+      {
+        "name": "Andrew Schulz",
+        "slug": "andrew-schulz",
+        "shared_mood_tags": [
+          "charming",
+          "confrontational",
+          "vulgar",
+          "high-energy",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.598
+      },
+      {
+        "name": "Jeff Ross",
+        "slug": "jeff-ross",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "charming",
+          "confrontational",
+          "conversational",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.589
+      },
+      {
+        "name": "Michael Che",
+        "slug": "michael-che",
+        "shared_mood_tags": [
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.555
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "crowd-work",
+        "shock / taboo",
+        "observational",
+        "rant / escalation",
+        "act-out / character voice"
+      ],
+      "act_out_density": "moderate",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "high",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "H6EY0Ct3bvw",
+        "name": "Matt Rife: Unwrapped - A Christmas Crowd Work Special — UNWRAPPED CHRISTMAS SPECIAL | Matt Rife",
+        "kind": "trailer"
+      },
+      {
+        "key": "YW-IMRc0Agg",
+        "name": "Matt Rife: Lucid - A Crowd Work Special — Official Trailer",
+        "kind": "trailer"
+      }
+    ]
+  },
+  {
+    "name": "Nate Jackson",
+    "slug": "nate-jackson",
+    "primary_category": "standup",
+    "mood_tags": [
+      "loose",
+      "stand-up",
+      "podcast"
+    ],
+    "persona": [
+      "confrontational",
+      "charming",
+      "vulgar",
+      "abrasive"
+    ],
+    "delivery": [
+      "fast",
+      "riff-heavy",
+      "high-energy",
+      "conversational"
+    ],
+    "edge": "taboo-heavy",
+    "first_year": null,
+    "last_year": null,
+    "active_years_label": "",
+    "style_description": "Nate Jackson is a high-energy stand-up whose live shows lean heavily on improvised crowd work, a skill that earned him a large TikTok and YouTube following through viral clips. His sets are story-driven, riffing on family, culture, and internet life with fast pacing and tight tags, often built on the spot from audience interaction. A Tacoma native who founded the Super Funny Comedy Club, he balances polished written material with spontaneous bits, and released the Netflix special Super Funny; he also hosts the OpinioNATEd podcast and has appeared in series like Curb Your Enthusiasm and Wild 'N Out, but his core identity remains the interactive club performer.",
+    "topics": [
+      "relationship crowd work",
+      "race and ethnicity of crowd members",
+      "interracial couples and mixed-race identity",
+      "sex and relationship advice to men",
+      "white-people culture and stereotypes",
+      "ghosts and witchcraft by ethnicity",
+      "recurring 'clone' and imagined inner-monologue voice"
+    ],
+    "similar": [
+      {
+        "name": "Andrew Schulz",
+        "slug": "andrew-schulz",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "fast"
+        ],
+        "score": 0.689
+      },
+      {
+        "name": "Andrew Santino",
+        "slug": "andrew-santino",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational"
+        ],
+        "score": 0.664
+      },
+      {
+        "name": "Matt Rife",
+        "slug": "matt-rife",
+        "shared_mood_tags": [
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "high-energy",
+          "riff-heavy"
+        ],
+        "score": 0.639
+      },
+      {
+        "name": "Big Jay Oakerson",
+        "slug": "big-jay-oakerson",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "abrasive",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational"
+        ],
+        "score": 0.768
+      },
+      {
+        "name": "Michael Che",
+        "slug": "michael-che",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "fast"
+        ],
+        "score": 0.562
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "crowd-work",
+        "act-out / character voice",
+        "rant / escalation",
+        "shock / taboo",
+        "misdirection"
+      ],
+      "act_out_density": "high",
+      "callback_use": "high",
+      "crowd_work_ratio": "high",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "fCiZBJXsYHw",
+        "name": "Nate Jackson's Netflix Is A Joke Fest Edition Crowd Work Joint",
+        "kind": "clip"
+      },
+      {
+        "key": "eARA_fHKRSA",
+        "name": "Hilarious Crowd Work By Nate Jackson - Comedian Nate Jackson - Chocolate Sundaes Stand Up Comedy",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Jeff Ross",
+    "slug": "jeff-ross",
+    "primary_category": "standup",
+    "mood_tags": [
+      "dark humor",
+      "raw",
+      "unsettling",
+      "gritty",
+      "intense",
+      "bleak",
+      "unhinged",
+      "edgy"
+    ],
+    "persona": [
+      "confrontational",
+      "abrasive",
+      "charming"
+    ],
+    "delivery": [
+      "conversational",
+      "riff-heavy",
+      "fast"
+    ],
+    "edge": "mainstream-edgy",
+    "first_year": 2008,
+    "last_year": 2025,
+    "active_years_label": "1986–present",
+    "style_description": "Jeff Ross is the 'Roastmaster General,' delivering blistering insult comedy with a dark, unapologetic edge. His specials often see him roasting willing and unwilling participants, from celebrities to prison inmates, with a raw intensity that borders on confrontational. Expect rapid-fire jabs, taboo topics, and a chaotic energy that leaves no one unscathed. Not for the faint of heart, but cathartic for those who appreciate comedy without guardrails.",
+    "topics": [
+      "roasting an audience volunteer",
+      "insult riffs on appearance and jobs",
+      "mock-romantic love poems performed to a piano",
+      "playful gay-panic ribbing of a male audience member"
+    ],
+    "similar": [
+      {
+        "name": "Matt Rife",
+        "slug": "matt-rife",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "charming",
+          "confrontational",
+          "conversational",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.589
+      },
+      {
+        "name": "Michelle Wolf",
+        "slug": "michelle-wolf",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "abrasive",
+          "confrontational",
+          "conversational",
+          "fast",
+          "riff-heavy"
+        ],
+        "score": 0.549
+      },
+      {
+        "name": "Big Jay Oakerson",
+        "slug": "big-jay-oakerson",
+        "shared_mood_tags": [
+          "abrasive",
+          "charming",
+          "confrontational",
+          "conversational",
+          "fast",
+          "riff-heavy"
+        ],
+        "score": 0.647
+      },
+      {
+        "name": "Michael Che",
+        "slug": "michael-che",
+        "shared_mood_tags": [
+          "charming",
+          "confrontational",
+          "conversational",
+          "fast",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.504
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "crowd-work",
+        "one-liner",
+        "misdirection",
+        "rant / escalation"
+      ],
+      "act_out_density": "moderate",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "high",
+      "profanity_rate": "moderate"
+    },
+    "videos": [
+      {
+        "key": "ZFqmR1KW0is",
+        "name": "Jeff Ross - No Offense - Larry the Toll booth operator",
+        "kind": "clip"
+      },
+      {
+        "key": "r-sagEnTXI4",
+        "name": "Why Would Anyone Want to Become a Police Officer Today? - Jeff Ross Roasts Cops",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Deon Cole",
+    "slug": "deon-cole",
+    "primary_category": "standup",
+    "mood_tags": [
+      "witty",
+      "rewatchable",
+      "raw",
+      "lighthearted",
+      "absurd",
+      "smart",
+      "charming"
+    ],
+    "persona": [
+      "vulgar",
+      "charming",
+      "confrontational",
+      "confessional"
+    ],
+    "delivery": [
+      "conversational",
+      "riff-heavy",
+      "crowd-work"
+    ],
+    "edge": "taboo-heavy",
+    "first_year": 2016,
+    "last_year": 2019,
+    "active_years_label": "1998–present",
+    "style_description": "Deon Cole delivers sharp, intelligent stand-up with a conversational and measured delivery. His comedy balances absurd observations with easy charm, often tackling race and everyday life with wit and insight. His style is both thought-provoking and feel-good, making his specials highly rewatchable.",
+    "topics": [
+      "aging and getting older",
+      "sex and relationships",
+      "dating older and 'vintage' women",
+      "race and Black and white cultural differences",
+      "gender dynamics and gentleman expectations",
+      "loss of his mother"
+    ],
+    "similar": [
+      {
+        "name": "Michael Che",
+        "slug": "michael-che",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "riff-heavy"
+        ],
+        "score": 0.599
+      },
+      {
+        "name": "Patrice O'Neal",
+        "slug": "patrice-o-neal",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "riff-heavy"
+        ],
+        "score": 0.612
+      },
+      {
+        "name": "Ali Wong",
+        "slug": "ali-wong",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "confessional",
+          "confrontational",
+          "vulgar",
+          "bit-driven"
+        ],
+        "score": 0.576
+      },
+      {
+        "name": "Earthquake",
+        "slug": "earthquake",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "confessional",
+          "confrontational",
+          "vulgar",
+          "conversational"
+        ],
+        "score": 0.605
+      },
+      {
+        "name": "Matt Rife",
+        "slug": "matt-rife",
+        "shared_mood_tags": [
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.562
+      },
+      {
+        "name": "Jim Jefferies",
+        "slug": "jim-jefferies",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "bit-driven"
+        ],
+        "score": 0.512
+      },
+      {
+        "name": "Nikki Glaser",
+        "slug": "nikki-glaser",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "confessional",
+          "vulgar",
+          "conversational",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.545
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "observational",
+        "act-out / character voice",
+        "rant / escalation",
+        "crowd-work",
+        "shock / taboo",
+        "self-deprecation"
+      ],
+      "act_out_density": "high",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "high",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "V-yJZGQAl1U",
+        "name": "Deon Cole: Cole Hearted — Deon Cole: Cole Hearted | Official Trailer | Netflix",
+        "kind": "trailer"
+      },
+      {
+        "key": "BWnwBX_fxMk",
+        "name": "Questions That Will Blow Your Mind - Deon Cole",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Jeff Dunham",
+    "slug": "jeff-dunham",
+    "primary_category": "standup",
+    "mood_tags": [
+      "silly",
+      "absurd",
+      "camp",
+      "lighthearted",
+      "rewatchable",
+      "dark humor",
+      "chaotic",
+      "wild"
+    ],
+    "persona": [
+      "theatrical",
+      "vulgar",
+      "absurd"
+    ],
+    "delivery": [
+      "theatrical",
+      "physical",
+      "conversational"
+    ],
+    "edge": "mainstream-edgy",
+    "first_year": 2007,
+    "last_year": 2024,
+    "active_years_label": "1981–present",
+    "style_description": "Jeff Dunham fuses ventriloquism with stand-up, bringing a cast of politically incorrect puppet characters to life. His act is high-energy and theatrical, with each puppet offering a distinct abrasive persona that skewers American society, family life, and current events. The humor lands somewhere between broad camp and sharp satire, often delighting crowds while dividing critics.",
+    "topics": [
+      "marriage and aging love life",
+      "drinking and rednecks",
+      "topical politics — Biden Pelosi, cancellation jokes",
+      "Valentine's Day and online dating",
+      "casting his puppets as A Christmas Carol characters"
+    ],
+    "similar": [
+      {
+        "name": "Adam Sandler",
+        "slug": "adam-sandler",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "absurd",
+          "theatrical",
+          "vulgar",
+          "conversational",
+          "physical"
+        ],
+        "score": 0.581
+      },
+      {
+        "name": "Pablo Francisco",
+        "slug": "pablo-francisco",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "absurd",
+          "theatrical",
+          "vulgar",
+          "physical",
+          "bit-driven"
+        ],
+        "score": 0.628
+      },
+      {
+        "name": "Eddie Izzard",
+        "slug": "eddie-izzard",
+        "shared_mood_tags": [
+          "absurd",
+          "theatrical",
+          "conversational",
+          "physical",
+          "bit-driven",
+          "sketch-adjacent"
+        ],
+        "score": 0.531
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "act-out / character voice",
+        "one-liner",
+        "misdirection",
+        "shock / taboo",
+        "observational"
+      ],
+      "act_out_density": "very high",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "moderate"
+    },
+    "videos": [
+      {
+        "key": "gZFRTJTfUl8",
+        "name": "Jeff Dunham's Scrooged-Up Holiday Special — Jeff Dunham Stand-Up First Look",
+        "kind": "clip"
+      },
+      {
+        "key": "ym-YEsuCm1g",
+        "name": "Jeff Dunham's Scrooged-Up Holiday Special — Official Trailer",
+        "kind": "trailer"
+      }
+    ]
+  },
+  {
+    "name": "Brian Posehn",
+    "slug": "brian-posehn",
+    "primary_category": "standup",
+    "mood_tags": [
+      "silly",
+      "absurd",
+      "dark humor",
+      "raw",
+      "edgy",
+      "rewatchable",
+      "nostalgic",
+      "gross"
+    ],
+    "persona": [
+      "self-deprecating",
+      "vulgar",
+      "lovable",
+      "theatrical"
+    ],
+    "delivery": [
+      "conversational",
+      "story-driven",
+      "riff-heavy"
+    ],
+    "edge": "mainstream-edgy",
+    "first_year": 2007,
+    "last_year": 2017,
+    "active_years_label": "2007–2017",
+    "style_description": "Brian Posehn delivers deadpan, self-deprecating comedy through the lens of a heavy metal-loving nerd. His material often veers between the absurdly silly and the darkly profane, tackling aging, fatherhood, and dead heroes with a mix of childlike glee and dry wit. Expect rants about bad music, Comic-Con, and the indignities of getting older, all delivered with a lovable, shambling charm. Fans of alternative comedy circles will find a familiar, anarchic spirit in his work.",
+    "topics": [
+      "weight gain and aging body during COVID",
+      "penis, body image and bodily functions",
+      "6'7\" nerd and metalhead",
+      "celebrity man-crush on Dwayne 'The Rock' Johnson",
+      "marriage, son, and dogs",
+      "low-stakes political grumbling about MAGA and QAnon merch"
+    ],
+    "similar": [
+      {
+        "name": "Craig Ferguson",
+        "slug": "craig-ferguson",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "lovable",
+          "self-deprecating",
+          "theatrical",
+          "conversational",
+          "riff-heavy"
+        ],
+        "score": 0.696
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "self-deprecation",
+        "story",
+        "rant / escalation",
+        "act-out / character voice",
+        "whimsical hypothetical"
+      ],
+      "act_out_density": "moderate",
+      "callback_use": "high",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "2cRPE4_tBck",
+        "name": "Posehn 25x2 — Brian Posehn: 25x2 trailer",
+        "kind": "trailer"
+      },
+      {
+        "key": "YACippNlVGA",
+        "name": "Brian Posehn | Posehna Non Grata (Full Comedy Special)",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Pablo Francisco",
+    "slug": "pablo-francisco",
+    "primary_category": "standup",
+    "mood_tags": [
+      "silly",
+      "absurd",
+      "wild",
+      "rewatchable",
+      "chaotic"
+    ],
+    "persona": [
+      "theatrical",
+      "absurd",
+      "charming",
+      "vulgar"
+    ],
+    "delivery": [
+      "physical",
+      "riff-heavy",
+      "fast",
+      "high-energy"
+    ],
+    "edge": "mainstream-edgy",
+    "first_year": 2003,
+    "last_year": 2004,
+    "active_years_label": "2003–2004",
+    "style_description": "Pablo Francisco's stand-up is a kinetic fusion of vocal impressions, sound effects, and observational humor delivered at a rapid pace. His sets are joke-dense and physically animated, trawling pop culture, relationships, and everyday life for material that he transforms into absurd, often chaotic routines. With a theatrical flair, he creates mini-soundscapes and parodies that prioritize laughter over introspection.",
+    "topics": [
+      "movies, movie-trailer voiceovers and action stars",
+      "music, R&B and love songs and porn music",
+      "dating, sex and Mexican and 'psycho' girlfriends",
+      "Latino identity and stereotypes",
+      "celebrities and pop-culture figures"
+    ],
+    "similar": [
+      {
+        "name": "Jeff Dunham",
+        "slug": "jeff-dunham",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "absurd",
+          "theatrical",
+          "vulgar",
+          "physical",
+          "bit-driven"
+        ],
+        "score": 0.628
+      },
+      {
+        "name": "Eddie Izzard",
+        "slug": "eddie-izzard",
+        "shared_mood_tags": [
+          "absurd",
+          "charming",
+          "theatrical",
+          "physical",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.55
+      },
+      {
+        "name": "Adam Sandler",
+        "slug": "adam-sandler",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "absurd",
+          "theatrical",
+          "vulgar",
+          "physical",
+          "riff-heavy"
+        ],
+        "score": 0.542
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "act-out / character voice",
+        "observational",
+        "one-liner",
+        "rant / escalation",
+        "misdirection"
+      ],
+      "act_out_density": "very high",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "high"
+    },
+    "videos": [
+      {
+        "key": "RrwaI2vZpFs",
+        "name": "Pablo Francisco - Bits & Pieces - Full Stand Up",
+        "kind": "clip"
+      },
+      {
+        "key": "Jlg5MO3lx6A",
+        "name": "Living with a Male Stripper - Pablo Francisco",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Eddie Izzard",
+    "slug": "eddie-izzard",
+    "primary_category": "standup",
+    "mood_tags": [
+      "witty",
+      "absurd",
+      "rewatchable",
+      "smart",
+      "charming",
+      "nostalgic",
+      "silly"
+    ],
+    "persona": [
+      "absurd",
+      "intellectual",
+      "theatrical",
+      "charming"
+    ],
+    "delivery": [
+      "riff-heavy",
+      "conversational",
+      "theatrical",
+      "physical"
+    ],
+    "edge": "soft-to-medium",
+    "first_year": 1994,
+    "last_year": 2003,
+    "active_years_label": "1982–present",
+    "style_description": "Eddie Izzard's stand-up is a whirlwind of intellectual absurdity, weaving historical and religious tangents into a stream-of-consciousness monologue. Her theatrical flair—often in full makeup and heels—adds a layer of playful gender-bending to her erudite comedy. Expect rapid-fire riffs on everything from ancient empires to modern language, delivered with charm and a wink.",
+    "topics": [
+      "history, empires and the World Wars",
+      "religion, the Church of England and the Pope",
+      "pop culture",
+      "transvestite and executive transvestite identity",
+      "absurdity of everyday objects, animals and institutions"
+    ],
+    "similar": [
+      {
+        "name": "Hannibal Buress",
+        "slug": "hannibal-buress",
+        "shared_mood_tags": [
+          "absurd",
+          "charming",
+          "intellectual",
+          "conversational",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.561
+      },
+      {
+        "name": "Jeff Dunham",
+        "slug": "jeff-dunham",
+        "shared_mood_tags": [
+          "absurd",
+          "theatrical",
+          "conversational",
+          "physical",
+          "bit-driven",
+          "sketch-adjacent"
+        ],
+        "score": 0.531
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "whimsical hypothetical",
+        "act-out / character voice",
+        "rant / escalation",
+        "misdirection",
+        "observational"
+      ],
+      "act_out_density": "very high",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "moderate"
+    },
+    "videos": [
+      {
+        "key": "QRB_GhLXCds",
+        "name": "Eddie Izzard - Dress To Kill Show in1999.",
+        "kind": "clip"
+      },
+      {
+        "key": "PVH0gZO5lq0",
+        "name": "Eddie Izzard \"Cake or Death\" Sketch From Dress to Kill",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Chelsea Peretti",
+    "slug": "chelsea-peretti",
+    "primary_category": "standup",
+    "mood_tags": [
+      "weird",
+      "smart",
+      "warm",
+      "absurd"
+    ],
+    "persona": [
+      "absurd",
+      "neurotic",
+      "self-deprecating",
+      "theatrical",
+      "confrontational"
+    ],
+    "delivery": [
+      "riff-heavy",
+      "theatrical",
+      "high-energy",
+      "conversational"
+    ],
+    "edge": "mainstream-edgy",
+    "first_year": 2014,
+    "last_year": 2018,
+    "active_years_label": "2012–present",
+    "style_description": "Chelsea Peretti’s stand-up is a deadpan detonation of the mundane, blending sharp observational humor with theatrical cutaways and character work. She paints a weirdly relatable world where everyday absurdities are laid bare, often with a self-mocking grin and a subversive twist. Her comedy feels both intimate and larger-than-life, leaving audiences laughing at the insanity of the ordinary.",
+    "topics": [
+      "social anxiety and hating parties and small talk",
+      "gender and the absurdity of masculinity",
+      "internet culture, comments, dick pics",
+      "dating, love, marriage skepticism",
+      "female comedian",
+      "dog and her grandmother"
+    ],
+    "similar": [
+      {
+        "name": "Adam Sandler",
+        "slug": "adam-sandler",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "absurd",
+          "theatrical",
+          "conversational",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.465
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "act-out / character voice",
+        "whimsical hypothetical",
+        "self-deprecation",
+        "observational",
+        "shock / taboo",
+        "rant / escalation"
+      ],
+      "act_out_density": "very high",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "high"
+    },
+    "videos": [
+      {
+        "key": "wdnHJtqpxVo",
+        "name": "Chelsea Peretti: One of the Greats — Chelsea Peretti: One of the Greats | Official Trailer [HD] | Netflix",
+        "kind": "trailer"
+      },
+      {
+        "key": "zKK0-BpS-rQ",
+        "name": "\"Come On, Who Cares?\" – Chelsea Peretti - Full Special",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Katt Williams",
+    "slug": "katt-williams",
+    "primary_category": "standup",
+    "mood_tags": [
+      "raw",
+      "unhinged",
+      "rewatchable",
+      "wild",
+      "witty",
+      "chaotic",
+      "edgy",
+      "gritty"
+    ],
+    "persona": [
+      "theatrical",
+      "charming",
+      "confrontational",
+      "vulgar"
+    ],
+    "delivery": [
+      "riff-heavy",
+      "high-energy",
+      "physical",
+      "conversational"
+    ],
+    "edge": "mainstream-edgy",
+    "first_year": 2006,
+    "last_year": 2024,
+    "active_years_label": "1990–present",
+    "style_description": "Katt Williams delivers high-energy, confrontational stand-up that blends streetwise swagger with sharp social commentary. His style is raw, unhinged, and unapologetically abrasive, often exploring race, politics, and aging with a darkly comedic edge. Across seven specials, he has maintained a persona that is part pimp philosopher, part chaotic truth-teller, making his sets wild, rewatchable, and not for the faint of heart.",
+    "topics": [
+      "race and being Black in America",
+      "Trump-era politics and the news cycle",
+      "aging and the body breaking down",
+      "sex, Viagra and relationships",
+      "fast food brands getting 'aggressive'",
+      "local crowd-work riffing on the host city",
+      "drugs, weed and jail",
+      "technology, Siri and Alexa and 'robot' partners"
+    ],
+    "similar": [
+      {
+        "name": "Matt Rife",
+        "slug": "matt-rife",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "charming",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "high-energy"
+        ],
+        "score": 0.63
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "crowd-work",
+        "observational",
+        "act-out / character voice",
+        "rant / escalation",
+        "one-liner"
+      ],
+      "act_out_density": "very high",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "high",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "TozX3UUPVt4",
+        "name": "Katt Williams: Woke Foke — Official Trailer",
+        "kind": "trailer"
+      },
+      {
+        "key": "W9lXBUlgbvI",
+        "name": "Katt Williams: Great America — Katt Williams: Great America | Official Trailer [HD] | Netflix",
+        "kind": "trailer"
+      }
+    ]
+  },
+  {
+    "name": "Craig Ferguson",
+    "slug": "craig-ferguson",
+    "primary_category": "standup",
+    "mood_tags": [
+      "witty",
+      "intimate",
+      "absurd",
+      "dark humor",
+      "rewatchable",
+      "charming",
+      "silly",
+      "chaotic"
+    ],
+    "persona": [
+      "charming",
+      "self-deprecating",
+      "theatrical",
+      "lovable"
+    ],
+    "delivery": [
+      "conversational",
+      "riff-heavy",
+      "theatrical",
+      "story-driven"
+    ],
+    "edge": "mainstream-edgy",
+    "first_year": 2013,
+    "last_year": 2024,
+    "active_years_label": "1980–present",
+    "style_description": "Craig Ferguson's stand-up is a stream-of-consciousness rollercoaster, blending cheeky wit with absurd tangents. His intimate delivery makes you feel like you're sharing a drink with a mischievous friend who riffs on everything from history to bodily functions. Expect loosely connected stories, dark humor, and a late-night talk show vibe that’s equal parts charming and unhinged.",
+    "topics": [
+      "immigrating to America and becoming a citizen",
+      "Scotland and his mother",
+      "addiction and rehab",
+      "Hollywood absurdity and celebrity",
+      "aging and his body",
+      "sex and his anatomy"
+    ],
+    "similar": [
+      {
+        "name": "Brian Posehn",
+        "slug": "brian-posehn",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "lovable",
+          "self-deprecating",
+          "theatrical",
+          "conversational",
+          "riff-heavy"
+        ],
+        "score": 0.696
+      },
+      {
+        "name": "John Mulaney",
+        "slug": "john-mulaney",
+        "shared_mood_tags": [
+          "charming",
+          "self-deprecating",
+          "theatrical",
+          "riff-heavy",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.558
+      },
+      {
+        "name": "Seth Meyers",
+        "slug": "seth-meyers",
+        "shared_mood_tags": [
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "story-driven",
+          "theatrical"
+        ],
+        "score": 0.602
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "story",
+        "act-out / character voice",
+        "rant / escalation",
+        "self-deprecation",
+        "whimsical hypothetical",
+        "observational"
+      ],
+      "act_out_density": "high",
+      "callback_use": "high",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "high"
+    },
+    "videos": [
+      {
+        "key": "m9Xp-WM-Kg8",
+        "name": "Craig Ferguson: I'm So Happy — I'm So Happy | Craig Ferguson | Full Stand-up Special",
+        "kind": "trailer"
+      },
+      {
+        "key": "hYY_GOu79IE",
+        "name": "Craig Ferguson: Tickle Fight — Craig Ferguson: Tickle Fight | Official Trailer [HD] | Netflix",
+        "kind": "trailer"
+      }
+    ]
+  },
+  {
+    "name": "Dan Soder",
+    "slug": "dan-soder",
+    "primary_category": "standup",
+    "mood_tags": [
+      "witty",
+      "charming",
+      "intimate",
+      "raw",
+      "rewatchable"
+    ],
+    "persona": [
+      "self-deprecating",
+      "vulgar",
+      "lovable",
+      "confessional",
+      "absurd"
+    ],
+    "delivery": [
+      "conversational",
+      "physical",
+      "riff-heavy",
+      "story-driven"
+    ],
+    "edge": "dark",
+    "first_year": 2019,
+    "last_year": 2019,
+    "active_years_label": "2019",
+    "style_description": "Dan Soder's stand-up is conversational and intimate, drawing heavily from his own life—especially his relationship with his father. His delivery is charming and self-deprecating, finding both humor and pathos in everyday situations. While his specials are limited, 'Son of a Gary' is a complete showcase of his talent for blending wit and heart.",
+    "topics": [
+      "alcoholic, absent, now-dead father and dead-dad jokes",
+      "single mom and the porn-printer story",
+      "mom's abusive boyfriend Joe",
+      "growing up a child of divorce and 'white trash' Colorado",
+      "getting older, being 36-40, less horny, loving sleep",
+      "weed, edibles, mushrooms, and getting high in the shower",
+      "sex, crushes, talking dirty, and his 'fucked-up childhood = better sex' theory",
+      "beloved 92-year-old grandmother",
+      "'mall clown' and lowbrow about comedy as art",
+      "aliens, hypochondria, and his desperate need to be liked"
+    ],
+    "similar": [
+      {
+        "name": "Bert Kreischer",
+        "slug": "bert-kreischer",
+        "shared_mood_tags": [
+          "confessional",
+          "lovable",
+          "self-deprecating",
+          "vulgar",
+          "conversational",
+          "physical"
+        ],
+        "score": 0.636
+      },
+      {
+        "name": "Tom Segura",
+        "slug": "tom-segura",
+        "shared_mood_tags": [
+          "vulgar",
+          "conversational",
+          "riff-heavy",
+          "story-driven",
+          "bit-driven",
+          "long-form storytelling"
+        ],
+        "score": 0.565
+      },
+      {
+        "name": "Brian Posehn",
+        "slug": "brian-posehn",
+        "shared_mood_tags": [
+          "lovable",
+          "self-deprecating",
+          "vulgar",
+          "conversational",
+          "riff-heavy",
+          "story-driven"
+        ],
+        "score": 0.595
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "story",
+        "self-deprecation",
+        "act-out / character voice",
+        "rant / escalation",
+        "observational",
+        "shock / taboo"
+      ],
+      "act_out_density": "very high",
+      "callback_use": "high",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "f6RO4Gq8e1w",
+        "name": "Dan Soder: Son of a Gary — Dan Soder: Son of a Gary (2019) | Official Trailer | HBO",
+        "kind": "trailer"
+      },
+      {
+        "key": "1Lik3hSyhrY",
+        "name": "Dan Soder: On The Road | Full Stand Up Comedy Special",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Ellen DeGeneres",
+    "slug": "ellen-degeneres",
+    "primary_category": "standup",
+    "mood_tags": [
+      "witty",
+      "charming",
+      "lighthearted",
+      "intimate",
+      "nostalgic",
+      "bittersweet",
+      "warm",
+      "smart"
+    ],
+    "persona": [
+      "charming",
+      "self-deprecating",
+      "confessional",
+      "lovable"
+    ],
+    "delivery": [
+      "conversational",
+      "measured",
+      "story-driven"
+    ],
+    "edge": "clean",
+    "first_year": 2000,
+    "last_year": 2024,
+    "active_years_label": "1978–present",
+    "style_description": "Ellen DeGeneres is a master of warm, conversational standup, blending self-deprecating humor with sharp observations about daily life and fame. Her delivery is charming and inviting, often making audiences feel like they're sharing an intimate conversation with a friend. She excels at finding the funny in mundane situations, from parallel parking to the need for approval. With a career spanning decades, her specials chronicle personal evolution while maintaining a feel-good, accessible tone.",
+    "topics": [
+      "pointless features and buttons in cars",
+      "windshield wipers and the parking brake",
+      "'mean' and toxic-workplace cancellation",
+      "coming out and being gay in show business",
+      "keeping chickens as pets",
+      "party invitation times and social rules",
+      "aging and Botox"
+    ],
+    "similar": [
+      {
+        "name": "Jim Gaffigan",
+        "slug": "jim-gaffigan",
+        "shared_mood_tags": [
+          "clean",
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "measured"
+        ],
+        "score": 0.692
+      },
+      {
+        "name": "Nate Bargatze",
+        "slug": "nate-bargatze",
+        "shared_mood_tags": [
+          "clean",
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "measured"
+        ],
+        "score": 0.643
+      },
+      {
+        "name": "Kathleen Madigan",
+        "slug": "kathleen-madigan",
+        "shared_mood_tags": [
+          "charming",
+          "confessional",
+          "lovable",
+          "conversational",
+          "measured",
+          "story-driven"
+        ],
+        "score": 0.621
+      },
+      {
+        "name": "Ryan Hamilton",
+        "slug": "ryan-hamilton",
+        "shared_mood_tags": [
+          "clean",
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "measured"
+        ],
+        "score": 0.655
+      },
+      {
+        "name": "Billy Gardell",
+        "slug": "billy-gardell",
+        "shared_mood_tags": [
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "measured",
+          "story-driven"
+        ],
+        "score": 0.696
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "observational",
+        "self-deprecation",
+        "story",
+        "misdirection"
+      ],
+      "act_out_density": "low",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "low"
+    },
+    "videos": [
+      {
+        "key": "2lyfX0yhFfs",
+        "name": "Ellen DeGeneres: For Your Approval — Official Trailer",
+        "kind": "trailer"
+      },
+      {
+        "key": "bWJvNd9JMlU",
+        "name": "Ellen DeGeneres: Relatable — Ellen DeGeneres: Relatable | Official Trailer [HD] | Netflix",
+        "kind": "trailer"
+      }
+    ]
+  },
+  {
+    "name": "Jeff Foxworthy",
+    "slug": "jeff-foxworthy",
+    "primary_category": "standup",
+    "mood_tags": [
+      "lighthearted",
+      "silly",
+      "rewatchable",
+      "warm",
+      "witty",
+      "charming",
+      "nostalgic",
+      "feel-good"
+    ],
+    "persona": [
+      "lovable",
+      "self-deprecating",
+      "charming"
+    ],
+    "delivery": [
+      "conversational",
+      "story-driven",
+      "physical"
+    ],
+    "edge": "soft-to-medium",
+    "first_year": 1989,
+    "last_year": 2016,
+    "active_years_label": "1984–present",
+    "style_description": "Jeff Foxworthy delivers observational comedy with a Southern drawl, often focusing on family, marriage, and the quirks of redneck culture. His style is warm, self-deprecating, and clean, steering clear of politics or dark topics. He rose to fame with his 'You Might Be a Redneck' catchphrase and as a central figure in the Blue Collar Comedy Tour. His specials are lighthearted, bit-driven, and filled with silly, relatable anecdotes.",
+    "topics": [
+      "redneck identity and 'glorious absence of sophistication'",
+      "marriage and gender differences",
+      "aging and bodily indignities",
+      "parenting and kids",
+      "everyday domestic life"
+    ],
+    "similar": [
+      {
+        "name": "Jim Gaffigan",
+        "slug": "jim-gaffigan",
+        "shared_mood_tags": [
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.674
+      },
+      {
+        "name": "Michael McIntyre",
+        "slug": "michael-mcintyre",
+        "shared_mood_tags": [
+          "soft-to-medium",
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "physical"
+        ],
+        "score": 0.687
+      },
+      {
+        "name": "Seth Meyers",
+        "slug": "seth-meyers",
+        "shared_mood_tags": [
+          "soft-to-medium",
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "story-driven"
+        ],
+        "score": 0.639
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "observational",
+        "self-deprecation",
+        "act-out / character voice",
+        "story",
+        "one-liner",
+        "rant / escalation"
+      ],
+      "act_out_density": "moderate",
+      "callback_use": "low",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "low"
+    },
+    "videos": [
+      {
+        "key": "CVsUMzR04Bw",
+        "name": "Jeff Foxworthy & Larry the Cable Guy: We've Been Thinking — Jeff Foxworthy & Larry the Cable Guy: We’ve Been Thinking | Official Trailer [HD] | Netflix",
+        "kind": "trailer"
+      },
+      {
+        "key": "LUxepYKP974",
+        "name": "Blue Collar Comedy Tour Rides Again — Blue Collar Comedy Tour Rides Again - Trailer",
+        "kind": "trailer"
+      }
+    ]
+  },
+  {
+    "name": "Ryan Hamilton",
+    "slug": "ryan-hamilton",
+    "primary_category": "standup",
+    "mood_tags": [
+      "warm",
+      "charming",
+      "lighthearted",
+      "rewatchable"
+    ],
+    "persona": [
+      "charming",
+      "lovable",
+      "self-deprecating",
+      "anxious"
+    ],
+    "delivery": [
+      "conversational",
+      "measured",
+      "story-driven"
+    ],
+    "edge": "clean",
+    "first_year": 2017,
+    "last_year": 2017,
+    "active_years_label": "2017",
+    "style_description": "Ryan Hamilton delivers a clean, conversational hour filled with folksy observations on city life, travel, and everyday absurdities. His small-town charm and self-deprecating humor create a warm, feel-good atmosphere. The special is lighthearted and rewatchable, appealing to audiences seeking a gentle, funny escape.",
+    "topics": [
+      "aging and not moving enough",
+      "bad at running",
+      "embarrassing 'adult fall' in public",
+      "getting rejected by a date moments before falling"
+    ],
+    "similar": [
+      {
+        "name": "Jim Gaffigan",
+        "slug": "jim-gaffigan",
+        "shared_mood_tags": [
+          "clean",
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "measured"
+        ],
+        "score": 0.699
+      },
+      {
+        "name": "Ellen DeGeneres",
+        "slug": "ellen-degeneres",
+        "shared_mood_tags": [
+          "clean",
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "measured"
+        ],
+        "score": 0.655
+      },
+      {
+        "name": "Nate Bargatze",
+        "slug": "nate-bargatze",
+        "shared_mood_tags": [
+          "clean",
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "measured"
+        ],
+        "score": 0.628
+      },
+      {
+        "name": "Dusty Slay",
+        "slug": "dusty-slay",
+        "shared_mood_tags": [
+          "clean",
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "measured"
+        ],
+        "score": 0.684
+      },
+      {
+        "name": "Jeff Foxworthy",
+        "slug": "jeff-foxworthy",
+        "shared_mood_tags": [
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.595
+      },
+      {
+        "name": "Seth Meyers",
+        "slug": "seth-meyers",
+        "shared_mood_tags": [
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.569
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "observational",
+        "self-deprecation",
+        "story",
+        "whimsical hypothetical",
+        "misdirection"
+      ],
+      "act_out_density": "moderate",
+      "callback_use": "high",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "low"
+    },
+    "videos": [
+      {
+        "key": "tvw8qcf4kv8",
+        "name": "Ryan Hamilton: Happy Face — Ryan Hamilton: Happy Face | Official Trailer [HD] | Netflix",
+        "kind": "trailer"
+      },
+      {
+        "key": "9HKFJYi049U",
+        "name": "Ryan Hamilton • Jerry & Elaine's illegitimate Son | LOLflix",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Michael McIntyre",
+    "slug": "michael-mcintyre",
+    "primary_category": "standup",
+    "mood_tags": [
+      "lighthearted",
+      "feel-good",
+      "charming",
+      "witty",
+      "silly",
+      "rewatchable"
+    ],
+    "persona": [
+      "charming",
+      "lovable",
+      "self-deprecating",
+      "theatrical"
+    ],
+    "delivery": [
+      "high-energy",
+      "physical",
+      "riff-heavy",
+      "conversational"
+    ],
+    "edge": "soft-to-medium",
+    "first_year": 2008,
+    "last_year": 2020,
+    "active_years_label": "Active: 2008–2020",
+    "style_description": "Michael McIntyre delivers high-energy, charming observational comedy with a relatable and lighthearted touch. His upbeat performances focus on everyday life, family, and modern annoyances, making them feel-good and rewatchable. Known for his dynamic stage presence and infectious enthusiasm, McIntyre's humor is clean and broadly appealing.",
+    "topics": [
+      "middle-class British domestic life",
+      "marriage, his wife and her shopping and cosmetics",
+      "parenting his young sons",
+      "everyday technology and TV",
+      "relatable indignities of haircuts, hand-shaking, swine flu"
+    ],
+    "similar": [
+      {
+        "name": "Jeff Foxworthy",
+        "slug": "jeff-foxworthy",
+        "shared_mood_tags": [
+          "soft-to-medium",
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "physical"
+        ],
+        "score": 0.687
+      },
+      {
+        "name": "Jim Gaffigan",
+        "slug": "jim-gaffigan",
+        "shared_mood_tags": [
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "bit-driven",
+          "joke-dense"
+        ],
+        "score": 0.647
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "observational",
+        "act-out / character voice",
+        "rant / escalation",
+        "self-deprecation",
+        "story",
+        "misdirection"
+      ],
+      "act_out_density": "high",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "moderate"
+    },
+    "videos": [
+      {
+        "key": "-7-40nXd1YA",
+        "name": "Michael McIntyre: Showman — Michael McIntyre: Showman | Official Trailer | Netflix",
+        "kind": "trailer"
+      },
+      {
+        "key": "BdUTD5q4gtw",
+        "name": "Michael McIntyre's Best Stories | Stand Up Comedy",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Billy Gardell",
+    "slug": "billy-gardell",
+    "primary_category": "standup",
+    "mood_tags": [
+      "warm",
+      "lighthearted",
+      "nostalgic",
+      "feel-good"
+    ],
+    "persona": [
+      "lovable",
+      "self-deprecating",
+      "charming"
+    ],
+    "delivery": [
+      "conversational",
+      "story-driven",
+      "measured"
+    ],
+    "edge": "soft-to-medium",
+    "first_year": 2011,
+    "last_year": 2011,
+    "active_years_label": "2011",
+    "style_description": "Billy Gardell's stand-up is rooted in his blue-collar upbringing, offering a warm and nostalgic look at everyday life. His delivery is conversational and feel-good, often centered on family and relatable stories. It's the kind of comedy that feels like chatting with a friend over a beer.",
+    "topics": [
+      "overweight and dieting and sneaking food",
+      "marriage and the dumb-husband and smart-wife dynamic",
+      "modern parenting",
+      "getting older",
+      "men vs women and how dumb men are",
+      "technology and phones and kids today"
+    ],
+    "similar": [
+      {
+        "name": "Jim Gaffigan",
+        "slug": "jim-gaffigan",
+        "shared_mood_tags": [
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "measured",
+          "story-driven"
+        ],
+        "score": 0.766
+      },
+      {
+        "name": "Seth Meyers",
+        "slug": "seth-meyers",
+        "shared_mood_tags": [
+          "soft-to-medium",
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "story-driven"
+        ],
+        "score": 0.726
+      },
+      {
+        "name": "Ellen DeGeneres",
+        "slug": "ellen-degeneres",
+        "shared_mood_tags": [
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "measured",
+          "story-driven"
+        ],
+        "score": 0.696
+      },
+      {
+        "name": "Jeff Foxworthy",
+        "slug": "jeff-foxworthy",
+        "shared_mood_tags": [
+          "soft-to-medium",
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "story-driven"
+        ],
+        "score": 0.681
+      },
+      {
+        "name": "Kathleen Madigan",
+        "slug": "kathleen-madigan",
+        "shared_mood_tags": [
+          "soft-to-medium",
+          "charming",
+          "lovable",
+          "conversational",
+          "measured",
+          "story-driven"
+        ],
+        "score": 0.656
+      },
+      {
+        "name": "Nate Bargatze",
+        "slug": "nate-bargatze",
+        "shared_mood_tags": [
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "measured",
+          "story-driven"
+        ],
+        "score": 0.658
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "story",
+        "observational",
+        "self-deprecation",
+        "act-out / character voice",
+        "rant / escalation"
+      ],
+      "act_out_density": "moderate",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "moderate"
+    },
+    "videos": [
+      {
+        "key": "3F5LS3fuEYs",
+        "name": "Billy Gardell: Halftime",
+        "kind": "clip"
+      },
+      {
+        "key": "7EuLO_U4fWA",
+        "name": "30 Minutes of Billy Gardell: Halftime",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Seth Meyers",
+    "slug": "seth-meyers",
+    "primary_category": "standup",
+    "mood_tags": [
+      "warm",
+      "intimate",
+      "charming",
+      "cozy",
+      "lighthearted"
+    ],
+    "persona": [
+      "charming",
+      "self-deprecating",
+      "lovable"
+    ],
+    "delivery": [
+      "conversational",
+      "story-driven",
+      "theatrical"
+    ],
+    "edge": "soft-to-medium",
+    "first_year": 2019,
+    "last_year": 2024,
+    "active_years_label": "1995–present",
+    "style_description": "Seth Meyers delivers polished, conversational stand-up that feels like an extension of his late-night persona. His specials are warm and anecdotal, drawing heavily from his experiences as a husband and father. The humor is clean and charming, with a self-deprecating edge. While not groundbreaking, it's consistently funny and endearing.",
+    "topics": [
+      "parenting and three young kids",
+      "marriage and his lawyer wife",
+      "raising kids in NYC",
+      "in-laws and being Jew-ish",
+      "light political and topical roasting",
+      "comedian self-awareness"
+    ],
+    "similar": [
+      {
+        "name": "Jim Gaffigan",
+        "slug": "jim-gaffigan",
+        "shared_mood_tags": [
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.634
+      },
+      {
+        "name": "Jeff Foxworthy",
+        "slug": "jeff-foxworthy",
+        "shared_mood_tags": [
+          "soft-to-medium",
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "story-driven"
+        ],
+        "score": 0.639
+      },
+      {
+        "name": "Billy Gardell",
+        "slug": "billy-gardell",
+        "shared_mood_tags": [
+          "soft-to-medium",
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "story-driven"
+        ],
+        "score": 0.726
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "story",
+        "observational",
+        "self-deprecation",
+        "act-out / character voice",
+        "misdirection"
+      ],
+      "act_out_density": "moderate",
+      "callback_use": "high",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "moderate"
+    },
+    "videos": [
+      {
+        "key": "-EU0Kj-hCZY",
+        "name": "Seth Meyers: Dad Man Walking — Official Trailer",
+        "kind": "trailer"
+      },
+      {
+        "key": "7FrHgiO2Jpo",
+        "name": "Seth Meyers: Lobby Baby — Seth Meyers Netflix Standup Special Trailer - Lobby Baby - Fake Toy",
+        "kind": "trailer"
+      }
+    ]
+  },
+  {
+    "name": "Dusty Slay",
+    "slug": "dusty-slay",
+    "primary_category": "standup",
+    "mood_tags": [
+      "witty",
+      "charming",
+      "nostalgic",
+      "lighthearted",
+      "rewatchable"
+    ],
+    "persona": [
+      "charming",
+      "lovable",
+      "deadpan",
+      "self-deprecating"
+    ],
+    "delivery": [
+      "deadpan",
+      "conversational",
+      "measured",
+      "story-driven"
+    ],
+    "edge": "clean",
+    "first_year": 2025,
+    "last_year": 2025,
+    "active_years_label": "2025",
+    "style_description": "Dusty Slay delivers laid-back, conversational stand-up with a Southern drawl, weaving nostalgic tales from his blue-collar upbringing. His storytelling features a razor-sharp wit beneath a relaxed surface, often peppered with freewheeling improvisation. While his pacing can be slow, the payoff is a charming and genuinely funny ride that rewards patient listeners.",
+    "topics": [
+      "dead-end and restaurant jobs",
+      "smoking, dipping and drinking",
+      "trailer-park and Alabama upbringing",
+      "ruptured appendix and hospital and ketamine experience",
+      "country music lyrics",
+      "small talk and being mistaken for an employee"
+    ],
+    "similar": [
+      {
+        "name": "Nate Bargatze",
+        "slug": "nate-bargatze",
+        "shared_mood_tags": [
+          "clean",
+          "charming",
+          "deadpan",
+          "lovable",
+          "self-deprecating",
+          "conversational"
+        ],
+        "score": 0.811
+      },
+      {
+        "name": "Jim Gaffigan",
+        "slug": "jim-gaffigan",
+        "shared_mood_tags": [
+          "clean",
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "measured"
+        ],
+        "score": 0.692
+      },
+      {
+        "name": "Ryan Hamilton",
+        "slug": "ryan-hamilton",
+        "shared_mood_tags": [
+          "clean",
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "measured"
+        ],
+        "score": 0.684
+      },
+      {
+        "name": "Ellen DeGeneres",
+        "slug": "ellen-degeneres",
+        "shared_mood_tags": [
+          "clean",
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "measured"
+        ],
+        "score": 0.602
+      },
+      {
+        "name": "Seth Meyers",
+        "slug": "seth-meyers",
+        "shared_mood_tags": [
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.605
+      },
+      {
+        "name": "Tig Notaro",
+        "slug": "tig-notaro",
+        "shared_mood_tags": [
+          "charming",
+          "deadpan",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "measured"
+        ],
+        "score": 0.608
+      },
+      {
+        "name": "Kathleen Madigan",
+        "slug": "kathleen-madigan",
+        "shared_mood_tags": [
+          "charming",
+          "deadpan",
+          "lovable",
+          "conversational",
+          "measured",
+          "story-driven"
+        ],
+        "score": 0.59
+      },
+      {
+        "name": "Jeff Foxworthy",
+        "slug": "jeff-foxworthy",
+        "shared_mood_tags": [
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.581
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "observational",
+        "story",
+        "rant / escalation",
+        "self-deprecation",
+        "whimsical hypothetical",
+        "misdirection"
+      ],
+      "act_out_density": "low",
+      "callback_use": "high",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "low"
+    },
+    "videos": [
+      {
+        "key": "BbsiK6f-r0Y",
+        "name": "Dusty Slay: Wet Heat — Dusty Slay: Wet Heat | Official Trailer | Netflix Comedy Special",
+        "kind": "trailer"
+      },
+      {
+        "key": "14ps_hS1NiQ",
+        "name": "Dusty Slay: Workin' Man | Full Comedy Special",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Tig Notaro",
+    "slug": "tig-notaro",
+    "primary_category": "standup",
+    "mood_tags": [
+      "warm",
+      "intimate",
+      "joyful",
+      "witty",
+      "charming",
+      "inspiring",
+      "feel-good",
+      "dark humor"
+    ],
+    "persona": [
+      "deadpan",
+      "charming",
+      "absurd",
+      "self-deprecating",
+      "lovable"
+    ],
+    "delivery": [
+      "deadpan",
+      "measured",
+      "conversational",
+      "theatrical"
+    ],
+    "edge": "soft-to-medium",
+    "first_year": 2015,
+    "last_year": 2018,
+    "active_years_label": "2015–2018",
+    "style_description": "Tig Notaro's comedy is marked by a deadpan delivery and a confessional style, often mining deeply personal experiences—including cancer, family, and parenthood—for disarmingly honest and witty humor. Her specials blend intimate storytelling with a warm, charming presence, transforming pain into laughter without sacrificing authenticity. While she tackles heavy themes, her sets also embrace playful absurdity, creating a uniquely cathartic and feel-good experience.",
+    "topics": [
+      "bombing and the awkwardness of performing",
+      "wife Stephanie and their misunderstandings",
+      "raising twin sons",
+      "breast cancer and double mastectomy",
+      "mistaken for a man and gender ambiguity",
+      "cat Fluff",
+      "back surgery and hallucinating on Ativan",
+      "growing up in Mississippi",
+      "anti-climactic delivery"
+    ],
+    "similar": [
+      {
+        "name": "Nate Bargatze",
+        "slug": "nate-bargatze",
+        "shared_mood_tags": [
+          "charming",
+          "deadpan",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "measured"
+        ],
+        "score": 0.697
+      },
+      {
+        "name": "Hannibal Buress",
+        "slug": "hannibal-buress",
+        "shared_mood_tags": [
+          "absurd",
+          "charming",
+          "deadpan",
+          "conversational",
+          "measured",
+          "bit-driven"
+        ],
+        "score": 0.619
+      },
+      {
+        "name": "Kathleen Madigan",
+        "slug": "kathleen-madigan",
+        "shared_mood_tags": [
+          "soft-to-medium",
+          "charming",
+          "deadpan",
+          "lovable",
+          "conversational",
+          "measured"
+        ],
+        "score": 0.587
+      },
+      {
+        "name": "Ellen DeGeneres",
+        "slug": "ellen-degeneres",
+        "shared_mood_tags": [
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "measured",
+          "bit-driven"
+        ],
+        "score": 0.549
+      },
+      {
+        "name": "Seth Meyers",
+        "slug": "seth-meyers",
+        "shared_mood_tags": [
+          "soft-to-medium",
+          "charming",
+          "lovable",
+          "self-deprecating",
+          "conversational",
+          "theatrical"
+        ],
+        "score": 0.564
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "story",
+        "self-deprecation",
+        "misdirection",
+        "observational",
+        "crowd-work",
+        "whimsical hypothetical"
+      ],
+      "act_out_density": "moderate",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "moderate",
+      "profanity_rate": "low"
+    },
+    "videos": [
+      {
+        "key": "QtvpPu7bRtE",
+        "name": "Tig Notaro: Happy to Be Here — Tig Notaro: Happy To Be Here | Official Trailer [HD] | Netflix",
+        "kind": "trailer"
+      },
+      {
+        "key": "0RmZoV3S670",
+        "name": "Tig Notaro: Boyish Girl Interrupted — Tig Notaro Boyish Girl Interrupted - Clip Promo (HBO)",
+        "kind": "trailer"
+      }
+    ]
+  },
+  {
+    "name": "Kathleen Madigan",
+    "slug": "kathleen-madigan",
+    "primary_category": "standup",
+    "mood_tags": [
+      "witty",
+      "lighthearted",
+      "rewatchable",
+      "charming",
+      "feel-good"
+    ],
+    "persona": [
+      "charming",
+      "confessional",
+      "lovable",
+      "deadpan"
+    ],
+    "delivery": [
+      "conversational",
+      "story-driven",
+      "measured"
+    ],
+    "edge": "soft-to-medium",
+    "first_year": 2010,
+    "last_year": 2016,
+    "active_years_label": "",
+    "style_description": "Kathleen Madigan delivers observational humor with a conversational, deadpan delivery. Her material draws heavily on her Irish Catholic family, American culture, and the absurdities of everyday life. She maintains a lighthearted, witty tone that avoids cynicism or anger, making her specials feel like an evening with a hilarious friend. Critics and fans praise her for simply being ‘brilliantly funny’ without resorting to shock or self-pity.",
+    "topics": [
+      "Midwest and Missouri and St. Louis roots and regional identity",
+      "aging parents and big Irish-Catholic family",
+      "growing old, retirement communities and her own aging",
+      "drinking, beer and casual vice",
+      "current events",
+      "millennials and generational differences",
+      "flying, travel and life on the road",
+      "religion, Catholic upbringing and the nuns"
+    ],
+    "similar": [
+      {
+        "name": "Nate Bargatze",
+        "slug": "nate-bargatze",
+        "shared_mood_tags": [
+          "charming",
+          "deadpan",
+          "lovable",
+          "conversational",
+          "measured",
+          "story-driven"
+        ],
+        "score": 0.649
+      },
+      {
+        "name": "Ellen DeGeneres",
+        "slug": "ellen-degeneres",
+        "shared_mood_tags": [
+          "charming",
+          "confessional",
+          "lovable",
+          "conversational",
+          "measured",
+          "story-driven"
+        ],
+        "score": 0.621
+      },
+      {
+        "name": "Jim Gaffigan",
+        "slug": "jim-gaffigan",
+        "shared_mood_tags": [
+          "charming",
+          "lovable",
+          "conversational",
+          "measured",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.608
+      },
+      {
+        "name": "Tig Notaro",
+        "slug": "tig-notaro",
+        "shared_mood_tags": [
+          "soft-to-medium",
+          "charming",
+          "deadpan",
+          "lovable",
+          "conversational",
+          "measured"
+        ],
+        "score": 0.587
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "story",
+        "observational",
+        "act-out / character voice",
+        "rant / escalation",
+        "one-liner"
+      ],
+      "act_out_density": "moderate",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "low"
+    },
+    "videos": [
+      {
+        "key": "Bwbd7NJXWRE",
+        "name": "Kathleen Madigan: Madigan Again — We've flown to the Bible",
+        "kind": "clip"
+      },
+      {
+        "key": "uGaS2lsPHqw",
+        "name": "Kathleen Madigan: Madigan Again — Post Office",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Hannibal Buress",
+    "slug": "hannibal-buress",
+    "primary_category": "standup",
+    "mood_tags": [
+      "witty",
+      "charming",
+      "rewatchable",
+      "absurd",
+      "raw",
+      "smart",
+      "silly"
+    ],
+    "persona": [
+      "deadpan",
+      "absurd",
+      "charming",
+      "intellectual"
+    ],
+    "delivery": [
+      "deadpan",
+      "conversational",
+      "riff-heavy",
+      "measured"
+    ],
+    "edge": "mainstream-edgy",
+    "first_year": 2011,
+    "last_year": 2020,
+    "active_years_label": "2009–present",
+    "style_description": "Hannibal Buress delivers deadpan, conversational stand-up with a self-deprecating and charmingly neurotic persona. His material often revolves around everyday observations, personal anecdotes, and absurd logic, delivered with a slow-burn style that rewards attentive listening. He maintains a laid-back, cool stage presence, weaving sly riffs and witty commentary on race, relationships, and current events.",
+    "topics": [
+      "touring, writing for SNL and being a working comedian",
+      "absurd encounters with cops, bureaucracy and rules",
+      "race and being a Black man navigating authority",
+      "dating, rejection and weird interactions",
+      "minor everyday annoyances dissected at length"
+    ],
+    "similar": [
+      {
+        "name": "Tig Notaro",
+        "slug": "tig-notaro",
+        "shared_mood_tags": [
+          "absurd",
+          "charming",
+          "deadpan",
+          "conversational",
+          "measured",
+          "bit-driven"
+        ],
+        "score": 0.619
+      },
+      {
+        "name": "Nate Bargatze",
+        "slug": "nate-bargatze",
+        "shared_mood_tags": [
+          "charming",
+          "deadpan",
+          "conversational",
+          "measured",
+          "bit-driven",
+          "long-form storytelling"
+        ],
+        "score": 0.575
+      },
+      {
+        "name": "Eddie Izzard",
+        "slug": "eddie-izzard",
+        "shared_mood_tags": [
+          "absurd",
+          "charming",
+          "intellectual",
+          "conversational",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.561
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "rant / escalation",
+        "story",
+        "act-out / character voice",
+        "observational",
+        "whimsical hypothetical",
+        "misdirection"
+      ],
+      "act_out_density": "moderate",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "moderate"
+    },
+    "videos": [
+      {
+        "key": "Zy2PNTE2td4",
+        "name": "Hannibal Buress: Live from Chicago - Full Special",
+        "kind": "clip"
+      },
+      {
+        "key": "AzcvtW3zj7I",
+        "name": "Hannibal Buress: Animal Furnace - Full Special",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Aziz Ansari",
+    "slug": "aziz-ansari",
+    "primary_category": "standup",
+    "mood_tags": [
+      "witty",
+      "rewatchable",
+      "smart",
+      "lighthearted",
+      "intimate",
+      "charming",
+      "nostalgic",
+      "edgy"
+    ],
+    "persona": [
+      "charming",
+      "neurotic",
+      "anxious",
+      "confessional"
+    ],
+    "delivery": [
+      "conversational",
+      "riff-heavy",
+      "high-energy",
+      "story-driven"
+    ],
+    "edge": "mainstream-edgy",
+    "first_year": 2010,
+    "last_year": 2022,
+    "active_years_label": "2004–present",
+    "style_description": "Aziz Ansari's comedy blends high-energy storytelling and sharp cultural observations on modern dating, family, and social dynamics. In later specials, he incorporates more personal, introspective material, balancing wit with vulnerability. His delivery is conversational yet rapid-fire, often building to funny rants with infectious enthusiasm.",
+    "topics": [
+      "modern dating and online dating apps",
+      "marriage, proposals and relationships",
+      "smartphones and texting culture",
+      "immigrant Indian parents and family",
+      "race and stereotypes",
+      "millennial social anxieties"
+    ],
+    "similar": [
+      {
+        "name": "Taylor Tomlinson",
+        "slug": "taylor-tomlinson",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "anxious",
+          "charming",
+          "confessional",
+          "neurotic",
+          "conversational"
+        ],
+        "score": 0.602
+      },
+      {
+        "name": "Beth Stelling",
+        "slug": "beth-stelling",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "charming",
+          "confessional",
+          "conversational",
+          "riff-heavy",
+          "story-driven"
+        ],
+        "score": 0.598
+      },
+      {
+        "name": "Kevin Bridges",
+        "slug": "kevin-bridges",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "anxious",
+          "charming",
+          "confessional",
+          "conversational",
+          "riff-heavy"
+        ],
+        "score": 0.592
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "observational",
+        "crowd-work",
+        "rant / escalation",
+        "whimsical hypothetical",
+        "act-out / character voice",
+        "story"
+      ],
+      "act_out_density": "moderate",
+      "callback_use": "high",
+      "crowd_work_ratio": "high",
+      "profanity_rate": "moderate"
+    },
+    "videos": [
+      {
+        "key": "iOZCBvKpAq8",
+        "name": "Aziz Ansari: Nightclub Comedian — Official Trailer",
+        "kind": "trailer"
+      },
+      {
+        "key": "t_UqIMUgmZs",
+        "name": "Aziz Ansari: Right Now — Aziz Ansari: Right Now | Official Teaser | Netflix",
+        "kind": "trailer"
+      }
+    ]
+  },
+  {
+    "name": "John Mulaney",
+    "slug": "john-mulaney",
+    "primary_category": "standup",
+    "mood_tags": [
+      "witty",
+      "smart",
+      "intimate",
+      "charming",
+      "rewatchable",
+      "heavy",
+      "raw",
+      "joyful"
+    ],
+    "persona": [
+      "theatrical",
+      "charming",
+      "self-deprecating",
+      "neurotic",
+      "confessional"
+    ],
+    "delivery": [
+      "story-driven",
+      "theatrical",
+      "riff-heavy",
+      "high-energy"
+    ],
+    "edge": "soft-to-medium",
+    "first_year": 2012,
+    "last_year": 2023,
+    "active_years_label": "2002–present",
+    "style_description": "John Mulaney’s comedy is a blend of meticulous writing and effortless delivery, often turning personal anecdotes into extended, perfectly structured stories. His humor is clean yet incisive, drawing on nostalgia, social observations, and his own vulnerabilities. With a theatrical flair and boyish charm, he dissects everything from childhood mishaps to adult failings. His specials build from charming absurdities to deeper emotional truths.",
+    "topics": [
+      "cocaine and Adderall addiction, intervention and rehab",
+      "teenage substance use",
+      "$120,000 college tuition grievance",
+      "self-image, attention-seeking and being a recovering addict",
+      "celebrity anecdotes"
+    ],
+    "similar": [
+      {
+        "name": "Jen Kirkman",
+        "slug": "jen-kirkman",
+        "shared_mood_tags": [
+          "soft-to-medium",
+          "charming",
+          "confessional",
+          "neurotic",
+          "self-deprecating",
+          "story-driven"
+        ],
+        "score": 0.591
+      },
+      {
+        "name": "Taylor Tomlinson",
+        "slug": "taylor-tomlinson",
+        "shared_mood_tags": [
+          "charming",
+          "confessional",
+          "neurotic",
+          "self-deprecating",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.551
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "story",
+        "act-out / character voice",
+        "self-deprecation",
+        "misdirection",
+        "rant / escalation"
+      ],
+      "act_out_density": "high",
+      "callback_use": "high",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "moderate"
+    },
+    "videos": [
+      {
+        "key": "Ss9nFwhqMNw",
+        "name": "John Mulaney: Baby J — John, John, and John",
+        "kind": "clip"
+      },
+      {
+        "key": "3AbUKThX95g",
+        "name": "John Mulaney: Baby J — Not Getting Recognized in Rehab",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Beth Stelling",
+    "slug": "beth-stelling",
+    "primary_category": "standup",
+    "mood_tags": [
+      "witty",
+      "charming",
+      "intimate"
+    ],
+    "persona": [
+      "charming",
+      "confessional",
+      "self-deprecating",
+      "vulnerable",
+      "political"
+    ],
+    "delivery": [
+      "conversational",
+      "riff-heavy",
+      "story-driven"
+    ],
+    "edge": "mainstream-edgy",
+    "first_year": 2018,
+    "last_year": 2023,
+    "active_years_label": "2018–2023",
+    "style_description": "Beth Stelling’s comedy is conversational and measured, often delivered with a charming and self-deprecating wit. Her material is firmly rooted in personal anecdotes about aging, relationships, and family, balancing vulnerability with confrontational observations. She excels at creating an intimate atmosphere that feels both candid and sneakily subversive. Fans of smart, unassuming humor will find her specials effortlessly funny and relatable.",
+    "topics": [
+      "sex and the female orgasm",
+      "feminism and the #MeToo movement",
+      "abortion and reproductive rights",
+      "body image and weight",
+      "dating and codependent relationships",
+      "sign-spinning dad and divorced family",
+      "birth control side effects",
+      "bombing and the comedy life"
+    ],
+    "similar": [
+      {
+        "name": "Kevin Bridges",
+        "slug": "kevin-bridges",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "charming",
+          "confessional",
+          "self-deprecating",
+          "conversational",
+          "riff-heavy"
+        ],
+        "score": 0.683
+      },
+      {
+        "name": "Aziz Ansari",
+        "slug": "aziz-ansari",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "charming",
+          "confessional",
+          "conversational",
+          "riff-heavy",
+          "story-driven"
+        ],
+        "score": 0.598
+      },
+      {
+        "name": "Ramy Youssef",
+        "slug": "ramy-youssef",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "charming",
+          "confessional",
+          "political",
+          "self-deprecating",
+          "conversational"
+        ],
+        "score": 0.667
+      },
+      {
+        "name": "Taylor Tomlinson",
+        "slug": "taylor-tomlinson",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "charming",
+          "confessional",
+          "self-deprecating",
+          "conversational",
+          "riff-heavy"
+        ],
+        "score": 0.564
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "story",
+        "self-deprecation",
+        "observational",
+        "act-out / character voice",
+        "crowd-work",
+        "rant / escalation"
+      ],
+      "act_out_density": "high",
+      "callback_use": "high",
+      "crowd_work_ratio": "moderate",
+      "profanity_rate": "high"
+    },
+    "videos": [
+      {
+        "key": "LYvQt_RcYeU",
+        "name": "Beth Stelling: If You Didn't Want Me Then — going for gold! #BethStelling: If You Didn't Want Me Then is streaming NOW on Netflix",
+        "kind": "clip"
+      },
+      {
+        "key": "GV8jwhICQog",
+        "name": "Beth Stelling: The Landlord Special | Full Stand Up Special (2025)",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Kevin Bridges",
+    "slug": "kevin-bridges",
+    "primary_category": "standup",
+    "mood_tags": [
+      "witty",
+      "rewatchable"
+    ],
+    "persona": [
+      "confessional",
+      "self-deprecating",
+      "anxious",
+      "charming"
+    ],
+    "delivery": [
+      "conversational",
+      "story-driven",
+      "riff-heavy"
+    ],
+    "edge": "mainstream-edgy",
+    "first_year": 2010,
+    "last_year": 2010,
+    "active_years_label": "2010",
+    "style_description": "Kevin Bridges is a Scottish stand-up known for his astute social observations and sharp one-liners. His comedic style is conversational and joke-dense, often focusing on everyday situations and cultural commentary with a self-deprecating charm. His debut special, recorded at just 22, showcases a quick-witted, feel-good performance that appeals to fans of rewatchable, witty comedy.",
+    "topics": [
+      "working-class Glasgow upbringing",
+      "class mobility and middle-class culture",
+      "fatherhood and marriage",
+      "anxiety, mortality and bedtime overthinking",
+      "social media and phone addiction",
+      "COVID and lockdown",
+      "men's psychology and conflict-avoidance",
+      "getting older and the youth and generations",
+      "body image and weight loss",
+      "cancel culture and topical politics"
+    ],
+    "similar": [
+      {
+        "name": "Beth Stelling",
+        "slug": "beth-stelling",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "charming",
+          "confessional",
+          "self-deprecating",
+          "conversational",
+          "riff-heavy"
+        ],
+        "score": 0.683
+      },
+      {
+        "name": "Aziz Ansari",
+        "slug": "aziz-ansari",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "anxious",
+          "charming",
+          "confessional",
+          "conversational",
+          "riff-heavy"
+        ],
+        "score": 0.592
+      },
+      {
+        "name": "Taylor Tomlinson",
+        "slug": "taylor-tomlinson",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "anxious",
+          "charming",
+          "confessional",
+          "self-deprecating",
+          "conversational"
+        ],
+        "score": 0.588
+      },
+      {
+        "name": "Ramy Youssef",
+        "slug": "ramy-youssef",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "charming",
+          "confessional",
+          "self-deprecating",
+          "conversational",
+          "riff-heavy"
+        ],
+        "score": 0.596
+      },
+      {
+        "name": "Craig Ferguson",
+        "slug": "craig-ferguson",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "charming",
+          "self-deprecating",
+          "conversational",
+          "riff-heavy",
+          "story-driven"
+        ],
+        "score": 0.554
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "story",
+        "observational",
+        "self-deprecation",
+        "rant / escalation",
+        "act-out / character voice",
+        "crowd-work",
+        "misdirection"
+      ],
+      "act_out_density": "high",
+      "callback_use": "high",
+      "crowd_work_ratio": "moderate",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "TeKN4CP1KGQ",
+        "name": "Kevin Bridges’ FUNNIEST Stand-Up Comedy | Jokes On Us",
+        "kind": "clip"
+      },
+      {
+        "key": "uYnbBOQj1H8",
+        "name": "Kevin Bridges' Hilarious Jokes About Life In Scotland | Universal Comedy",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Nikki Glaser",
+    "slug": "nikki-glaser",
+    "primary_category": "standup",
+    "mood_tags": [
+      "raw",
+      "intimate",
+      "witty",
+      "unhinged",
+      "rewatchable",
+      "edgy",
+      "gross"
+    ],
+    "persona": [
+      "confessional",
+      "self-deprecating",
+      "vulgar",
+      "anxious"
+    ],
+    "delivery": [
+      "conversational",
+      "fast",
+      "riff-heavy"
+    ],
+    "edge": "mainstream-edgy",
+    "first_year": 2016,
+    "last_year": 2022,
+    "active_years_label": "2002–present",
+    "style_description": "Nikki Glaser delivers raw, sexually explicit comedy with a conversational candor. She pairs self-deprecating vulnerability with sharp, biting punchlines, often tackling dating, sobriety, and her own insecurities. Her style is intimate and unhinged, pushing into taboo territory while remaining empowering and relatable.",
+    "topics": [
+      "sex, blow jobs and graphic sexual mechanics",
+      "body, vagina and insecurities",
+      "porn, masturbation and sex toys",
+      "dating, casual sex and getting men off",
+      "sobriety and how it changed her sex life",
+      "not wanting kids and aging and fertility",
+      "mortality and death",
+      "female experience of sex framed as labor"
+    ],
+    "similar": [
+      {
+        "name": "Michael Che",
+        "slug": "michael-che",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "vulgar",
+          "conversational",
+          "fast",
+          "riff-heavy",
+          "bit-driven"
+        ],
+        "score": 0.613
+      },
+      {
+        "name": "Taylor Tomlinson",
+        "slug": "taylor-tomlinson",
+        "shared_mood_tags": [
+          "anxious",
+          "confessional",
+          "self-deprecating",
+          "conversational",
+          "fast",
+          "riff-heavy"
+        ],
+        "score": 0.55
+      },
+      {
+        "name": "Tom Segura",
+        "slug": "tom-segura",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "vulgar",
+          "conversational",
+          "riff-heavy",
+          "bit-driven",
+          "thematic hour"
+        ],
+        "score": 0.533
+      },
+      {
+        "name": "Ricky Gervais",
+        "slug": "ricky-gervais",
+        "shared_mood_tags": [
+          "taboo-heavy",
+          "vulgar",
+          "conversational",
+          "riff-heavy",
+          "bit-driven",
+          "thematic hour"
+        ],
+        "score": 0.504
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "self-deprecation",
+        "shock / taboo",
+        "observational",
+        "whimsical hypothetical",
+        "act-out / character voice",
+        "rant / escalation"
+      ],
+      "act_out_density": "high",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "very high"
+    },
+    "videos": [
+      {
+        "key": "1PhMr_Tgr20",
+        "name": "Nikki Glaser: Good Clean Filth — Nikki Glaser Just Wants Her Pizza=",
+        "kind": "clip"
+      },
+      {
+        "key": "rBA2S5vlax0",
+        "name": "Nikki Glaser: Good Clean Filth — Gotta Get to Nikki!",
+        "kind": "clip"
+      }
+    ]
+  },
+  {
+    "name": "Michelle Wolf",
+    "slug": "michelle-wolf",
+    "primary_category": "standup",
+    "mood_tags": [
+      "witty",
+      "smart",
+      "edgy",
+      "raw",
+      "dark humor",
+      "gross",
+      "silly",
+      "warm"
+    ],
+    "persona": [
+      "abrasive",
+      "intellectual",
+      "confrontational",
+      "vulgar"
+    ],
+    "delivery": [
+      "fast",
+      "riff-heavy",
+      "high-energy",
+      "conversational"
+    ],
+    "edge": "mainstream-edgy",
+    "first_year": 2017,
+    "last_year": 2025,
+    "active_years_label": "2017–present",
+    "style_description": "Michelle Wolf delivers biting social commentary with a peppy, conversational delivery that masks the sharpness of her jokes. Her material spans feminism, outrage culture, and the absurdities of modern life, often leaning into coarse, scatological territory. She combines a polished joke-writing craft with a willingness to go dark, resulting in stand-up that’s both hilarious and provocative. Her specials are densely packed with punchlines, balancing thematic cohesion with pure joke-telling.",
+    "topics": [
+      "sex, bodies and nudity",
+      "gender, feminism and relationships",
+      "lesbians and gay men",
+      "marriage and being a wife",
+      "men and male violence",
+      "living abroad"
+    ],
+    "similar": [
+      {
+        "name": "Taylor Tomlinson",
+        "slug": "taylor-tomlinson",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "conversational",
+          "fast",
+          "riff-heavy",
+          "bit-driven",
+          "joke-dense"
+        ],
+        "score": 0.53
+      },
+      {
+        "name": "Matt Rife",
+        "slug": "matt-rife",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "confrontational",
+          "vulgar",
+          "conversational",
+          "high-energy",
+          "riff-heavy"
+        ],
+        "score": 0.539
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "observational",
+        "rant / escalation",
+        "misdirection",
+        "one-liner",
+        "act-out / character voice"
+      ],
+      "act_out_density": "moderate",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "high"
+    },
+    "videos": [
+      {
+        "key": "5iabAJNKoQg",
+        "name": "Michelle Wolf: The Well — Trailer",
+        "kind": "trailer"
+      },
+      {
+        "key": "k8Nfw75QASU",
+        "name": "Michelle Wolf: Joke Show — Michelle Wolf: Joke Show | Netflix Standup Comedy Special Trailer",
+        "kind": "trailer"
+      }
+    ]
+  },
+  {
+    "name": "Jen Kirkman",
+    "slug": "jen-kirkman",
+    "primary_category": "standup",
+    "mood_tags": [
+      "witty",
+      "intimate",
+      "smart",
+      "raw",
+      "charming",
+      "lighthearted",
+      "rewatchable"
+    ],
+    "persona": [
+      "confessional",
+      "self-deprecating",
+      "neurotic",
+      "charming"
+    ],
+    "delivery": [
+      "conversational",
+      "ranting",
+      "story-driven"
+    ],
+    "edge": "soft-to-medium",
+    "first_year": 2015,
+    "last_year": 2017,
+    "active_years_label": "2015–2017",
+    "style_description": "Jen Kirkman delivers conversational, intimate stand-up that blends self-deprecating humor with candid reflections on womanhood and solitude. Her specials feel like a chat with a witty, unfiltered friend, balancing lightheartedness with raw honesty. She isn't afraid to tackle uncomfortable topics, making her comedy both relatable and cathartic.",
+    "topics": [
+      "single and divorced and dying alone",
+      "how married people mistreat single friends",
+      "turning 40 and aging",
+      "dating a much younger man",
+      "stupid people and dumbing-down of society",
+      "marriage equality as a civil rights issue",
+      "weight gain and failed self-improvement"
+    ],
+    "similar": [
+      {
+        "name": "John Mulaney",
+        "slug": "john-mulaney",
+        "shared_mood_tags": [
+          "soft-to-medium",
+          "charming",
+          "confessional",
+          "neurotic",
+          "self-deprecating",
+          "story-driven"
+        ],
+        "score": 0.591
+      },
+      {
+        "name": "Kathleen Madigan",
+        "slug": "kathleen-madigan",
+        "shared_mood_tags": [
+          "soft-to-medium",
+          "charming",
+          "confessional",
+          "conversational",
+          "story-driven",
+          "long-form storytelling"
+        ],
+        "score": 0.568
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "story",
+        "observational",
+        "rant / escalation",
+        "self-deprecation",
+        "act-out / character voice"
+      ],
+      "act_out_density": "moderate",
+      "callback_use": "moderate",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "moderate"
+    },
+    "videos": [
+      {
+        "key": "bWw9CvqoxEk",
+        "name": "Jen Kirkman: Just Keep Livin'? — Jen Kirkman | Just Keep Livin'? Trailer [HD] | Netflix",
+        "kind": "trailer"
+      },
+      {
+        "key": "0GnAmUSvpAQ",
+        "name": "Jen Kirkman: I'm Gonna Die Alone (And I Feel Fine) — Jen Kirkman: I'm Gonna Die Alone | Official Trailer [HD] | Netflix",
+        "kind": "trailer"
+      }
+    ]
+  },
+  {
+    "name": "Ramy Youssef",
+    "slug": "ramy-youssef",
+    "primary_category": "standup",
+    "mood_tags": [
+      "witty",
+      "charming",
+      "intimate",
+      "nostalgic",
+      "smart"
+    ],
+    "persona": [
+      "confessional",
+      "charming",
+      "political",
+      "intellectual",
+      "self-deprecating"
+    ],
+    "delivery": [
+      "conversational",
+      "story-driven",
+      "measured",
+      "riff-heavy"
+    ],
+    "edge": "mainstream-edgy",
+    "first_year": 2019,
+    "last_year": 2019,
+    "active_years_label": "2009–present",
+    "style_description": "Ramy Youssef delivers personal, conversational stand-up that combines cultural observations with heartfelt vulnerability. His comedy is intimate and charming, drawing on his Egyptian-American background to offer sharp yet warm reflections on identity, family, and modern life. The pacing is measured, and the tone is both smart and accessible, making his special feel like a candid conversation with a witty friend.",
+    "topics": [
+      "Muslim in post-9 and 11 America",
+      "faith, God, prayer, and the discipline of Islam",
+      "Israel-Palestine conflict",
+      "Trump Biden and American politics",
+      "immigrant father and family dynamics",
+      "sex, condoms, consent, and his own contradictions",
+      "Saudi wife and dating Jewish women",
+      "therapy and emotional avoidance",
+      "race and confronting his own prejudices"
+    ],
+    "similar": [
+      {
+        "name": "Beth Stelling",
+        "slug": "beth-stelling",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "charming",
+          "confessional",
+          "political",
+          "self-deprecating",
+          "conversational"
+        ],
+        "score": 0.667
+      },
+      {
+        "name": "John Mulaney",
+        "slug": "john-mulaney",
+        "shared_mood_tags": [
+          "charming",
+          "confessional",
+          "self-deprecating",
+          "riff-heavy",
+          "story-driven",
+          "bit-driven"
+        ],
+        "score": 0.548
+      },
+      {
+        "name": "Taylor Tomlinson",
+        "slug": "taylor-tomlinson",
+        "shared_mood_tags": [
+          "mainstream-edgy",
+          "charming",
+          "confessional",
+          "self-deprecating",
+          "conversational",
+          "riff-heavy"
+        ],
+        "score": 0.566
+      },
+      {
+        "name": "Dave Chappelle",
+        "slug": "dave-chappelle",
+        "shared_mood_tags": [
+          "intellectual",
+          "conversational",
+          "measured",
+          "story-driven",
+          "bit-driven",
+          "long-form storytelling"
+        ],
+        "score": 0.508
+      }
+    ],
+    "joke_mechanics": {
+      "dominant_types": [
+        "story",
+        "observational",
+        "rant / escalation",
+        "act-out / character voice",
+        "self-deprecation",
+        "misdirection"
+      ],
+      "act_out_density": "high",
+      "callback_use": "high",
+      "crowd_work_ratio": "low",
+      "profanity_rate": "high"
+    },
+    "videos": [
+      {
+        "key": "_7pwsKYwa50",
+        "name": "Ramy Youssef: Feelings — Ramy Youssef: Feelings (2019) | How to beat the dream team (Clip) | HBO",
+        "kind": "clip"
+      },
+      {
+        "key": "bMXTRyatORQ",
+        "name": "Ramy Youssef: Feelings — Ramy Youssef: Feelings (2019) | Uncle Donald (Clip) | HBO",
+        "kind": "clip"
+      }
+    ]
+  }
+]

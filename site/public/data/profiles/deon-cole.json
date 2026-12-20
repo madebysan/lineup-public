@@ -1,0 +1,157 @@
+{
+  "name": "Deon Cole",
+  "slug": "deon-cole",
+  "primary_category": "standup",
+  "mood_tags": [
+    "witty",
+    "rewatchable",
+    "raw",
+    "lighthearted",
+    "absurd",
+    "smart",
+    "charming"
+  ],
+  "persona": [
+    "vulgar",
+    "charming",
+    "confrontational",
+    "confessional"
+  ],
+  "delivery": [
+    "conversational",
+    "riff-heavy",
+    "crowd-work"
+  ],
+  "edge": "taboo-heavy",
+  "first_year": 2016,
+  "last_year": 2019,
+  "active_years_label": "1998–present",
+  "style_description": "Deon Cole delivers sharp, intelligent stand-up with a conversational and measured delivery. His comedy balances absurd observations with easy charm, often tackling race and everyday life with wit and insight. His style is both thought-provoking and feel-good, making his specials highly rewatchable.",
+  "topics": [
+    "aging and getting older",
+    "sex and relationships",
+    "dating older and 'vintage' women",
+    "race and Black and white cultural differences",
+    "gender dynamics and gentleman expectations",
+    "loss of his mother"
+  ],
+  "similar": [
+    {
+      "name": "Michael Che",
+      "slug": "michael-che",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "charming",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "riff-heavy"
+      ],
+      "score": 0.599
+    },
+    {
+      "name": "Patrice O'Neal",
+      "slug": "patrice-o-neal",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "charming",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "riff-heavy"
+      ],
+      "score": 0.612
+    },
+    {
+      "name": "Ali Wong",
+      "slug": "ali-wong",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "charming",
+        "confessional",
+        "confrontational",
+        "vulgar",
+        "bit-driven"
+      ],
+      "score": 0.576
+    },
+    {
+      "name": "Earthquake",
+      "slug": "earthquake",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "charming",
+        "confessional",
+        "confrontational",
+        "vulgar",
+        "conversational"
+      ],
+      "score": 0.605
+    },
+    {
+      "name": "Matt Rife",
+      "slug": "matt-rife",
+      "shared_mood_tags": [
+        "charming",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "riff-heavy",
+        "bit-driven"
+      ],
+      "score": 0.562
+    },
+    {
+      "name": "Jim Jefferies",
+      "slug": "jim-jefferies",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "charming",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "bit-driven"
+      ],
+      "score": 0.512
+    },
+    {
+      "name": "Nikki Glaser",
+      "slug": "nikki-glaser",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "confessional",
+        "vulgar",
+        "conversational",
+        "riff-heavy",
+        "bit-driven"
+      ],
+      "score": 0.545
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "observational",
+      "act-out / character voice",
+      "rant / escalation",
+      "crowd-work",
+      "shock / taboo",
+      "self-deprecation"
+    ],
+    "act_out_density": "high",
+    "callback_use": "moderate",
+    "crowd_work_ratio": "high",
+    "profanity_rate": "very high"
+  },
+  "videos": [
+    {
+      "key": "V-yJZGQAl1U",
+      "name": "Deon Cole: Cole Hearted — Deon Cole: Cole Hearted | Official Trailer | Netflix",
+      "kind": "trailer"
+    },
+    {
+      "key": "BWnwBX_fxMk",
+      "name": "Questions That Will Blow Your Mind - Deon Cole",
+      "kind": "clip"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "name": "Pablo Francisco",
+  "slug": "pablo-francisco",
+  "primary_category": "standup",
+  "mood_tags": [
+    "silly",
+    "absurd",
+    "wild",
+    "rewatchable",
+    "chaotic"
+  ],
+  "persona": [
+    "theatrical",
+    "absurd",
+    "charming",
+    "vulgar"
+  ],
+  "delivery": [
+    "physical",
+    "riff-heavy",
+    "fast",
+    "high-energy"
+  ],
+  "edge": "mainstream-edgy",
+  "first_year": 2003,
+  "last_year": 2004,
+  "active_years_label": "2003–2004",
+  "style_description": "Pablo Francisco's stand-up is a kinetic fusion of vocal impressions, sound effects, and observational humor delivered at a rapid pace. His sets are joke-dense and physically animated, trawling pop culture, relationships, and everyday life for material that he transforms into absurd, often chaotic routines. With a theatrical flair, he creates mini-soundscapes and parodies that prioritize laughter over introspection.",
+  "topics": [
+    "movies, movie-trailer voiceovers and action stars",
+    "music, R&B and love songs and porn music",
+    "dating, sex and Mexican and 'psycho' girlfriends",
+    "Latino identity and stereotypes",
+    "celebrities and pop-culture figures"
+  ],
+  "similar": [
+    {
+      "name": "Jeff Dunham",
+      "slug": "jeff-dunham",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "absurd",
+        "theatrical",
+        "vulgar",
+        "physical",
+        "bit-driven"
+      ],
+      "score": 0.628
+    },
+    {
+      "name": "Eddie Izzard",
+      "slug": "eddie-izzard",
+      "shared_mood_tags": [
+        "absurd",
+        "charming",
+        "theatrical",
+        "physical",
+        "riff-heavy",
+        "bit-driven"
+      ],
+      "score": 0.55
+    },
+    {
+      "name": "Adam Sandler",
+      "slug": "adam-sandler",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "absurd",
+        "theatrical",
+        "vulgar",
+        "physical",
+        "riff-heavy"
+      ],
+      "score": 0.542
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "act-out / character voice",
+      "observational",
+      "one-liner",
+      "rant / escalation",
+      "misdirection"
+    ],
+    "act_out_density": "very high",
+    "callback_use": "moderate",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "high"
+  },
+  "videos": [
+    {
+      "key": "RrwaI2vZpFs",
+      "name": "Pablo Francisco - Bits & Pieces - Full Stand Up",
+      "kind": "clip"
+    },
+    {
+      "key": "Jlg5MO3lx6A",
+      "name": "Living with a Male Stripper - Pablo Francisco",
+      "kind": "clip"
+    }
+  ]
+}

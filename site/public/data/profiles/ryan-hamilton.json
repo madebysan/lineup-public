@@ -1,0 +1,138 @@
+{
+  "name": "Ryan Hamilton",
+  "slug": "ryan-hamilton",
+  "primary_category": "standup",
+  "mood_tags": [
+    "warm",
+    "charming",
+    "lighthearted",
+    "rewatchable"
+  ],
+  "persona": [
+    "charming",
+    "lovable",
+    "self-deprecating",
+    "anxious"
+  ],
+  "delivery": [
+    "conversational",
+    "measured",
+    "story-driven"
+  ],
+  "edge": "clean",
+  "first_year": 2017,
+  "last_year": 2017,
+  "active_years_label": "2017",
+  "style_description": "Ryan Hamilton delivers a clean, conversational hour filled with folksy observations on city life, travel, and everyday absurdities. His small-town charm and self-deprecating humor create a warm, feel-good atmosphere. The special is lighthearted and rewatchable, appealing to audiences seeking a gentle, funny escape.",
+  "topics": [
+    "aging and not moving enough",
+    "bad at running",
+    "embarrassing 'adult fall' in public",
+    "getting rejected by a date moments before falling"
+  ],
+  "similar": [
+    {
+      "name": "Jim Gaffigan",
+      "slug": "jim-gaffigan",
+      "shared_mood_tags": [
+        "clean",
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "measured"
+      ],
+      "score": 0.699
+    },
+    {
+      "name": "Ellen DeGeneres",
+      "slug": "ellen-degeneres",
+      "shared_mood_tags": [
+        "clean",
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "measured"
+      ],
+      "score": 0.655
+    },
+    {
+      "name": "Nate Bargatze",
+      "slug": "nate-bargatze",
+      "shared_mood_tags": [
+        "clean",
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "measured"
+      ],
+      "score": 0.628
+    },
+    {
+      "name": "Dusty Slay",
+      "slug": "dusty-slay",
+      "shared_mood_tags": [
+        "clean",
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "measured"
+      ],
+      "score": 0.684
+    },
+    {
+      "name": "Jeff Foxworthy",
+      "slug": "jeff-foxworthy",
+      "shared_mood_tags": [
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "story-driven",
+        "bit-driven"
+      ],
+      "score": 0.595
+    },
+    {
+      "name": "Seth Meyers",
+      "slug": "seth-meyers",
+      "shared_mood_tags": [
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "story-driven",
+        "bit-driven"
+      ],
+      "score": 0.569
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "observational",
+      "self-deprecation",
+      "story",
+      "whimsical hypothetical",
+      "misdirection"
+    ],
+    "act_out_density": "moderate",
+    "callback_use": "high",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "low"
+  },
+  "videos": [
+    {
+      "key": "tvw8qcf4kv8",
+      "name": "Ryan Hamilton: Happy Face — Ryan Hamilton: Happy Face | Official Trailer [HD] | Netflix",
+      "kind": "trailer"
+    },
+    {
+      "key": "9HKFJYi049U",
+      "name": "Ryan Hamilton • Jerry & Elaine's illegitimate Son | LOLflix",
+      "kind": "clip"
+    }
+  ]
+}

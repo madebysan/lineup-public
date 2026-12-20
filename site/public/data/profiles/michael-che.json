@@ -1,0 +1,154 @@
+{
+  "name": "Michael Che",
+  "slug": "michael-che",
+  "primary_category": "standup",
+  "mood_tags": [
+    "smart",
+    "witty",
+    "intimate",
+    "edgy"
+  ],
+  "persona": [
+    "confrontational",
+    "charming",
+    "political",
+    "vulgar"
+  ],
+  "delivery": [
+    "conversational",
+    "riff-heavy",
+    "fast"
+  ],
+  "edge": "taboo-heavy",
+  "first_year": 2016,
+  "last_year": 2018,
+  "active_years_label": "2016–2018",
+  "style_description": "Michael Che combines deadpan delivery with sharp, intellectual wit. His material tackles social issues—inequality, race, politics—with a demand for honesty that is both edgy and absurd. He balances raw observations with a silly undercurrent, never resorting to shouty rants.",
+  "topics": [
+    "race and the N-word",
+    "police and Black Lives Matter",
+    "homophobia and being a 'creep'",
+    "religion and a black Jesus",
+    "Donald Trump",
+    "white women and gentrification",
+    "porn and gender double standards"
+  ],
+  "similar": [
+    {
+      "name": "Andrew Schulz",
+      "slug": "andrew-schulz",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "charming",
+        "confrontational",
+        "vulgar",
+        "fast",
+        "riff-heavy"
+      ],
+      "score": 0.653
+    },
+    {
+      "name": "Patrice O'Neal",
+      "slug": "patrice-o-neal",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "charming",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "riff-heavy"
+      ],
+      "score": 0.648
+    },
+    {
+      "name": "Paul Mooney",
+      "slug": "paul-mooney",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "confrontational",
+        "political",
+        "conversational",
+        "riff-heavy",
+        "bit-driven"
+      ],
+      "score": 0.611
+    },
+    {
+      "name": "Nikki Glaser",
+      "slug": "nikki-glaser",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "vulgar",
+        "conversational",
+        "fast",
+        "riff-heavy",
+        "bit-driven"
+      ],
+      "score": 0.613
+    },
+    {
+      "name": "Deon Cole",
+      "slug": "deon-cole",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "charming",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "riff-heavy"
+      ],
+      "score": 0.599
+    },
+    {
+      "name": "Big Jay Oakerson",
+      "slug": "big-jay-oakerson",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "charming",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "fast"
+      ],
+      "score": 0.689
+    },
+    {
+      "name": "Matt Rife",
+      "slug": "matt-rife",
+      "shared_mood_tags": [
+        "charming",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "riff-heavy",
+        "bit-driven"
+      ],
+      "score": 0.555
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "crowd-work",
+      "rant / escalation",
+      "observational",
+      "shock / taboo",
+      "whimsical hypothetical"
+    ],
+    "act_out_density": "moderate",
+    "callback_use": "moderate",
+    "crowd_work_ratio": "high",
+    "profanity_rate": "very high"
+  },
+  "videos": [
+    {
+      "key": "BuWmelfSTHI",
+      "name": "Michael Che Matters — Michael Che Matters | Official Trailer [HD] | Netflix",
+      "kind": "trailer"
+    },
+    {
+      "key": "9V1HVfeFpq8",
+      "name": "Michael Che: “Marriage Is for Poor People”",
+      "kind": "clip"
+    }
+  ]
+}

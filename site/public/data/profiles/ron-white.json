@@ -1,0 +1,132 @@
+{
+  "name": "Ron White",
+  "slug": "ron-white",
+  "primary_category": "standup",
+  "mood_tags": [
+    "witty",
+    "rewatchable",
+    "raw",
+    "silly",
+    "lighthearted",
+    "warm",
+    "unhinged",
+    "feel-good"
+  ],
+  "persona": [
+    "charming",
+    "vulgar",
+    "confessional"
+  ],
+  "delivery": [
+    "conversational",
+    "story-driven",
+    "measured"
+  ],
+  "edge": "taboo-heavy",
+  "first_year": 2003,
+  "last_year": 2025,
+  "active_years_label": "2003–2025",
+  "style_description": "Ron White blends Southern charm with sharp observational humor, often delivered with a cigar in hand and a glass of scotch. His storytelling style weaves personal anecdotes into hilarious rants about marriage, life on the road, and the absurdities of everyday life. A Blue Collar Comedy Tour veteran, White's signature punchline 'You can't fix stupid' epitomizes his no-nonsense, irreverent approach.",
+  "topics": [
+    "drinking and DUI checkpoints",
+    "aging and being 61",
+    "wealth and Beverly Hills life",
+    "wife and marriage friction",
+    "gay culture and his ownsexuality",
+    "geese and animal observations",
+    "porn and sex toys and crude anatomy bits",
+    "stand-up career and comedy peers"
+  ],
+  "similar": [
+    {
+      "name": "Dave Chappelle",
+      "slug": "dave-chappelle",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "vulgar",
+        "conversational",
+        "measured",
+        "story-driven",
+        "bit-driven"
+      ],
+      "score": 0.618
+    },
+    {
+      "name": "Jim Jefferies",
+      "slug": "jim-jefferies",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "charming",
+        "vulgar",
+        "conversational",
+        "story-driven",
+        "bit-driven"
+      ],
+      "score": 0.552
+    },
+    {
+      "name": "Ali Wong",
+      "slug": "ali-wong",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "charming",
+        "confessional",
+        "vulgar",
+        "story-driven",
+        "bit-driven"
+      ],
+      "score": 0.585
+    },
+    {
+      "name": "Earthquake",
+      "slug": "earthquake",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "charming",
+        "confessional",
+        "vulgar",
+        "conversational",
+        "story-driven"
+      ],
+      "score": 0.607
+    },
+    {
+      "name": "Eddie Murphy",
+      "slug": "eddie-murphy",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "charming",
+        "vulgar",
+        "story-driven",
+        "bit-driven",
+        "long-form storytelling"
+      ],
+      "score": 0.526
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "story",
+      "one-liner",
+      "observational",
+      "self-deprecation",
+      "shock / taboo"
+    ],
+    "act_out_density": "moderate",
+    "callback_use": "moderate",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "very high"
+  },
+  "videos": [
+    {
+      "key": "68hvA_vR-0Q",
+      "name": "Ron White: If You Quit Listening, I'll Shut Up — Ron White: If You Quit Listening I’ll Shut Up | Stand-up Special Trailer [HD] | Netflix",
+      "kind": "trailer"
+    },
+    {
+      "key": "UbXeskHuAA0",
+      "name": "Ron White: A Little Unprofessional — Ron White - A Little Unprofessional Preview",
+      "kind": "teaser"
+    }
+  ]
+}

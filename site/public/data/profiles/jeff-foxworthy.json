@@ -1,0 +1,104 @@
+{
+  "name": "Jeff Foxworthy",
+  "slug": "jeff-foxworthy",
+  "primary_category": "standup",
+  "mood_tags": [
+    "lighthearted",
+    "silly",
+    "rewatchable",
+    "warm",
+    "witty",
+    "charming",
+    "nostalgic",
+    "feel-good"
+  ],
+  "persona": [
+    "lovable",
+    "self-deprecating",
+    "charming"
+  ],
+  "delivery": [
+    "conversational",
+    "story-driven",
+    "physical"
+  ],
+  "edge": "soft-to-medium",
+  "first_year": 1989,
+  "last_year": 2016,
+  "active_years_label": "1984–present",
+  "style_description": "Jeff Foxworthy delivers observational comedy with a Southern drawl, often focusing on family, marriage, and the quirks of redneck culture. His style is warm, self-deprecating, and clean, steering clear of politics or dark topics. He rose to fame with his 'You Might Be a Redneck' catchphrase and as a central figure in the Blue Collar Comedy Tour. His specials are lighthearted, bit-driven, and filled with silly, relatable anecdotes.",
+  "topics": [
+    "redneck identity and 'glorious absence of sophistication'",
+    "marriage and gender differences",
+    "aging and bodily indignities",
+    "parenting and kids",
+    "everyday domestic life"
+  ],
+  "similar": [
+    {
+      "name": "Jim Gaffigan",
+      "slug": "jim-gaffigan",
+      "shared_mood_tags": [
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "story-driven",
+        "bit-driven"
+      ],
+      "score": 0.674
+    },
+    {
+      "name": "Michael McIntyre",
+      "slug": "michael-mcintyre",
+      "shared_mood_tags": [
+        "soft-to-medium",
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "physical"
+      ],
+      "score": 0.687
+    },
+    {
+      "name": "Seth Meyers",
+      "slug": "seth-meyers",
+      "shared_mood_tags": [
+        "soft-to-medium",
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "story-driven"
+      ],
+      "score": 0.639
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "observational",
+      "self-deprecation",
+      "act-out / character voice",
+      "story",
+      "one-liner",
+      "rant / escalation"
+    ],
+    "act_out_density": "moderate",
+    "callback_use": "low",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "low"
+  },
+  "videos": [
+    {
+      "key": "CVsUMzR04Bw",
+      "name": "Jeff Foxworthy & Larry the Cable Guy: We've Been Thinking — Jeff Foxworthy & Larry the Cable Guy: We’ve Been Thinking | Official Trailer [HD] | Netflix",
+      "kind": "trailer"
+    },
+    {
+      "key": "LUxepYKP974",
+      "name": "Blue Collar Comedy Tour Rides Again — Blue Collar Comedy Tour Rides Again - Trailer",
+      "kind": "trailer"
+    }
+  ]
+}

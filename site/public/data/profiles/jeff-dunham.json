@@ -1,0 +1,103 @@
+{
+  "name": "Jeff Dunham",
+  "slug": "jeff-dunham",
+  "primary_category": "standup",
+  "mood_tags": [
+    "silly",
+    "absurd",
+    "camp",
+    "lighthearted",
+    "rewatchable",
+    "dark humor",
+    "chaotic",
+    "wild"
+  ],
+  "persona": [
+    "theatrical",
+    "vulgar",
+    "absurd"
+  ],
+  "delivery": [
+    "theatrical",
+    "physical",
+    "conversational"
+  ],
+  "edge": "mainstream-edgy",
+  "first_year": 2007,
+  "last_year": 2024,
+  "active_years_label": "1981–present",
+  "style_description": "Jeff Dunham fuses ventriloquism with stand-up, bringing a cast of politically incorrect puppet characters to life. His act is high-energy and theatrical, with each puppet offering a distinct abrasive persona that skewers American society, family life, and current events. The humor lands somewhere between broad camp and sharp satire, often delighting crowds while dividing critics.",
+  "topics": [
+    "marriage and aging love life",
+    "drinking and rednecks",
+    "topical politics — Biden Pelosi, cancellation jokes",
+    "Valentine's Day and online dating",
+    "casting his puppets as A Christmas Carol characters"
+  ],
+  "similar": [
+    {
+      "name": "Adam Sandler",
+      "slug": "adam-sandler",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "absurd",
+        "theatrical",
+        "vulgar",
+        "conversational",
+        "physical"
+      ],
+      "score": 0.581
+    },
+    {
+      "name": "Pablo Francisco",
+      "slug": "pablo-francisco",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "absurd",
+        "theatrical",
+        "vulgar",
+        "physical",
+        "bit-driven"
+      ],
+      "score": 0.628
+    },
+    {
+      "name": "Eddie Izzard",
+      "slug": "eddie-izzard",
+      "shared_mood_tags": [
+        "absurd",
+        "theatrical",
+        "conversational",
+        "physical",
+        "bit-driven",
+        "sketch-adjacent"
+      ],
+      "score": 0.531
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "act-out / character voice",
+      "one-liner",
+      "misdirection",
+      "shock / taboo",
+      "observational"
+    ],
+    "act_out_density": "very high",
+    "callback_use": "moderate",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "moderate"
+  },
+  "videos": [
+    {
+      "key": "gZFRTJTfUl8",
+      "name": "Jeff Dunham's Scrooged-Up Holiday Special — Jeff Dunham Stand-Up First Look",
+      "kind": "clip"
+    },
+    {
+      "key": "ym-YEsuCm1g",
+      "name": "Jeff Dunham's Scrooged-Up Holiday Special — Official Trailer",
+      "kind": "trailer"
+    }
+  ]
+}

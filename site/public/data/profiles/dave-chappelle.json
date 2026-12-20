@@ -1,0 +1,145 @@
+{
+  "name": "Dave Chappelle",
+  "slug": "dave-chappelle",
+  "primary_category": "standup",
+  "mood_tags": [
+    "unhinged",
+    "dark humor",
+    "raw",
+    "edgy",
+    "witty",
+    "smart",
+    "rewatchable",
+    "intense"
+  ],
+  "persona": [
+    "theatrical",
+    "confrontational",
+    "intellectual",
+    "vulgar"
+  ],
+  "delivery": [
+    "conversational",
+    "story-driven",
+    "measured"
+  ],
+  "edge": "taboo-heavy",
+  "first_year": 2000,
+  "last_year": 2025,
+  "active_years_label": "1987–present",
+  "style_description": "Dave Chappelle blends razor-sharp observational humor with fearless social commentary, often tackling race, politics, and societal taboos with a mix of deadpan charm and confrontational energy. His specials range from intimate club sets to arena spectacles, featuring long-form stories, absurdist digressions, and an unflinching willingness to push boundaries. While some specials spark controversy for transgressive material, his comic timing and cultural insight remain formidable. At his best, he weaves personal anecdotes with sharp satire, creating some of the most memorable stand-up of his generation.",
+  "topics": [
+    "race and policing in America",
+    "celebrity and his own fame",
+    "transgender and LGBTQ debates",
+    "Bill Cosby and OJ Simpson",
+    "marriage, kids and family life",
+    "Ohio hometown and being heckled"
+  ],
+  "similar": [
+    {
+      "name": "Ricky Gervais",
+      "slug": "ricky-gervais",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "confrontational",
+        "intellectual",
+        "theatrical",
+        "vulgar",
+        "conversational"
+      ],
+      "score": 0.636
+    },
+    {
+      "name": "Jim Jefferies",
+      "slug": "jim-jefferies",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "story-driven",
+        "bit-driven"
+      ],
+      "score": 0.598
+    },
+    {
+      "name": "Ron White",
+      "slug": "ron-white",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "vulgar",
+        "conversational",
+        "measured",
+        "story-driven",
+        "bit-driven"
+      ],
+      "score": 0.618
+    },
+    {
+      "name": "Tom Segura",
+      "slug": "tom-segura",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "story-driven",
+        "bit-driven"
+      ],
+      "score": 0.593
+    },
+    {
+      "name": "Christina Pazsitzky",
+      "slug": "christina-pazsitzky",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "story-driven",
+        "bit-driven"
+      ],
+      "score": 0.617
+    },
+    {
+      "name": "Earthquake",
+      "slug": "earthquake",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "story-driven",
+        "bit-driven"
+      ],
+      "score": 0.619
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "story",
+      "act-out / character voice",
+      "shock / taboo",
+      "observational",
+      "self-deprecation",
+      "misdirection"
+    ],
+    "act_out_density": "high",
+    "callback_use": "high",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "very high"
+  },
+  "videos": [
+    {
+      "key": "yWDhs-xyC2c",
+      "name": "Dave Chappelle: The Unstoppable... — Now Playing",
+      "kind": "trailer"
+    },
+    {
+      "key": "RWgL63c80X4",
+      "name": "Dave Chappelle: The Dreamer — Official Trailer",
+      "kind": "trailer"
+    }
+  ]
+}

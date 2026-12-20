@@ -1,0 +1,79 @@
+{
+  "name": "Brian Posehn",
+  "slug": "brian-posehn",
+  "primary_category": "standup",
+  "mood_tags": [
+    "silly",
+    "absurd",
+    "dark humor",
+    "raw",
+    "edgy",
+    "rewatchable",
+    "nostalgic",
+    "gross"
+  ],
+  "persona": [
+    "self-deprecating",
+    "vulgar",
+    "lovable",
+    "theatrical"
+  ],
+  "delivery": [
+    "conversational",
+    "story-driven",
+    "riff-heavy"
+  ],
+  "edge": "mainstream-edgy",
+  "first_year": 2007,
+  "last_year": 2017,
+  "active_years_label": "2007–2017",
+  "style_description": "Brian Posehn delivers deadpan, self-deprecating comedy through the lens of a heavy metal-loving nerd. His material often veers between the absurdly silly and the darkly profane, tackling aging, fatherhood, and dead heroes with a mix of childlike glee and dry wit. Expect rants about bad music, Comic-Con, and the indignities of getting older, all delivered with a lovable, shambling charm. Fans of alternative comedy circles will find a familiar, anarchic spirit in his work.",
+  "topics": [
+    "weight gain and aging body during COVID",
+    "penis, body image and bodily functions",
+    "6'7\" nerd and metalhead",
+    "celebrity man-crush on Dwayne 'The Rock' Johnson",
+    "marriage, son, and dogs",
+    "low-stakes political grumbling about MAGA and QAnon merch"
+  ],
+  "similar": [
+    {
+      "name": "Craig Ferguson",
+      "slug": "craig-ferguson",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "lovable",
+        "self-deprecating",
+        "theatrical",
+        "conversational",
+        "riff-heavy"
+      ],
+      "score": 0.696
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "self-deprecation",
+      "story",
+      "rant / escalation",
+      "act-out / character voice",
+      "whimsical hypothetical"
+    ],
+    "act_out_density": "moderate",
+    "callback_use": "high",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "very high"
+  },
+  "videos": [
+    {
+      "key": "2cRPE4_tBck",
+      "name": "Posehn 25x2 — Brian Posehn: 25x2 trailer",
+      "kind": "trailer"
+    },
+    {
+      "key": "YACippNlVGA",
+      "name": "Brian Posehn | Posehna Non Grata (Full Comedy Special)",
+      "kind": "clip"
+    }
+  ]
+}

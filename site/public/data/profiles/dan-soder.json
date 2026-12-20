@@ -1,0 +1,109 @@
+{
+  "name": "Dan Soder",
+  "slug": "dan-soder",
+  "primary_category": "standup",
+  "mood_tags": [
+    "witty",
+    "charming",
+    "intimate",
+    "raw",
+    "rewatchable"
+  ],
+  "persona": [
+    "self-deprecating",
+    "vulgar",
+    "lovable",
+    "confessional",
+    "absurd"
+  ],
+  "delivery": [
+    "conversational",
+    "physical",
+    "riff-heavy",
+    "story-driven"
+  ],
+  "edge": "dark",
+  "first_year": 2019,
+  "last_year": 2019,
+  "active_years_label": "2019",
+  "style_description": "Dan Soder's stand-up is conversational and intimate, drawing heavily from his own life—especially his relationship with his father. His delivery is charming and self-deprecating, finding both humor and pathos in everyday situations. While his specials are limited, 'Son of a Gary' is a complete showcase of his talent for blending wit and heart.",
+  "topics": [
+    "alcoholic, absent, now-dead father and dead-dad jokes",
+    "single mom and the porn-printer story",
+    "mom's abusive boyfriend Joe",
+    "growing up a child of divorce and 'white trash' Colorado",
+    "getting older, being 36-40, less horny, loving sleep",
+    "weed, edibles, mushrooms, and getting high in the shower",
+    "sex, crushes, talking dirty, and his 'fucked-up childhood = better sex' theory",
+    "beloved 92-year-old grandmother",
+    "'mall clown' and lowbrow about comedy as art",
+    "aliens, hypochondria, and his desperate need to be liked"
+  ],
+  "similar": [
+    {
+      "name": "Bert Kreischer",
+      "slug": "bert-kreischer",
+      "shared_mood_tags": [
+        "confessional",
+        "lovable",
+        "self-deprecating",
+        "vulgar",
+        "conversational",
+        "physical"
+      ],
+      "score": 0.636
+    },
+    {
+      "name": "Tom Segura",
+      "slug": "tom-segura",
+      "shared_mood_tags": [
+        "vulgar",
+        "conversational",
+        "riff-heavy",
+        "story-driven",
+        "bit-driven",
+        "long-form storytelling"
+      ],
+      "score": 0.565
+    },
+    {
+      "name": "Brian Posehn",
+      "slug": "brian-posehn",
+      "shared_mood_tags": [
+        "lovable",
+        "self-deprecating",
+        "vulgar",
+        "conversational",
+        "riff-heavy",
+        "story-driven"
+      ],
+      "score": 0.595
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "story",
+      "self-deprecation",
+      "act-out / character voice",
+      "rant / escalation",
+      "observational",
+      "shock / taboo"
+    ],
+    "act_out_density": "very high",
+    "callback_use": "high",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "very high"
+  },
+  "videos": [
+    {
+      "key": "f6RO4Gq8e1w",
+      "name": "Dan Soder: Son of a Gary — Dan Soder: Son of a Gary (2019) | Official Trailer | HBO",
+      "kind": "trailer"
+    },
+    {
+      "key": "1Lik3hSyhrY",
+      "name": "Dan Soder: On The Road | Full Stand Up Comedy Special",
+      "kind": "clip"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "name": "Billy Gardell",
+  "slug": "billy-gardell",
+  "primary_category": "standup",
+  "mood_tags": [
+    "warm",
+    "lighthearted",
+    "nostalgic",
+    "feel-good"
+  ],
+  "persona": [
+    "lovable",
+    "self-deprecating",
+    "charming"
+  ],
+  "delivery": [
+    "conversational",
+    "story-driven",
+    "measured"
+  ],
+  "edge": "soft-to-medium",
+  "first_year": 2011,
+  "last_year": 2011,
+  "active_years_label": "2011",
+  "style_description": "Billy Gardell's stand-up is rooted in his blue-collar upbringing, offering a warm and nostalgic look at everyday life. His delivery is conversational and feel-good, often centered on family and relatable stories. It's the kind of comedy that feels like chatting with a friend over a beer.",
+  "topics": [
+    "overweight and dieting and sneaking food",
+    "marriage and the dumb-husband and smart-wife dynamic",
+    "modern parenting",
+    "getting older",
+    "men vs women and how dumb men are",
+    "technology and phones and kids today"
+  ],
+  "similar": [
+    {
+      "name": "Jim Gaffigan",
+      "slug": "jim-gaffigan",
+      "shared_mood_tags": [
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "measured",
+        "story-driven"
+      ],
+      "score": 0.766
+    },
+    {
+      "name": "Seth Meyers",
+      "slug": "seth-meyers",
+      "shared_mood_tags": [
+        "soft-to-medium",
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "story-driven"
+      ],
+      "score": 0.726
+    },
+    {
+      "name": "Ellen DeGeneres",
+      "slug": "ellen-degeneres",
+      "shared_mood_tags": [
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "measured",
+        "story-driven"
+      ],
+      "score": 0.696
+    },
+    {
+      "name": "Jeff Foxworthy",
+      "slug": "jeff-foxworthy",
+      "shared_mood_tags": [
+        "soft-to-medium",
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "story-driven"
+      ],
+      "score": 0.681
+    },
+    {
+      "name": "Kathleen Madigan",
+      "slug": "kathleen-madigan",
+      "shared_mood_tags": [
+        "soft-to-medium",
+        "charming",
+        "lovable",
+        "conversational",
+        "measured",
+        "story-driven"
+      ],
+      "score": 0.656
+    },
+    {
+      "name": "Nate Bargatze",
+      "slug": "nate-bargatze",
+      "shared_mood_tags": [
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "measured",
+        "story-driven"
+      ],
+      "score": 0.658
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "story",
+      "observational",
+      "self-deprecation",
+      "act-out / character voice",
+      "rant / escalation"
+    ],
+    "act_out_density": "moderate",
+    "callback_use": "moderate",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "moderate"
+  },
+  "videos": [
+    {
+      "key": "3F5LS3fuEYs",
+      "name": "Billy Gardell: Halftime",
+      "kind": "clip"
+    },
+    {
+      "key": "7EuLO_U4fWA",
+      "name": "30 Minutes of Billy Gardell: Halftime",
+      "kind": "clip"
+    }
+  ]
+}

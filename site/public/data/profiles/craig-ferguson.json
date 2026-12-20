@@ -1,0 +1,107 @@
+{
+  "name": "Craig Ferguson",
+  "slug": "craig-ferguson",
+  "primary_category": "standup",
+  "mood_tags": [
+    "witty",
+    "intimate",
+    "absurd",
+    "dark humor",
+    "rewatchable",
+    "charming",
+    "silly",
+    "chaotic"
+  ],
+  "persona": [
+    "charming",
+    "self-deprecating",
+    "theatrical",
+    "lovable"
+  ],
+  "delivery": [
+    "conversational",
+    "riff-heavy",
+    "theatrical",
+    "story-driven"
+  ],
+  "edge": "mainstream-edgy",
+  "first_year": 2013,
+  "last_year": 2024,
+  "active_years_label": "1980–present",
+  "style_description": "Craig Ferguson's stand-up is a stream-of-consciousness rollercoaster, blending cheeky wit with absurd tangents. His intimate delivery makes you feel like you're sharing a drink with a mischievous friend who riffs on everything from history to bodily functions. Expect loosely connected stories, dark humor, and a late-night talk show vibe that’s equal parts charming and unhinged.",
+  "topics": [
+    "immigrating to America and becoming a citizen",
+    "Scotland and his mother",
+    "addiction and rehab",
+    "Hollywood absurdity and celebrity",
+    "aging and his body",
+    "sex and his anatomy"
+  ],
+  "similar": [
+    {
+      "name": "Brian Posehn",
+      "slug": "brian-posehn",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "lovable",
+        "self-deprecating",
+        "theatrical",
+        "conversational",
+        "riff-heavy"
+      ],
+      "score": 0.696
+    },
+    {
+      "name": "John Mulaney",
+      "slug": "john-mulaney",
+      "shared_mood_tags": [
+        "charming",
+        "self-deprecating",
+        "theatrical",
+        "riff-heavy",
+        "story-driven",
+        "bit-driven"
+      ],
+      "score": 0.558
+    },
+    {
+      "name": "Seth Meyers",
+      "slug": "seth-meyers",
+      "shared_mood_tags": [
+        "charming",
+        "lovable",
+        "self-deprecating",
+        "conversational",
+        "story-driven",
+        "theatrical"
+      ],
+      "score": 0.602
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "story",
+      "act-out / character voice",
+      "rant / escalation",
+      "self-deprecation",
+      "whimsical hypothetical",
+      "observational"
+    ],
+    "act_out_density": "high",
+    "callback_use": "high",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "high"
+  },
+  "videos": [
+    {
+      "key": "m9Xp-WM-Kg8",
+      "name": "Craig Ferguson: I'm So Happy — I'm So Happy | Craig Ferguson | Full Stand-up Special",
+      "kind": "trailer"
+    },
+    {
+      "key": "hYY_GOu79IE",
+      "name": "Craig Ferguson: Tickle Fight — Craig Ferguson: Tickle Fight | Official Trailer [HD] | Netflix",
+      "kind": "trailer"
+    }
+  ]
+}

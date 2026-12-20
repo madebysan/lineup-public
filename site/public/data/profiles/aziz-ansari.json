@@ -1,0 +1,107 @@
+{
+  "name": "Aziz Ansari",
+  "slug": "aziz-ansari",
+  "primary_category": "standup",
+  "mood_tags": [
+    "witty",
+    "rewatchable",
+    "smart",
+    "lighthearted",
+    "intimate",
+    "charming",
+    "nostalgic",
+    "edgy"
+  ],
+  "persona": [
+    "charming",
+    "neurotic",
+    "anxious",
+    "confessional"
+  ],
+  "delivery": [
+    "conversational",
+    "riff-heavy",
+    "high-energy",
+    "story-driven"
+  ],
+  "edge": "mainstream-edgy",
+  "first_year": 2010,
+  "last_year": 2022,
+  "active_years_label": "2004–present",
+  "style_description": "Aziz Ansari's comedy blends high-energy storytelling and sharp cultural observations on modern dating, family, and social dynamics. In later specials, he incorporates more personal, introspective material, balancing wit with vulnerability. His delivery is conversational yet rapid-fire, often building to funny rants with infectious enthusiasm.",
+  "topics": [
+    "modern dating and online dating apps",
+    "marriage, proposals and relationships",
+    "smartphones and texting culture",
+    "immigrant Indian parents and family",
+    "race and stereotypes",
+    "millennial social anxieties"
+  ],
+  "similar": [
+    {
+      "name": "Taylor Tomlinson",
+      "slug": "taylor-tomlinson",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "anxious",
+        "charming",
+        "confessional",
+        "neurotic",
+        "conversational"
+      ],
+      "score": 0.602
+    },
+    {
+      "name": "Beth Stelling",
+      "slug": "beth-stelling",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "charming",
+        "confessional",
+        "conversational",
+        "riff-heavy",
+        "story-driven"
+      ],
+      "score": 0.598
+    },
+    {
+      "name": "Kevin Bridges",
+      "slug": "kevin-bridges",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "anxious",
+        "charming",
+        "confessional",
+        "conversational",
+        "riff-heavy"
+      ],
+      "score": 0.592
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "observational",
+      "crowd-work",
+      "rant / escalation",
+      "whimsical hypothetical",
+      "act-out / character voice",
+      "story"
+    ],
+    "act_out_density": "moderate",
+    "callback_use": "high",
+    "crowd_work_ratio": "high",
+    "profanity_rate": "moderate"
+  },
+  "videos": [
+    {
+      "key": "iOZCBvKpAq8",
+      "name": "Aziz Ansari: Nightclub Comedian — Official Trailer",
+      "kind": "trailer"
+    },
+    {
+      "key": "t_UqIMUgmZs",
+      "name": "Aziz Ansari: Right Now — Aziz Ansari: Right Now | Official Teaser | Netflix",
+      "kind": "trailer"
+    }
+  ]
+}

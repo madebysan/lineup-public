@@ -1,0 +1,120 @@
+{
+  "name": "Nikki Glaser",
+  "slug": "nikki-glaser",
+  "primary_category": "standup",
+  "mood_tags": [
+    "raw",
+    "intimate",
+    "witty",
+    "unhinged",
+    "rewatchable",
+    "edgy",
+    "gross"
+  ],
+  "persona": [
+    "confessional",
+    "self-deprecating",
+    "vulgar",
+    "anxious"
+  ],
+  "delivery": [
+    "conversational",
+    "fast",
+    "riff-heavy"
+  ],
+  "edge": "mainstream-edgy",
+  "first_year": 2016,
+  "last_year": 2022,
+  "active_years_label": "2002–present",
+  "style_description": "Nikki Glaser delivers raw, sexually explicit comedy with a conversational candor. She pairs self-deprecating vulnerability with sharp, biting punchlines, often tackling dating, sobriety, and her own insecurities. Her style is intimate and unhinged, pushing into taboo territory while remaining empowering and relatable.",
+  "topics": [
+    "sex, blow jobs and graphic sexual mechanics",
+    "body, vagina and insecurities",
+    "porn, masturbation and sex toys",
+    "dating, casual sex and getting men off",
+    "sobriety and how it changed her sex life",
+    "not wanting kids and aging and fertility",
+    "mortality and death",
+    "female experience of sex framed as labor"
+  ],
+  "similar": [
+    {
+      "name": "Michael Che",
+      "slug": "michael-che",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "vulgar",
+        "conversational",
+        "fast",
+        "riff-heavy",
+        "bit-driven"
+      ],
+      "score": 0.613
+    },
+    {
+      "name": "Taylor Tomlinson",
+      "slug": "taylor-tomlinson",
+      "shared_mood_tags": [
+        "anxious",
+        "confessional",
+        "self-deprecating",
+        "conversational",
+        "fast",
+        "riff-heavy"
+      ],
+      "score": 0.55
+    },
+    {
+      "name": "Tom Segura",
+      "slug": "tom-segura",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "vulgar",
+        "conversational",
+        "riff-heavy",
+        "bit-driven",
+        "thematic hour"
+      ],
+      "score": 0.533
+    },
+    {
+      "name": "Ricky Gervais",
+      "slug": "ricky-gervais",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "vulgar",
+        "conversational",
+        "riff-heavy",
+        "bit-driven",
+        "thematic hour"
+      ],
+      "score": 0.504
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "self-deprecation",
+      "shock / taboo",
+      "observational",
+      "whimsical hypothetical",
+      "act-out / character voice",
+      "rant / escalation"
+    ],
+    "act_out_density": "high",
+    "callback_use": "moderate",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "very high"
+  },
+  "videos": [
+    {
+      "key": "1PhMr_Tgr20",
+      "name": "Nikki Glaser: Good Clean Filth — Nikki Glaser Just Wants Her Pizza=",
+      "kind": "clip"
+    },
+    {
+      "key": "rBA2S5vlax0",
+      "name": "Nikki Glaser: Good Clean Filth — Gotta Get to Nikki!",
+      "kind": "clip"
+    }
+  ]
+}

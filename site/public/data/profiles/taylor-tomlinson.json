@@ -1,0 +1,173 @@
+{
+  "name": "Taylor Tomlinson",
+  "slug": "taylor-tomlinson",
+  "primary_category": "standup",
+  "mood_tags": [
+    "witty",
+    "charming",
+    "smart",
+    "lighthearted",
+    "rewatchable",
+    "intimate",
+    "cozy"
+  ],
+  "persona": [
+    "confessional",
+    "neurotic",
+    "self-deprecating",
+    "anxious",
+    "charming"
+  ],
+  "delivery": [
+    "conversational",
+    "fast",
+    "riff-heavy"
+  ],
+  "edge": "mainstream-edgy",
+  "first_year": 2020,
+  "last_year": 2026,
+  "active_years_label": "2020–present",
+  "style_description": "Tomlinson delivers candid, confessional stand-up that mines her personal life for self-deprecating and relatable humor. Her material often tackles dating, mental health, and the anxieties of adulthood with a mix of sharp wit and genuine vulnerability. While her edge is clean-to-mainstream, she earns consistent praise for turning personal upheaval into cathartic, funny reflections.",
+  "topics": [
+    "dating apps and single life",
+    "married vs single friends",
+    "therapy and self-sabotage",
+    "anxiety and panic attacks",
+    "bipolar diagnosis and psychiatric medication",
+    "dead mom and family",
+    "introversion",
+    "dad's blunt parenting"
+  ],
+  "similar": [
+    {
+      "name": "Aziz Ansari",
+      "slug": "aziz-ansari",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "anxious",
+        "charming",
+        "confessional",
+        "neurotic",
+        "conversational"
+      ],
+      "score": 0.602
+    },
+    {
+      "name": "John Mulaney",
+      "slug": "john-mulaney",
+      "shared_mood_tags": [
+        "charming",
+        "confessional",
+        "neurotic",
+        "self-deprecating",
+        "riff-heavy",
+        "bit-driven"
+      ],
+      "score": 0.551
+    },
+    {
+      "name": "Beth Stelling",
+      "slug": "beth-stelling",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "charming",
+        "confessional",
+        "self-deprecating",
+        "conversational",
+        "riff-heavy"
+      ],
+      "score": 0.564
+    },
+    {
+      "name": "Kevin Bridges",
+      "slug": "kevin-bridges",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "anxious",
+        "charming",
+        "confessional",
+        "self-deprecating",
+        "conversational"
+      ],
+      "score": 0.588
+    },
+    {
+      "name": "Nikki Glaser",
+      "slug": "nikki-glaser",
+      "shared_mood_tags": [
+        "anxious",
+        "confessional",
+        "self-deprecating",
+        "conversational",
+        "fast",
+        "riff-heavy"
+      ],
+      "score": 0.55
+    },
+    {
+      "name": "Michelle Wolf",
+      "slug": "michelle-wolf",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "conversational",
+        "fast",
+        "riff-heavy",
+        "bit-driven",
+        "joke-dense"
+      ],
+      "score": 0.53
+    },
+    {
+      "name": "Jen Kirkman",
+      "slug": "jen-kirkman",
+      "shared_mood_tags": [
+        "charming",
+        "confessional",
+        "neurotic",
+        "self-deprecating",
+        "conversational",
+        "thematic hour"
+      ],
+      "score": 0.54
+    },
+    {
+      "name": "Ramy Youssef",
+      "slug": "ramy-youssef",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "charming",
+        "confessional",
+        "self-deprecating",
+        "conversational",
+        "riff-heavy"
+      ],
+      "score": 0.566
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "self-deprecation",
+      "story",
+      "observational",
+      "act-out / character voice",
+      "misdirection",
+      "rant / escalation"
+    ],
+    "act_out_density": "moderate",
+    "callback_use": "high",
+    "crowd_work_ratio": "moderate",
+    "profanity_rate": "moderate"
+  },
+  "videos": [
+    {
+      "key": "e4Vj7pAEaiM",
+      "name": "Taylor Tomlinson: Prodigal Daughter — Official Trailer",
+      "kind": "trailer"
+    },
+    {
+      "key": "CsSk1ykuCBo",
+      "name": "Taylor Tomlinson: Have It All — Official Trailer",
+      "kind": "trailer"
+    }
+  ]
+}

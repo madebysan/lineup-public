@@ -1,0 +1,166 @@
+{
+  "name": "Earthquake",
+  "slug": "earthquake",
+  "primary_category": "standup",
+  "mood_tags": [
+    "silly",
+    "lighthearted",
+    "rewatchable"
+  ],
+  "persona": [
+    "confessional",
+    "vulgar",
+    "confrontational",
+    "charming"
+  ],
+  "delivery": [
+    "high-energy",
+    "story-driven",
+    "ranting",
+    "conversational"
+  ],
+  "edge": "taboo-heavy",
+  "first_year": 2022,
+  "last_year": 2022,
+  "active_years_label": "2022",
+  "style_description": "Earthquake delivers conversational stand-up with a warm, silly energy. His material often draws on personal experiences about health, aging, and celebrity culture, finding humor in everyday life. With a likable, self-deprecating persona, he connects easily with audiences. His compact sets feel intimate and easygoing.",
+  "topics": [
+    "marriage and never leaving and commitment",
+    "race and being Black in America",
+    "kids, child support and bad parenting",
+    "jail, the justice system and the death penalty",
+    "health, aging and working out"
+  ],
+  "similar": [
+    {
+      "name": "Ali Wong",
+      "slug": "ali-wong",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "charming",
+        "confessional",
+        "confrontational",
+        "vulgar",
+        "high-energy"
+      ],
+      "score": 0.757
+    },
+    {
+      "name": "Jim Jefferies",
+      "slug": "jim-jefferies",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "charming",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "ranting"
+      ],
+      "score": 0.683
+    },
+    {
+      "name": "Christina Pazsitzky",
+      "slug": "christina-pazsitzky",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "confessional",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "high-energy"
+      ],
+      "score": 0.75
+    },
+    {
+      "name": "Dave Chappelle",
+      "slug": "dave-chappelle",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "story-driven",
+        "bit-driven"
+      ],
+      "score": 0.619
+    },
+    {
+      "name": "Bill Burr",
+      "slug": "bill-burr",
+      "shared_mood_tags": [
+        "confessional",
+        "confrontational",
+        "conversational",
+        "high-energy",
+        "ranting",
+        "bit-driven"
+      ],
+      "score": 0.586
+    },
+    {
+      "name": "Ron White",
+      "slug": "ron-white",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "charming",
+        "confessional",
+        "vulgar",
+        "conversational",
+        "story-driven"
+      ],
+      "score": 0.607
+    },
+    {
+      "name": "Tom Segura",
+      "slug": "tom-segura",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "story-driven",
+        "bit-driven"
+      ],
+      "score": 0.589
+    },
+    {
+      "name": "Bert Kreischer",
+      "slug": "bert-kreischer",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "confessional",
+        "vulgar",
+        "conversational",
+        "high-energy",
+        "story-driven"
+      ],
+      "score": 0.59
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "rant / escalation",
+      "act-out / character voice",
+      "story",
+      "observational",
+      "shock / taboo",
+      "self-deprecation"
+    ],
+    "act_out_density": "high",
+    "callback_use": "high",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "very high"
+  },
+  "videos": [
+    {
+      "key": "no39xUWqhQk",
+      "name": "Keep Ya Head Up, And Ya Ass Down”- Earthquake - Full Special",
+      "kind": "clip"
+    },
+    {
+      "key": "-XqH24X-7gM",
+      "name": "Earthquake - About Got Damn Time Show",
+      "kind": "clip"
+    }
+  ]
+}

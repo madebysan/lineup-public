@@ -1,0 +1,119 @@
+{
+  "name": "Tom Segura",
+  "slug": "tom-segura",
+  "primary_category": "standup",
+  "mood_tags": [
+    "dark humor",
+    "raw",
+    "rewatchable",
+    "witty",
+    "silly",
+    "unhinged",
+    "intimate",
+    "warm"
+  ],
+  "persona": [
+    "abrasive",
+    "vulgar",
+    "confrontational",
+    "deadpan"
+  ],
+  "delivery": [
+    "conversational",
+    "story-driven",
+    "riff-heavy"
+  ],
+  "edge": "taboo-heavy",
+  "first_year": 2014,
+  "last_year": 2025,
+  "active_years_label": "2014–2025",
+  "style_description": "Tom Segura combines a deadpan, conversational delivery with unflinchingly honest stories about family, marriage, and bodily functions. His humor is dark and often taboo, finding catharsis in life's most uncomfortable moments. Drawing from personal experience, he presents himself as a schlubby everyman whose affable demeanor masks a wicked, cynical perspective.",
+  "topics": [
+    "fast food, fatness and shame",
+    "parenting and his kids",
+    "Peruvian mother and aging father",
+    "offending groups and outrage culture",
+    "graphic sex and bodily taboo",
+    "drug overdose stories"
+  ],
+  "similar": [
+    {
+      "name": "Jim Jefferies",
+      "slug": "jim-jefferies",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "story-driven"
+      ],
+      "score": 0.673
+    },
+    {
+      "name": "Ricky Gervais",
+      "slug": "ricky-gervais",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "riff-heavy",
+        "story-driven"
+      ],
+      "score": 0.604
+    },
+    {
+      "name": "Dave Chappelle",
+      "slug": "dave-chappelle",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "story-driven",
+        "bit-driven"
+      ],
+      "score": 0.593
+    },
+    {
+      "name": "Christina Pazsitzky",
+      "slug": "christina-pazsitzky",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "story-driven"
+      ],
+      "score": 0.626
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "story",
+      "rant / escalation",
+      "shock / taboo",
+      "act-out / character voice",
+      "observational",
+      "self-deprecation"
+    ],
+    "act_out_density": "high",
+    "callback_use": "moderate",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "very high"
+  },
+  "videos": [
+    {
+      "key": "Ro_GA5GaJwI",
+      "name": "Tom Segura: Teacher — Official Trailer",
+      "kind": "trailer"
+    },
+    {
+      "key": "DJktsLoUPfY",
+      "name": "Tom Segura: Teacher — The Making of Tom Segura: Teacher | Netflix is a Joke",
+      "kind": "behind the scenes"
+    }
+  ]
+}

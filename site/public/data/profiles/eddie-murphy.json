@@ -1,0 +1,106 @@
+{
+  "name": "Eddie Murphy",
+  "slug": "eddie-murphy",
+  "primary_category": "standup",
+  "mood_tags": [
+    "raw",
+    "edgy",
+    "intense",
+    "unhinged",
+    "wild",
+    "witty"
+  ],
+  "persona": [
+    "theatrical",
+    "vulgar",
+    "abrasive",
+    "charming"
+  ],
+  "delivery": [
+    "physical",
+    "high-energy",
+    "story-driven",
+    "theatrical"
+  ],
+  "edge": "taboo-heavy",
+  "first_year": 1983,
+  "last_year": 1987,
+  "active_years_label": "1976–present",
+  "style_description": "Eddie Murphy's stand-up is a high-octane, profane roller coaster of sharp observations and spot-on impressions. He commands the stage with swaggering confidence, delivering taboo-heavy rants on sex, relationships, and family life that defined the 1980s comedy landscape. His rapid-fire delivery and physicality make even dated material land with infectious energy. Raw and Delirious remain essential viewing for fans of confrontational, in-your-face humor.",
+  "topics": [
+    "sex and sexual prime",
+    "fear of gay people and AIDS",
+    "childhood discipline",
+    "family cookouts and relatives",
+    "race and anatomy stereotypes",
+    "singers vs comedians",
+    "celebrity impressions",
+    "horror movies and 'white people stay in the house'"
+  ],
+  "similar": [
+    {
+      "name": "Ken Jeong",
+      "slug": "ken-jeong",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "charming",
+        "theatrical",
+        "vulgar",
+        "high-energy"
+      ],
+      "score": 0.627
+    },
+    {
+      "name": "Bert Kreischer",
+      "slug": "bert-kreischer",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "vulgar",
+        "high-energy",
+        "physical",
+        "story-driven"
+      ],
+      "score": 0.596
+    },
+    {
+      "name": "Jim Jefferies",
+      "slug": "jim-jefferies",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "charming",
+        "vulgar",
+        "story-driven",
+        "bit-driven"
+      ],
+      "score": 0.549
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "act-out / character voice",
+      "story",
+      "shock / taboo",
+      "observational",
+      "rant / escalation"
+    ],
+    "act_out_density": "very high",
+    "callback_use": "moderate",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "very high"
+  },
+  "videos": [
+    {
+      "key": "rZu7bYiXryg",
+      "name": "Eddie Murphy Raw — Eddie Murphy Raw - Trailer",
+      "kind": "trailer"
+    },
+    {
+      "key": "v6bCxkkR_Vw",
+      "name": "Eddie Murphy Raw — Eddie Murphy: Raw (1987) - Trailer [4K]",
+      "kind": "trailer"
+    }
+  ]
+}

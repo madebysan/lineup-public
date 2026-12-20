@@ -1,0 +1,117 @@
+{
+  "name": "Beth Stelling",
+  "slug": "beth-stelling",
+  "primary_category": "standup",
+  "mood_tags": [
+    "witty",
+    "charming",
+    "intimate"
+  ],
+  "persona": [
+    "charming",
+    "confessional",
+    "self-deprecating",
+    "vulnerable",
+    "political"
+  ],
+  "delivery": [
+    "conversational",
+    "riff-heavy",
+    "story-driven"
+  ],
+  "edge": "mainstream-edgy",
+  "first_year": 2018,
+  "last_year": 2023,
+  "active_years_label": "2018–2023",
+  "style_description": "Beth Stelling’s comedy is conversational and measured, often delivered with a charming and self-deprecating wit. Her material is firmly rooted in personal anecdotes about aging, relationships, and family, balancing vulnerability with confrontational observations. She excels at creating an intimate atmosphere that feels both candid and sneakily subversive. Fans of smart, unassuming humor will find her specials effortlessly funny and relatable.",
+  "topics": [
+    "sex and the female orgasm",
+    "feminism and the #MeToo movement",
+    "abortion and reproductive rights",
+    "body image and weight",
+    "dating and codependent relationships",
+    "sign-spinning dad and divorced family",
+    "birth control side effects",
+    "bombing and the comedy life"
+  ],
+  "similar": [
+    {
+      "name": "Kevin Bridges",
+      "slug": "kevin-bridges",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "charming",
+        "confessional",
+        "self-deprecating",
+        "conversational",
+        "riff-heavy"
+      ],
+      "score": 0.683
+    },
+    {
+      "name": "Aziz Ansari",
+      "slug": "aziz-ansari",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "charming",
+        "confessional",
+        "conversational",
+        "riff-heavy",
+        "story-driven"
+      ],
+      "score": 0.598
+    },
+    {
+      "name": "Ramy Youssef",
+      "slug": "ramy-youssef",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "charming",
+        "confessional",
+        "political",
+        "self-deprecating",
+        "conversational"
+      ],
+      "score": 0.667
+    },
+    {
+      "name": "Taylor Tomlinson",
+      "slug": "taylor-tomlinson",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "charming",
+        "confessional",
+        "self-deprecating",
+        "conversational",
+        "riff-heavy"
+      ],
+      "score": 0.564
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "story",
+      "self-deprecation",
+      "observational",
+      "act-out / character voice",
+      "crowd-work",
+      "rant / escalation"
+    ],
+    "act_out_density": "high",
+    "callback_use": "high",
+    "crowd_work_ratio": "moderate",
+    "profanity_rate": "high"
+  },
+  "videos": [
+    {
+      "key": "LYvQt_RcYeU",
+      "name": "Beth Stelling: If You Didn't Want Me Then — going for gold! #BethStelling: If You Didn't Want Me Then is streaming NOW on Netflix",
+      "kind": "clip"
+    },
+    {
+      "key": "GV8jwhICQog",
+      "name": "Beth Stelling: The Landlord Special | Full Stand Up Special (2025)",
+      "kind": "clip"
+    }
+  ]
+}

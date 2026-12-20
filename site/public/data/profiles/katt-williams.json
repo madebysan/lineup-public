@@ -1,0 +1,82 @@
+{
+  "name": "Katt Williams",
+  "slug": "katt-williams",
+  "primary_category": "standup",
+  "mood_tags": [
+    "raw",
+    "unhinged",
+    "rewatchable",
+    "wild",
+    "witty",
+    "chaotic",
+    "edgy",
+    "gritty"
+  ],
+  "persona": [
+    "theatrical",
+    "charming",
+    "confrontational",
+    "vulgar"
+  ],
+  "delivery": [
+    "riff-heavy",
+    "high-energy",
+    "physical",
+    "conversational"
+  ],
+  "edge": "mainstream-edgy",
+  "first_year": 2006,
+  "last_year": 2024,
+  "active_years_label": "1990–present",
+  "style_description": "Katt Williams delivers high-energy, confrontational stand-up that blends streetwise swagger with sharp social commentary. His style is raw, unhinged, and unapologetically abrasive, often exploring race, politics, and aging with a darkly comedic edge. Across seven specials, he has maintained a persona that is part pimp philosopher, part chaotic truth-teller, making his sets wild, rewatchable, and not for the faint of heart.",
+  "topics": [
+    "race and being Black in America",
+    "Trump-era politics and the news cycle",
+    "aging and the body breaking down",
+    "sex, Viagra and relationships",
+    "fast food brands getting 'aggressive'",
+    "local crowd-work riffing on the host city",
+    "drugs, weed and jail",
+    "technology, Siri and Alexa and 'robot' partners"
+  ],
+  "similar": [
+    {
+      "name": "Matt Rife",
+      "slug": "matt-rife",
+      "shared_mood_tags": [
+        "mainstream-edgy",
+        "charming",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "high-energy"
+      ],
+      "score": 0.63
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "crowd-work",
+      "observational",
+      "act-out / character voice",
+      "rant / escalation",
+      "one-liner"
+    ],
+    "act_out_density": "very high",
+    "callback_use": "moderate",
+    "crowd_work_ratio": "high",
+    "profanity_rate": "very high"
+  },
+  "videos": [
+    {
+      "key": "TozX3UUPVt4",
+      "name": "Katt Williams: Woke Foke — Official Trailer",
+      "kind": "trailer"
+    },
+    {
+      "key": "W9lXBUlgbvI",
+      "name": "Katt Williams: Great America — Katt Williams: Great America | Official Trailer [HD] | Netflix",
+      "kind": "trailer"
+    }
+  ]
+}

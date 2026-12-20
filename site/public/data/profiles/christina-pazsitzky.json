@@ -1,0 +1,156 @@
+{
+  "name": "Christina Pazsitzky",
+  "slug": "christina-pazsitzky",
+  "primary_category": "standup",
+  "mood_tags": [
+    "raw",
+    "dark humor",
+    "warm"
+  ],
+  "persona": [
+    "abrasive",
+    "confessional",
+    "vulgar",
+    "confrontational"
+  ],
+  "delivery": [
+    "high-energy",
+    "conversational",
+    "ranting",
+    "story-driven"
+  ],
+  "edge": "taboo-heavy",
+  "first_year": 2017,
+  "last_year": 2022,
+  "active_years_label": "2017–2022",
+  "style_description": "Christina Pazsitzky delivers a raw, darkly hilarious brand of stand-up rooted in her own life experiences. She blends unflinching honesty about motherhood and aging with a warm, confessional delivery that reveals a generous heart beneath the filth. Her comedy feels like an intimate, unhinged conversation with a brutally funny friend.",
+  "topics": [
+    "motherhood, childbirth and 'mom tits'",
+    "marriage and post-marriage sex and blow jobs",
+    "Midwestern dads",
+    "millennials vs Gen X latchkey upbringing",
+    "Eastern Bloc immigrant parents and a racist dad",
+    "non-binary gender and political correctness",
+    "grammar pet peeves",
+    "death, celebrities and a fantasy 'last cruise'"
+  ],
+  "similar": [
+    {
+      "name": "Jim Jefferies",
+      "slug": "jim-jefferies",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "ranting"
+      ],
+      "score": 0.676
+    },
+    {
+      "name": "Earthquake",
+      "slug": "earthquake",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "confessional",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "high-energy"
+      ],
+      "score": 0.75
+    },
+    {
+      "name": "Dave Chappelle",
+      "slug": "dave-chappelle",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "story-driven",
+        "bit-driven"
+      ],
+      "score": 0.617
+    },
+    {
+      "name": "Tom Segura",
+      "slug": "tom-segura",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "story-driven"
+      ],
+      "score": 0.626
+    },
+    {
+      "name": "Bill Burr",
+      "slug": "bill-burr",
+      "shared_mood_tags": [
+        "abrasive",
+        "confessional",
+        "confrontational",
+        "conversational",
+        "high-energy",
+        "ranting"
+      ],
+      "score": 0.594
+    },
+    {
+      "name": "Ali Wong",
+      "slug": "ali-wong",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "confessional",
+        "confrontational",
+        "vulgar",
+        "high-energy",
+        "story-driven"
+      ],
+      "score": 0.646
+    },
+    {
+      "name": "Bert Kreischer",
+      "slug": "bert-kreischer",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "confessional",
+        "vulgar",
+        "conversational",
+        "high-energy"
+      ],
+      "score": 0.597
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "self-deprecation",
+      "shock / taboo",
+      "rant / escalation",
+      "act-out / character voice",
+      "observational",
+      "story"
+    ],
+    "act_out_density": "high",
+    "callback_use": "high",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "very high"
+  },
+  "videos": [
+    {
+      "key": "1NDyzCzg40E",
+      "name": "Christina P: Mother Inferior — Christina P: Mother Inferior | Official Trailer [HD] | Netflix",
+      "kind": "trailer"
+    },
+    {
+      "key": "bqU7DX1vQNY",
+      "name": "Christina Pazsitzky - Middle School Girl Fight - This Is Not Happening - Uncensored",
+      "kind": "clip"
+    }
+  ]
+}

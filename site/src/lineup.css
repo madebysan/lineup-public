@@ -1,0 +1,230 @@
+/* Portrait directory, connection view and reading surfaces. */
+:root {
+  --lu-page: #fffefa;
+  --lu-paper: #f5f3ed;
+  --lu-faint: #f1efe9;
+  --lu-line: #e6e3dc;
+  --lu-muted: #706c64;
+  --lu-text: #1d1c19;
+  --lu-red: #ae3524;
+  --lu-inset: clamp(14px, 4vw, 21px);
+  --lu-radius: 8px;
+  --lu-instant: 145ms ease-out;
+}
+
+body { background: var(--lu-page); color: var(--lu-text); }
+:is(.lu-app,.lu-standalone) button { cursor: pointer; }
+:is(.lu-app,.lu-standalone) button:disabled { cursor: default; }
+.lu-workspace {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr);
+  grid-template-columns: clamp(378px, 32vw, 460px) minmax(0,1fr);
+  height: 100dvh;
+}
+.lu-directory { min-width: 0; min-height: 0; display: flex; flex-direction: column; position: relative; border-right: 1px solid var(--lu-line); }
+.lu-tools { background: var(--lu-page); z-index: 4; padding: 0 var(--lu-inset); }
+.lu-mast, .lu-utilities, .lu-search-strip, .lu-back, .lu-filter-trigger, .lu-applied, .lu-search {
+  display: flex;
+  align-items: center;
+}
+.lu-mast { justify-content: space-between; min-height: 58px; gap: 8px; }
+.lu-brand, .lu-back { min-height: 44px; display: inline-flex; align-items: center; }
+.lu-brand img { width: 77px; height: auto; }
+.lu-small-brand { width: 76px; height: auto; }
+.lu-back { gap: 8px; font-size: 15px; font-weight: 600; letter-spacing: -.02em; }
+.lu-utilities { margin-right: -9px; }
+.lu-icon {
+  color: inherit; display: inline-flex; align-items: center; justify-content: center;
+  min-width: 41px; min-height: 41px; border-radius: 50%; gap: 4px;
+  transition: background var(--lu-instant), color var(--lu-instant);
+}
+.lu-utilities svg, .lu-filter-trigger svg, .lu-back svg { stroke-width: 1.8; flex-shrink: 0; }
+.lu-filter-trigger[data-active=true] { color: var(--lu-red); }
+.lu-icon:disabled { opacity: .38; }
+.lu-controls { padding-bottom: 12px; }
+.lu-search-strip { gap: clamp(12px,3vw,19px); }
+.lu-search {
+  flex: 1;
+  min-width: 0;
+  gap: 8px;
+  height: 39px;
+  border-radius: var(--lu-radius);
+  background: var(--lu-faint);
+  color: var(--lu-muted);
+  padding: 0 12px;
+}
+.lu-search:focus-within { box-shadow: 0 0 0 2px var(--dd-focus); }
+.lu-search svg { flex-shrink: 0; }
+.lu-search input { width: 100%; min-width: 0; padding: 0; font: inherit; font-size: 16px; color: var(--lu-text); outline: none; }
+.lu-search input::placeholder { opacity: 1; color: var(--lu-muted); letter-spacing: -.025em; font-size: 15px; }
+.lu-filter-trigger { min-height: 42px; gap: 7px; font-size: 14px; font-weight: 600; }
+.lu-applied { flex-wrap: wrap; gap: 4px 12px; padding-top: 10px; }
+.lu-applied button { display: inline-flex; align-items: center; gap: 4px; min-height: 32px; font-size: 13px; font-weight: 600; color: var(--lu-red); overflow-wrap: anywhere; }
+.lu-match { font-size: 13px; margin-top: 7px; display: block; color: var(--lu-muted); }
+.lu-scroll { min-height: 0; flex: 1; overflow-y: auto; overscroll-behavior: contain; padding: 0 var(--lu-inset) 32px; scrollbar-width: thin; }
+.lu-gallery { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 17px 11px; }
+.lu-gallery .graph-directory-empty-state { grid-column: 1/-1; }
+.lu-tile { position: relative; min-width: 0; }
+.lu-tile .graph-list-row-open, .lu-related {
+  display: block; text-align: left; width: 100%; padding: 0; border-radius: var(--lu-radius);
+}
+.lu-portrait {
+  display: block; width: 100%; aspect-ratio: 1; overflow: hidden; position: relative;
+  border-radius: var(--lu-radius); background: var(--lu-paper); isolation: isolate;
+}
+.lu-portrait > :is(img,div) {
+  width: 100% !important; height: 100% !important;
+  border-radius: 0 !important; object-fit: cover; object-position: 50% 29%;
+  transition: transform 240ms var(--ease-out-strong);
+}
+.lu-name { display: block; font-weight: 600; font-size: 14px; line-height: 1.18; letter-spacing: -.025em; margin-top: 7px; text-wrap: balance; }
+.lu-caption, .lu-shared { display: block; color: var(--lu-muted); font-size: 13px; line-height: 1.32; margin-top: 4px; }
+.lu-name, .lu-caption, .lu-shared, .lu-profile-name { overflow-wrap: anywhere; }
+@media (hover:hover) and (pointer:fine) {
+  .lu-icon:not(:disabled):hover { background: var(--lu-faint); }
+  .lu-tile button:hover .lu-portrait img, .lu-related:hover .lu-portrait img { transform: scale(1.04); }
+  .lu-filter-trigger:hover, .lu-back:hover, .lu-related:hover .lu-name { color: var(--lu-red); }
+}
+@media (max-width:1040px) {
+  .lu-workspace { display: block; height: auto; }
+  .lu-directory { width: min(100%, 928px); margin: auto; display: block; border: 0; }
+  .lu-tools { position: sticky; top: 0; }
+  .lu-scroll { overflow: visible; padding-bottom: max(38px,env(safe-area-inset-bottom)); }
+  .lu-gallery { grid-template-columns: repeat(5,minmax(0,1fr)); gap: 20px 14px; }
+  .lu-tile { scroll-margin-top: 130px; }
+}
+@media (max-width:780px) { .lu-gallery { grid-template-columns: repeat(4,minmax(0,1fr)); } }
+@media (max-width:560px) {
+  .lu-gallery { grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px 10px; }
+  .lu-mast { min-height: 53px; }
+  .lu-brand img { width: 72px; }
+  .lu-utilities .lu-icon { min-width: 42px; min-height: 44px; }
+  .lu-controls { padding-bottom: 13px; }
+  .lu-tile .lu-name { font-size: 14px; }
+  .lu-caption { font-size: 12.5px; margin-top: 3px; }
+}
+@media (max-width:355px) {
+  .lu-gallery { gap: 15px 8px; }
+  .lu-tile .lu-name { font-size: 13px; }
+  .lu-search { padding: 0 8px; gap: 5px; }
+  .lu-search input::placeholder { font-size: 13px; }
+  .lu-filter-trigger { gap: 5px; font-size: 13px; }
+  .lu-back { font-size: 14px; }
+}
+@media (max-height:570px) { .lu-tools { position: static; } }
+/* One neighborhood at a time. The full, zoomable atlas is still available. */
+.lu-map {
+  position: relative; min-width: 0; min-height: 0; overflow: hidden;
+  display: grid; grid-template: minmax(0,1fr) / minmax(0,1fr); place-items: center; isolation:isolate; container-type:size;
+  background-color: #f6f4ed;
+  background-image: radial-gradient(#9a8c7723 .8px, transparent .95px);
+  background-size: 19px 19px;
+}
+.lu-map-switch {
+  position: absolute; z-index:4; top: 21px; left: 23px;
+  display: flex; align-items: center; gap: 3px; background: #eae7de; padding: 3px; border-radius: 11px;
+}
+.lu-map-switch button {
+  display: inline-flex; align-items: center; gap: 7px; min-height: 35px;
+  font-size: 13px; line-height: 1; font-weight: 600; border-radius: 8px;
+  padding: 0 13px; color: var(--lu-muted);
+}
+.lu-map-switch [aria-pressed=true] { background: var(--lu-page); color: var(--lu-text); box-shadow: 0 1px 4px #251a0d12; }
+.lu-constellation {
+  position: relative; width: min(91%, 135cqh, 990px); height: min(calc(100% - 105px), 102cqw, 780px);
+  margin-top: 46px; container-type: size;
+}
+.lu-threads { position: absolute; width: 100%; height: 100%; inset: 0; color:#bcb3a2; stroke-width:1.25; pointer-events:none; }
+.lu-map-face {
+  --diameter: clamp(45px, min(10cqw, 13cqh), 85px);
+  width: var(--diameter); height: var(--diameter); position:absolute; translate:-50% -50%;
+  display:flex; justify-content:center; padding:0; border-radius:50%; background:#e1dacd;
+}
+.lu-map-photo { width:100%;height:100%;border-radius:50%;display:block;box-shadow:0 0 0 4px #f6f4ed; transition:box-shadow var(--lu-instant); }
+.lu-map-photo > * { width:100% !important; height:100% !important; object-position:50% 31%; }
+.lu-center { --diameter: clamp(78px,min(17cqw,21cqh),145px); }
+.lu-center .lu-map-photo { box-shadow:0 0 0 5px #f6f4ed,0 0 0 7px var(--lu-red); }
+.lu-map-face:is(:focus-visible,:hover) .lu-map-photo { box-shadow:0 0 0 3px #f6f4ed,0 0 0 5px var(--lu-red); }
+.lu-map-face:hover .lu-map-name {color:var(--lu-red)}
+.lu-map-name {
+  position:absolute; display:block; top:calc(100% + 7px); background:#f6f4ed; border-radius:4px;
+  padding:2px 4px; font-size:clamp(12.5px,1.62cqw,15px); letter-spacing:-.03em; line-height:1.14;
+  font-weight:700; width:max-content; max-width:23cqw; text-wrap:balance;
+}
+.lu-center .lu-map-name { top:calc(100% + 12px); font-size:clamp(17px,2.45cqw,23px); max-width:36cqw; letter-spacing:-.042em; }
+.lu-map-mood {display:block; padding-top:5px; font-size:13px; font-weight:500; color:var(--lu-muted);letter-spacing:0}
+.lu-data-logo {display:inline-block;vertical-align:baseline;width:74px;height:auto}
+.lu-no-map { font-size:14px; color:var(--lu-muted); max-width:33ch; text-align:center; }
+@container (height < 540px) { .lu-map-mood {display:none} .lu-map-name {font-size:13px} }
+@media (max-height:530px) and (min-width:1041px) { .lu-map { overflow-y:auto; } .lu-constellation { height:425px; margin-block:75px 34px; } }
+
+/* Profile and related portraits share a single reading column. */
+.lu-standalone { max-width: 730px; margin:auto; padding: 0 var(--lu-inset) 54px; }
+.lu-person { padding-bottom:24px; }
+.lu-profile { min-width:0; }
+.lu-profile-header { position:relative; display:grid; grid-template-columns: min(25%, 120px) minmax(0,1fr); gap: 15px; align-items:center; }
+.lu-profile-header .lu-portrait { aspect-ratio: 4/5; }
+.lu-profile-name { font-size:clamp(25px,2.24vw,31px);font-weight:700; line-height:1.02;letter-spacing:-.055em;outline:0;text-wrap:balance; }
+.lu-meta {display:flex; align-items:center; gap:4px 7px; flex-wrap:wrap; margin-top:10px; }
+.lu-meta > span { background:none!important; padding:0!important; border:0!important; font:500 12.5px/1.4 var(--lineup-font-primary)!important; text-transform:none!important; color:var(--lu-muted)!important; letter-spacing:0!important; }
+.lu-meta > span:first-child {color:var(--lu-red)!important; font-weight:600!important}
+.lu-place {font-size:12.5px;color:var(--lu-muted);margin-top:3px}
+.lu-bio {font-size:15px;line-height:1.5;letter-spacing:-.009em;margin:18px 0 22px;color:#453f36;text-wrap:pretty;}
+.lu-bio button,.lu-similar-title button {font-size:13px;font-weight:600;color:var(--lu-red); white-space:nowrap;}
+.lu-similar-title {display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}
+.lu-similar-title button { min-height:36px; }
+.lu-similar-title h3,.lu-profile .lu-section-heading {
+  font:650 17px/1.22 var(--lineup-font-primary)!important;letter-spacing:-.035em!important;text-transform:none!important;color:var(--lu-text)!important;
+}
+.lu-similar-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px 11px;align-items:start;}
+.lu-related .lu-portrait {aspect-ratio:1}
+.lu-related .lu-name {font-size:14px;margin-top:7px;letter-spacing:-.022em}
+.lu-shared {font-size:12px;line-height:1.32;margin-top:4px}
+.lu-standalone .lu-profile-name {font-size:clamp(26px,4vw,38px)}
+.lu-standalone .lu-bio {font-size:clamp(15px,2vw,17px)}
+.lu-standalone .lu-profile-header{margin-top:10px}
+.lu-standalone .lu-similar-grid{gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(28%,125px),1fr))}
+.lu-standalone .lu-related{max-width:145px}
+.lu-profile .profile-tag-button {background:var(--lu-faint)!important; border:none!important; color:var(--dd-ink-secondary)!important;font:500 13px/1.45 var(--lineup-font-primary)!important; padding:6px 9px!important; border-radius:6px!important}
+.lu-profile .profile-tag-button:enabled:hover{color:var(--lu-red)!important}
+.lu-profile .data-credit,.lu-help .data-credit{font:400 12px/1.5 var(--lineup-font-primary);color:var(--lu-muted);}
+@media(max-width:355px){.lu-profile-header{gap:12px}.lu-similar-grid{gap:13px 8px}.lu-related .lu-name{font-size:13px}.lu-profile-name{font-size:26px}}
+/* One open filter group at a time. */
+.lu-shade {position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:rgba(30,25,19,.30);backdrop-filter:blur(5px);padding:18px}
+.lu-filters {
+  display:flex;flex-direction:column;min-height:0;width:min(418px,100%);max-height:min(88dvh,800px);
+  border-radius:20px;background:var(--lu-page);box-shadow:0 18px 65px #211f1b21;overflow:hidden;
+}
+.lu-filters header,.lu-filters footer {display:flex;align-items:center;justify-content:space-between;flex:none;padding:16px 24px}
+.lu-filters header {padding-right:14px;padding-bottom:10px}
+.lu-filters h2 {font-size:22px;line-height:1.1;letter-spacing:-.044em;font-weight:700}
+.lu-options-scroll {overflow:auto;overscroll-behavior:contain;padding:0 24px;scrollbar-width:thin}
+.lu-group {border-top:1px solid var(--lu-line)}
+.lu-group summary {display:flex;align-items:center;gap:11px;list-style:none;cursor:pointer;min-height:50px;font-size:16px;font-weight:600;line-height:1.3}
+.lu-group summary::-webkit-details-marker {display:none}
+.lu-choice {margin-left:auto;font-size:14px;color:var(--lu-muted);font-weight:400;text-align:right}
+.lu-group[open] summary svg{transform:rotate(180deg)}
+.lu-options {display:flex;flex-direction:column;padding:0 0 12px;}
+.lu-options p{font-size:14px;color:var(--lu-muted);margin-bottom:10px}
+.lu-options>button{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:41px;border-radius:8px;padding:6px 11px;font-size:15px;text-align:left;}
+.lu-options>button[aria-pressed=true]{font-weight:650;color:var(--lu-red);background:var(--lu-faint)}
+.lu-options>button:hover{background:var(--lu-faint)}
+.lu-filters footer {border-top:1px solid var(--lu-line);font-size:14px;font-weight:600;gap:14px;flex-wrap:wrap;}
+.lu-filters footer button {min-height:42px}
+.lu-apply {padding:9px 18px;color:white;background:var(--lu-text);border-radius:var(--lu-radius)}
+.lu-apply:hover{background:var(--lu-red)}
+.lu-help p{font-size:15px;line-height:1.48;margin:0 0 14px}
+.lu-help a,.lu-profile .data-credit a{color:var(--lu-red);text-decoration:underline;text-underline-offset:2px}
+.lu-help .data-credit{margin:18px 0 22px}
+@media(max-width:560px){
+ .lu-shade{padding:0;align-items:end}
+ .lu-filters{width:100%;max-height:90dvh;border-radius:20px 20px 0 0;padding-bottom:env(safe-area-inset-bottom)}
+ .lu-options-scroll,.lu-filters footer{padding-inline:19px}
+ .lu-filters header{padding-left:19px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .lu-filters{animation:lu-in 160ms var(--ease-out-strong)}
+ .lu-profile{animation:lu-in 160ms var(--ease-out-strong)}
+ @keyframes lu-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+}
+@media(prefers-reduced-motion:reduce){.lu-portrait>*,.lu-icon,.lu-map-photo{transition:none!important;transform:none!important}}

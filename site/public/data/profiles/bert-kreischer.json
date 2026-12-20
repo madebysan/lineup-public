@@ -1,0 +1,138 @@
+{
+  "name": "Bert Kreischer",
+  "slug": "bert-kreischer",
+  "primary_category": "standup",
+  "mood_tags": [
+    "rewatchable",
+    "silly",
+    "lighthearted",
+    "wild",
+    "charming",
+    "feel-good",
+    "gross",
+    "unhinged"
+  ],
+  "persona": [
+    "confessional",
+    "vulgar",
+    "self-deprecating",
+    "lovable",
+    "abrasive"
+  ],
+  "delivery": [
+    "high-energy",
+    "story-driven",
+    "physical",
+    "conversational"
+  ],
+  "edge": "taboo-heavy",
+  "first_year": 2016,
+  "last_year": 2025,
+  "active_years_label": "1997–present",
+  "style_description": "Bert Kreischer is a high-energy storyteller who mines his own life for outrageous, often embarrassing anecdotes. His shirtless, sweaty persona and infectious laugh create a party atmosphere, with a mix of self-deprecation and exaggerated bravado. The comedy leans less on tight punchlines and more on immersive, long-form tales that feel like a friend recounting wild experiences.",
+  "topics": [
+    "blunt brutally-honest wife LeeAnn",
+    "two daughters",
+    "body and being fat and gross",
+    "buying guns in LA",
+    "sex and graphic porn",
+    "rescue pets and a purebred dog",
+    "weed and getting too high",
+    "weed-eating dad and the owl",
+    "race and getting recognized",
+    "bad parent"
+  ],
+  "similar": [
+    {
+      "name": "Eddie Murphy",
+      "slug": "eddie-murphy",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "vulgar",
+        "high-energy",
+        "physical",
+        "story-driven"
+      ],
+      "score": 0.596
+    },
+    {
+      "name": "Ali Wong",
+      "slug": "ali-wong",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "confessional",
+        "vulgar",
+        "high-energy",
+        "physical",
+        "story-driven"
+      ],
+      "score": 0.604
+    },
+    {
+      "name": "Tom Segura",
+      "slug": "tom-segura",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "vulgar",
+        "conversational",
+        "story-driven",
+        "bit-driven"
+      ],
+      "score": 0.559
+    },
+    {
+      "name": "Jim Jefferies",
+      "slug": "jim-jefferies",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "vulgar",
+        "conversational",
+        "story-driven",
+        "bit-driven"
+      ],
+      "score": 0.543
+    },
+    {
+      "name": "Christina Pazsitzky",
+      "slug": "christina-pazsitzky",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "confessional",
+        "vulgar",
+        "conversational",
+        "high-energy"
+      ],
+      "score": 0.597
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "story",
+      "self-deprecation",
+      "shock / taboo",
+      "act-out / character voice",
+      "rant / escalation",
+      "whimsical hypothetical"
+    ],
+    "act_out_density": "high",
+    "callback_use": "moderate",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "very high"
+  },
+  "videos": [
+    {
+      "key": "i53yLgI8Hq0",
+      "name": "Bert Kreischer: Lucky — Official Trailer",
+      "kind": "trailer"
+    },
+    {
+      "key": "TOy3HSracQE",
+      "name": "Bert Kreischer: Razzle Dazzle — Official Trailer",
+      "kind": "trailer"
+    }
+  ]
+}

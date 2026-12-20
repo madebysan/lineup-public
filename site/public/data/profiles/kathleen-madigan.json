@@ -1,0 +1,117 @@
+{
+  "name": "Kathleen Madigan",
+  "slug": "kathleen-madigan",
+  "primary_category": "standup",
+  "mood_tags": [
+    "witty",
+    "lighthearted",
+    "rewatchable",
+    "charming",
+    "feel-good"
+  ],
+  "persona": [
+    "charming",
+    "confessional",
+    "lovable",
+    "deadpan"
+  ],
+  "delivery": [
+    "conversational",
+    "story-driven",
+    "measured"
+  ],
+  "edge": "soft-to-medium",
+  "first_year": 2010,
+  "last_year": 2016,
+  "active_years_label": "",
+  "style_description": "Kathleen Madigan delivers observational humor with a conversational, deadpan delivery. Her material draws heavily on her Irish Catholic family, American culture, and the absurdities of everyday life. She maintains a lighthearted, witty tone that avoids cynicism or anger, making her specials feel like an evening with a hilarious friend. Critics and fans praise her for simply being ‘brilliantly funny’ without resorting to shock or self-pity.",
+  "topics": [
+    "Midwest and Missouri and St. Louis roots and regional identity",
+    "aging parents and big Irish-Catholic family",
+    "growing old, retirement communities and her own aging",
+    "drinking, beer and casual vice",
+    "current events",
+    "millennials and generational differences",
+    "flying, travel and life on the road",
+    "religion, Catholic upbringing and the nuns"
+  ],
+  "similar": [
+    {
+      "name": "Nate Bargatze",
+      "slug": "nate-bargatze",
+      "shared_mood_tags": [
+        "charming",
+        "deadpan",
+        "lovable",
+        "conversational",
+        "measured",
+        "story-driven"
+      ],
+      "score": 0.649
+    },
+    {
+      "name": "Ellen DeGeneres",
+      "slug": "ellen-degeneres",
+      "shared_mood_tags": [
+        "charming",
+        "confessional",
+        "lovable",
+        "conversational",
+        "measured",
+        "story-driven"
+      ],
+      "score": 0.621
+    },
+    {
+      "name": "Jim Gaffigan",
+      "slug": "jim-gaffigan",
+      "shared_mood_tags": [
+        "charming",
+        "lovable",
+        "conversational",
+        "measured",
+        "story-driven",
+        "bit-driven"
+      ],
+      "score": 0.608
+    },
+    {
+      "name": "Tig Notaro",
+      "slug": "tig-notaro",
+      "shared_mood_tags": [
+        "soft-to-medium",
+        "charming",
+        "deadpan",
+        "lovable",
+        "conversational",
+        "measured"
+      ],
+      "score": 0.587
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "story",
+      "observational",
+      "act-out / character voice",
+      "rant / escalation",
+      "one-liner"
+    ],
+    "act_out_density": "moderate",
+    "callback_use": "moderate",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "low"
+  },
+  "videos": [
+    {
+      "key": "Bwbd7NJXWRE",
+      "name": "Kathleen Madigan: Madigan Again — We've flown to the Bible",
+      "kind": "clip"
+    },
+    {
+      "key": "uGaS2lsPHqw",
+      "name": "Kathleen Madigan: Madigan Again — Post Office",
+      "kind": "clip"
+    }
+  ]
+}

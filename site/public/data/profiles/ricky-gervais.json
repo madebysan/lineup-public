@@ -1,0 +1,107 @@
+{
+  "name": "Ricky Gervais",
+  "slug": "ricky-gervais",
+  "primary_category": "standup",
+  "mood_tags": [
+    "witty",
+    "dark humor",
+    "edgy",
+    "unhinged",
+    "absurd",
+    "silly",
+    "raw",
+    "bleak"
+  ],
+  "persona": [
+    "confrontational",
+    "intellectual",
+    "vulgar",
+    "theatrical"
+  ],
+  "delivery": [
+    "conversational",
+    "theatrical",
+    "story-driven",
+    "riff-heavy"
+  ],
+  "edge": "taboo-heavy",
+  "first_year": 2006,
+  "last_year": 2025,
+  "active_years_label": "1983–present",
+  "style_description": "Ricky Gervais is a master of deadpan provocation, wielding an unapologetic stage persona to dissect celebrity culture, mortality, and political correctness. His comedy blends intellectual superiority with childish glee, often pushing the boundaries of taste to elicit nervous laughs. Each special feels like a curated argument, where long setups lead to audacious payoffs that challenge audience sensibilities. While undeniably witty and sharp, his material can veer into mean-spirited territory for those unprepared for the ride.",
+  "topics": [
+    "free speech, offense and backlash to his own jokes",
+    "atheism, religion and death",
+    "trans and identity politics and 'woke'",
+    "dogs and animals vs humans",
+    "celebrity and the Golden Globes",
+    "AI and the end of humanity"
+  ],
+  "similar": [
+    {
+      "name": "Dave Chappelle",
+      "slug": "dave-chappelle",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "confrontational",
+        "intellectual",
+        "theatrical",
+        "vulgar",
+        "conversational"
+      ],
+      "score": 0.636
+    },
+    {
+      "name": "Tom Segura",
+      "slug": "tom-segura",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "riff-heavy",
+        "story-driven"
+      ],
+      "score": 0.604
+    },
+    {
+      "name": "Jim Jefferies",
+      "slug": "jim-jefferies",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "confrontational",
+        "vulgar",
+        "conversational",
+        "story-driven",
+        "bit-driven"
+      ],
+      "score": 0.532
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "whimsical hypothetical",
+      "act-out / character voice",
+      "shock / taboo",
+      "observational",
+      "rant / escalation",
+      "misdirection"
+    ],
+    "act_out_density": "high",
+    "callback_use": "moderate",
+    "crowd_work_ratio": "low",
+    "profanity_rate": "very high"
+  },
+  "videos": [
+    {
+      "key": "oboycGuXtuI",
+      "name": "Ricky Gervais: Mortality — Sneak Peek",
+      "kind": "clip"
+    },
+    {
+      "key": "sm9AG0TCQ9E",
+      "name": "Ricky Gervais: Armageddon — Official Clip",
+      "kind": "clip"
+    }
+  ]
+}

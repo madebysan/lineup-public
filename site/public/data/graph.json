@@ -1,0 +1,1324 @@
+{
+  "nodes": [
+    {
+      "id": "paul-mooney",
+      "name": "Paul Mooney",
+      "cluster": 1,
+      "primary_category": "standup",
+      "edge": "taboo-heavy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/paul-mooney.jpg",
+      "tmdb": null,
+      "val": 19
+    },
+    {
+      "id": "matt-rife",
+      "name": "Matt Rife",
+      "cluster": 1,
+      "primary_category": "standup",
+      "edge": "mainstream-edgy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/matt-rife.jpg",
+      "tmdb": null,
+      "val": 30
+    },
+    {
+      "id": "aziz-ansari",
+      "name": "Aziz Ansari",
+      "cluster": 2,
+      "primary_category": "standup",
+      "edge": "mainstream-edgy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/aziz-ansari.jpg",
+      "tmdb": null,
+      "val": 22
+    },
+    {
+      "id": "adam-sandler",
+      "name": "Adam Sandler",
+      "cluster": 3,
+      "primary_category": "standup",
+      "edge": "mainstream-edgy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/adam-sandler.jpg",
+      "tmdb": null,
+      "val": 9
+    },
+    {
+      "id": "jeff-dunham",
+      "name": "Jeff Dunham",
+      "cluster": 3,
+      "primary_category": "standup",
+      "edge": "mainstream-edgy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/jeff-dunham.jpg",
+      "tmdb": null,
+      "val": 11
+    },
+    {
+      "id": "brian-posehn",
+      "name": "Brian Posehn",
+      "cluster": 3,
+      "primary_category": "standup",
+      "edge": "mainstream-edgy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/brian-posehn.jpg",
+      "tmdb": null,
+      "val": 11
+    },
+    {
+      "id": "pablo-francisco",
+      "name": "Pablo Francisco",
+      "cluster": 3,
+      "primary_category": "standup",
+      "edge": "mainstream-edgy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/pablo-francisco.jpg",
+      "tmdb": null,
+      "val": 16
+    },
+    {
+      "id": "eddie-izzard",
+      "name": "Eddie Izzard",
+      "cluster": 0,
+      "primary_category": "standup",
+      "edge": "soft-to-medium",
+      "img": "https://comedylineup.santiagoalonso.com/photos/eddie-izzard.jpg",
+      "tmdb": null,
+      "val": 24
+    },
+    {
+      "id": "chelsea-peretti",
+      "name": "Chelsea Peretti",
+      "cluster": 4,
+      "primary_category": "standup",
+      "edge": "mainstream-edgy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/chelsea-peretti.jpg",
+      "tmdb": null,
+      "val": 16
+    },
+    {
+      "id": "andrew-schulz",
+      "name": "Andrew Schulz",
+      "cluster": 1,
+      "primary_category": "standup",
+      "edge": "mainstream-edgy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/andrew-schulz.jpg",
+      "tmdb": null,
+      "val": 18
+    },
+    {
+      "id": "andrew-santino",
+      "name": "Andrew Santino",
+      "cluster": 1,
+      "primary_category": "standup",
+      "edge": "taboo-heavy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/andrew-santino.jpg",
+      "tmdb": null,
+      "val": 18
+    },
+    {
+      "id": "michael-che",
+      "name": "Michael Che",
+      "cluster": 1,
+      "primary_category": "standup",
+      "edge": "taboo-heavy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/michael-che.jpg",
+      "tmdb": null,
+      "val": 19
+    },
+    {
+      "id": "kathleen-madigan",
+      "name": "Kathleen Madigan",
+      "cluster": 0,
+      "primary_category": "standup",
+      "edge": "soft-to-medium",
+      "img": "https://comedylineup.santiagoalonso.com/photos/kathleen-madigan.jpg",
+      "tmdb": null,
+      "val": 22
+    },
+    {
+      "id": "jen-kirkman",
+      "name": "Jen Kirkman",
+      "cluster": 0,
+      "primary_category": "standup",
+      "edge": "soft-to-medium",
+      "img": "https://comedylineup.santiagoalonso.com/photos/jen-kirkman.jpg",
+      "tmdb": null,
+      "val": 16
+    },
+    {
+      "id": "ellen-degeneres",
+      "name": "Ellen DeGeneres",
+      "cluster": 0,
+      "primary_category": "standup",
+      "edge": "clean",
+      "img": "https://comedylineup.santiagoalonso.com/photos/ellen-degeneres.jpg",
+      "tmdb": null,
+      "val": 23
+    },
+    {
+      "id": "ramy-youssef",
+      "name": "Ramy Youssef",
+      "cluster": 3,
+      "primary_category": "standup",
+      "edge": "mainstream-edgy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/ramy-youssef.jpg",
+      "tmdb": null,
+      "val": 17
+    },
+    {
+      "id": "ali-wong",
+      "name": "Ali Wong",
+      "cluster": 3,
+      "primary_category": "standup",
+      "edge": "taboo-heavy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/ali-wong.jpg",
+      "tmdb": null,
+      "val": 20
+    },
+    {
+      "id": "earthquake",
+      "name": "Earthquake",
+      "cluster": 3,
+      "primary_category": "standup",
+      "edge": "taboo-heavy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/earthquake.jpg",
+      "tmdb": null,
+      "val": 18
+    },
+    {
+      "id": "jim-jefferies",
+      "name": "Jim Jefferies",
+      "cluster": 1,
+      "primary_category": "standup",
+      "edge": "taboo-heavy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/jim-jefferies.jpg",
+      "tmdb": null,
+      "val": 32
+    },
+    {
+      "id": "dave-chappelle",
+      "name": "Dave Chappelle",
+      "cluster": 3,
+      "primary_category": "standup",
+      "edge": "taboo-heavy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/dave-chappelle.jpg",
+      "tmdb": null,
+      "val": 25
+    },
+    {
+      "id": "eddie-murphy",
+      "name": "Eddie Murphy",
+      "cluster": 1,
+      "primary_category": "standup",
+      "edge": "taboo-heavy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/eddie-murphy.jpg",
+      "tmdb": null,
+      "val": 23
+    },
+    {
+      "id": "christina-pazsitzky",
+      "name": "Christina Pazsitzky",
+      "cluster": 3,
+      "primary_category": "standup",
+      "edge": "taboo-heavy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/christina-pazsitzky.jpg",
+      "tmdb": null,
+      "val": 17
+    },
+    {
+      "id": "beth-stelling",
+      "name": "Beth Stelling",
+      "cluster": 2,
+      "primary_category": "standup",
+      "edge": "mainstream-edgy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/beth-stelling.jpg",
+      "tmdb": null,
+      "val": 29
+    },
+    {
+      "id": "kevin-bridges",
+      "name": "Kevin Bridges",
+      "cluster": 2,
+      "primary_category": "standup",
+      "edge": "mainstream-edgy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/kevin-bridges.jpg",
+      "tmdb": null,
+      "val": 10
+    },
+    {
+      "id": "d-l-hughley",
+      "name": "D.L. Hughley",
+      "cluster": 1,
+      "primary_category": "standup",
+      "edge": "taboo-heavy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/d-l-hughley.jpg",
+      "tmdb": null,
+      "val": 20
+    },
+    {
+      "id": "patrice-o-neal",
+      "name": "Patrice O'Neal",
+      "cluster": 1,
+      "primary_category": "standup",
+      "edge": "taboo-heavy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/patrice-o-neal.jpg",
+      "tmdb": null,
+      "val": 14
+    },
+    {
+      "id": "nikki-glaser",
+      "name": "Nikki Glaser",
+      "cluster": 1,
+      "primary_category": "standup",
+      "edge": "mainstream-edgy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/nikki-glaser.jpg",
+      "tmdb": null,
+      "val": 18
+    },
+    {
+      "id": "ryan-hamilton",
+      "name": "Ryan Hamilton",
+      "cluster": 0,
+      "primary_category": "standup",
+      "edge": "clean",
+      "img": "https://comedylineup.santiagoalonso.com/photos/ryan-hamilton.jpg",
+      "tmdb": null,
+      "val": 14
+    },
+    {
+      "id": "hannibal-buress",
+      "name": "Hannibal Buress",
+      "cluster": 2,
+      "primary_category": "standup",
+      "edge": "mainstream-edgy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/hannibal-buress.jpg",
+      "tmdb": null,
+      "val": 25
+    },
+    {
+      "id": "tom-segura",
+      "name": "Tom Segura",
+      "cluster": 1,
+      "primary_category": "standup",
+      "edge": "taboo-heavy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/tom-segura.jpg",
+      "tmdb": null,
+      "val": 30
+    },
+    {
+      "id": "deon-cole",
+      "name": "Deon Cole",
+      "cluster": 1,
+      "primary_category": "standup",
+      "edge": "taboo-heavy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/deon-cole.jpg",
+      "tmdb": null,
+      "val": 12
+    },
+    {
+      "id": "ricky-gervais",
+      "name": "Ricky Gervais",
+      "cluster": 1,
+      "primary_category": "standup",
+      "edge": "taboo-heavy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/ricky-gervais.jpg",
+      "tmdb": null,
+      "val": 18
+    },
+    {
+      "id": "bill-hicks",
+      "name": "Bill Hicks",
+      "cluster": 1,
+      "primary_category": "standup",
+      "edge": "dark",
+      "img": "https://comedylineup.santiagoalonso.com/photos/bill-hicks.jpg",
+      "tmdb": null,
+      "val": 21
+    },
+    {
+      "id": "katherine-ryan",
+      "name": "Katherine Ryan",
+      "cluster": 1,
+      "primary_category": "standup",
+      "edge": "dark",
+      "img": "https://comedylineup.santiagoalonso.com/photos/katherine-ryan.jpg",
+      "tmdb": null,
+      "val": 13
+    },
+    {
+      "id": "bill-burr",
+      "name": "Bill Burr",
+      "cluster": 1,
+      "primary_category": "standup",
+      "edge": "dark",
+      "img": "https://comedylineup.santiagoalonso.com/photos/bill-burr.jpg",
+      "tmdb": null,
+      "val": 22
+    },
+    {
+      "id": "taylor-tomlinson",
+      "name": "Taylor Tomlinson",
+      "cluster": 2,
+      "primary_category": "standup",
+      "edge": "mainstream-edgy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/taylor-tomlinson.jpg",
+      "tmdb": null,
+      "val": 20
+    },
+    {
+      "id": "michelle-wolf",
+      "name": "Michelle Wolf",
+      "cluster": 3,
+      "primary_category": "standup",
+      "edge": "mainstream-edgy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/michelle-wolf.jpg",
+      "tmdb": null,
+      "val": 16
+    },
+    {
+      "id": "bert-kreischer",
+      "name": "Bert Kreischer",
+      "cluster": 1,
+      "primary_category": "standup",
+      "edge": "taboo-heavy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/bert-kreischer.jpg",
+      "tmdb": null,
+      "val": 12
+    },
+    {
+      "id": "big-jay-oakerson",
+      "name": "Big Jay Oakerson",
+      "cluster": 1,
+      "primary_category": "podcast",
+      "edge": "taboo-heavy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/big-jay-oakerson.jpg",
+      "tmdb": null,
+      "val": 12
+    },
+    {
+      "id": "nate-jackson",
+      "name": "Nate Jackson",
+      "cluster": 1,
+      "primary_category": "standup",
+      "edge": "taboo-heavy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/nate-jackson.jpg",
+      "tmdb": null,
+      "val": 9
+    },
+    {
+      "id": "doug-stanhope",
+      "name": "Doug Stanhope",
+      "cluster": 1,
+      "primary_category": "standup",
+      "edge": "taboo-heavy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/doug-stanhope.jpg",
+      "tmdb": null,
+      "val": 8
+    },
+    {
+      "id": "dusty-slay",
+      "name": "Dusty Slay",
+      "cluster": 0,
+      "primary_category": "standup",
+      "edge": "clean",
+      "img": "https://comedylineup.santiagoalonso.com/photos/dusty-slay.jpg",
+      "tmdb": null,
+      "val": 11
+    },
+    {
+      "id": "billy-gardell",
+      "name": "Billy Gardell",
+      "cluster": 0,
+      "primary_category": "standup",
+      "edge": "soft-to-medium",
+      "img": "https://comedylineup.santiagoalonso.com/photos/billy-gardell.jpg",
+      "tmdb": null,
+      "val": 10
+    },
+    {
+      "id": "jim-gaffigan",
+      "name": "Jim Gaffigan",
+      "cluster": 0,
+      "primary_category": "standup",
+      "edge": "clean",
+      "img": "https://comedylineup.santiagoalonso.com/photos/jim-gaffigan.jpg",
+      "tmdb": null,
+      "val": 24
+    },
+    {
+      "id": "seth-meyers",
+      "name": "Seth Meyers",
+      "cluster": 0,
+      "primary_category": "standup",
+      "edge": "soft-to-medium",
+      "img": "https://comedylineup.santiagoalonso.com/photos/seth-meyers.jpg",
+      "tmdb": null,
+      "val": 26
+    },
+    {
+      "id": "jeff-foxworthy",
+      "name": "Jeff Foxworthy",
+      "cluster": 0,
+      "primary_category": "standup",
+      "edge": "soft-to-medium",
+      "img": "https://comedylineup.santiagoalonso.com/photos/jeff-foxworthy.jpg",
+      "tmdb": null,
+      "val": 14
+    },
+    {
+      "id": "john-mulaney",
+      "name": "John Mulaney",
+      "cluster": 0,
+      "primary_category": "standup",
+      "edge": "soft-to-medium",
+      "img": "https://comedylineup.santiagoalonso.com/photos/john-mulaney.jpg",
+      "tmdb": null,
+      "val": 28
+    },
+    {
+      "id": "michael-mcintyre",
+      "name": "Michael McIntyre",
+      "cluster": 0,
+      "primary_category": "standup",
+      "edge": "soft-to-medium",
+      "img": "https://comedylineup.santiagoalonso.com/photos/michael-mcintyre.jpg",
+      "tmdb": null,
+      "val": 21
+    },
+    {
+      "id": "craig-ferguson",
+      "name": "Craig Ferguson",
+      "cluster": 0,
+      "primary_category": "standup",
+      "edge": "mainstream-edgy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/craig-ferguson.jpg",
+      "tmdb": null,
+      "val": 17
+    },
+    {
+      "id": "ken-jeong",
+      "name": "Ken Jeong",
+      "cluster": 1,
+      "primary_category": "standup",
+      "edge": "taboo-heavy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/ken-jeong.jpg",
+      "tmdb": null,
+      "val": 13
+    },
+    {
+      "id": "jeff-ross",
+      "name": "Jeff Ross",
+      "cluster": 1,
+      "primary_category": "standup",
+      "edge": "mainstream-edgy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/jeff-ross.jpg",
+      "tmdb": null,
+      "val": 12
+    },
+    {
+      "id": "dan-soder",
+      "name": "Dan Soder",
+      "cluster": 3,
+      "primary_category": "standup",
+      "edge": "dark",
+      "img": "https://comedylineup.santiagoalonso.com/photos/dan-soder.jpg",
+      "tmdb": null,
+      "val": 14
+    },
+    {
+      "id": "katt-williams",
+      "name": "Katt Williams",
+      "cluster": 1,
+      "primary_category": "standup",
+      "edge": "mainstream-edgy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/katt-williams.jpg",
+      "tmdb": null,
+      "val": 14
+    },
+    {
+      "id": "tig-notaro",
+      "name": "Tig Notaro",
+      "cluster": 2,
+      "primary_category": "standup",
+      "edge": "soft-to-medium",
+      "img": "https://comedylineup.santiagoalonso.com/photos/tig-notaro.jpg",
+      "tmdb": null,
+      "val": 15
+    },
+    {
+      "id": "ron-white",
+      "name": "Ron White",
+      "cluster": 3,
+      "primary_category": "standup",
+      "edge": "taboo-heavy",
+      "img": "https://comedylineup.santiagoalonso.com/photos/ron-white.jpg",
+      "tmdb": null,
+      "val": 12
+    },
+    {
+      "id": "nate-bargatze",
+      "name": "Nate Bargatze",
+      "cluster": 0,
+      "primary_category": "standup",
+      "edge": "clean",
+      "img": "https://comedylineup.santiagoalonso.com/photos/nate-bargatze.jpg",
+      "tmdb": null,
+      "val": 13
+    }
+  ],
+  "links": [
+    {
+      "source": "paul-mooney",
+      "target": "doug-stanhope",
+      "weight": 0.597
+    },
+    {
+      "source": "paul-mooney",
+      "target": "michael-che",
+      "weight": 0.611
+    },
+    {
+      "source": "paul-mooney",
+      "target": "bill-hicks",
+      "weight": 0.579
+    },
+    {
+      "source": "paul-mooney",
+      "target": "d-l-hughley",
+      "weight": 0.597
+    },
+    {
+      "source": "paul-mooney",
+      "target": "matt-rife",
+      "weight": 0.942
+    },
+    {
+      "source": "matt-rife",
+      "target": "big-jay-oakerson",
+      "weight": 0.95
+    },
+    {
+      "source": "matt-rife",
+      "target": "deon-cole",
+      "weight": 0.562
+    },
+    {
+      "source": "matt-rife",
+      "target": "jeff-ross",
+      "weight": 0.589
+    },
+    {
+      "source": "matt-rife",
+      "target": "katt-williams",
+      "weight": 0.63
+    },
+    {
+      "source": "matt-rife",
+      "target": "andrew-schulz",
+      "weight": 0.94
+    },
+    {
+      "source": "matt-rife",
+      "target": "nate-jackson",
+      "weight": 0.639
+    },
+    {
+      "source": "matt-rife",
+      "target": "michael-che",
+      "weight": 0.9
+    },
+    {
+      "source": "aziz-ansari",
+      "target": "taylor-tomlinson",
+      "weight": 0.602
+    },
+    {
+      "source": "aziz-ansari",
+      "target": "beth-stelling",
+      "weight": 0.598
+    },
+    {
+      "source": "aziz-ansari",
+      "target": "kevin-bridges",
+      "weight": 0.592
+    },
+    {
+      "source": "adam-sandler",
+      "target": "jeff-dunham",
+      "weight": 0.581
+    },
+    {
+      "source": "adam-sandler",
+      "target": "brian-posehn",
+      "weight": 0.529
+    },
+    {
+      "source": "adam-sandler",
+      "target": "pablo-francisco",
+      "weight": 0.542
+    },
+    {
+      "source": "adam-sandler",
+      "target": "eddie-izzard",
+      "weight": 0.478
+    },
+    {
+      "source": "adam-sandler",
+      "target": "chelsea-peretti",
+      "weight": 0.465
+    },
+    {
+      "source": "adam-sandler",
+      "target": "earthquake",
+      "weight": 0.914
+    },
+    {
+      "source": "adam-sandler",
+      "target": "christina-pazsitzky",
+      "weight": 0.914
+    },
+    {
+      "source": "adam-sandler",
+      "target": "nikki-glaser",
+      "weight": 0.912
+    },
+    {
+      "source": "jeff-dunham",
+      "target": "pablo-francisco",
+      "weight": 0.842
+    },
+    {
+      "source": "jeff-dunham",
+      "target": "eddie-izzard",
+      "weight": 0.829
+    },
+    {
+      "source": "brian-posehn",
+      "target": "craig-ferguson",
+      "weight": 0.696
+    },
+    {
+      "source": "pablo-francisco",
+      "target": "michelle-wolf",
+      "weight": 0.883
+    },
+    {
+      "source": "eddie-izzard",
+      "target": "hannibal-buress",
+      "weight": 0.561
+    },
+    {
+      "source": "chelsea-peretti",
+      "target": "nikki-glaser",
+      "weight": 0.883
+    },
+    {
+      "source": "andrew-schulz",
+      "target": "andrew-santino",
+      "weight": 0.641
+    },
+    {
+      "source": "andrew-schulz",
+      "target": "michael-che",
+      "weight": 0.94
+    },
+    {
+      "source": "andrew-schulz",
+      "target": "big-jay-oakerson",
+      "weight": 0.715
+    },
+    {
+      "source": "andrew-schulz",
+      "target": "nate-jackson",
+      "weight": 0.689
+    },
+    {
+      "source": "andrew-santino",
+      "target": "jim-jefferies",
+      "weight": 0.596
+    },
+    {
+      "source": "andrew-santino",
+      "target": "patrice-o-neal",
+      "weight": 0.642
+    },
+    {
+      "source": "andrew-santino",
+      "target": "ali-wong",
+      "weight": 0.609
+    },
+    {
+      "source": "andrew-santino",
+      "target": "big-jay-oakerson",
+      "weight": 0.662
+    },
+    {
+      "source": "andrew-santino",
+      "target": "nate-jackson",
+      "weight": 0.664
+    },
+    {
+      "source": "andrew-santino",
+      "target": "earthquake",
+      "weight": 0.85
+    },
+    {
+      "source": "michael-che",
+      "target": "big-jay-oakerson",
+      "weight": 0.689
+    },
+    {
+      "source": "michael-che",
+      "target": "deon-cole",
+      "weight": 0.599
+    },
+    {
+      "source": "michael-che",
+      "target": "patrice-o-neal",
+      "weight": 0.648
+    },
+    {
+      "source": "michael-che",
+      "target": "nikki-glaser",
+      "weight": 0.613
+    },
+    {
+      "source": "kathleen-madigan",
+      "target": "ellen-degeneres",
+      "weight": 0.621
+    },
+    {
+      "source": "kathleen-madigan",
+      "target": "jen-kirkman",
+      "weight": 0.568
+    },
+    {
+      "source": "kathleen-madigan",
+      "target": "nate-bargatze",
+      "weight": 0.649
+    },
+    {
+      "source": "kathleen-madigan",
+      "target": "jim-gaffigan",
+      "weight": 0.608
+    },
+    {
+      "source": "kathleen-madigan",
+      "target": "tig-notaro",
+      "weight": 0.587
+    },
+    {
+      "source": "kathleen-madigan",
+      "target": "jeff-foxworthy",
+      "weight": 0.862
+    },
+    {
+      "source": "jen-kirkman",
+      "target": "john-mulaney",
+      "weight": 0.591
+    },
+    {
+      "source": "jen-kirkman",
+      "target": "billy-gardell",
+      "weight": 1.0
+    },
+    {
+      "source": "ellen-degeneres",
+      "target": "billy-gardell",
+      "weight": 0.696
+    },
+    {
+      "source": "ellen-degeneres",
+      "target": "dusty-slay",
+      "weight": 0.602
+    },
+    {
+      "source": "ellen-degeneres",
+      "target": "jim-gaffigan",
+      "weight": 0.692
+    },
+    {
+      "source": "ellen-degeneres",
+      "target": "nate-bargatze",
+      "weight": 0.643
+    },
+    {
+      "source": "ellen-degeneres",
+      "target": "ryan-hamilton",
+      "weight": 0.655
+    },
+    {
+      "source": "ellen-degeneres",
+      "target": "tig-notaro",
+      "weight": 0.549
+    },
+    {
+      "source": "ramy-youssef",
+      "target": "beth-stelling",
+      "weight": 0.667
+    },
+    {
+      "source": "ramy-youssef",
+      "target": "kevin-bridges",
+      "weight": 0.596
+    },
+    {
+      "source": "ramy-youssef",
+      "target": "john-mulaney",
+      "weight": 0.548
+    },
+    {
+      "source": "ramy-youssef",
+      "target": "craig-ferguson",
+      "weight": 0.914
+    },
+    {
+      "source": "ali-wong",
+      "target": "earthquake",
+      "weight": 0.942
+    },
+    {
+      "source": "ali-wong",
+      "target": "jim-jefferies",
+      "weight": 0.607
+    },
+    {
+      "source": "ali-wong",
+      "target": "dave-chappelle",
+      "weight": 0.57
+    },
+    {
+      "source": "ali-wong",
+      "target": "eddie-murphy",
+      "weight": 0.592
+    },
+    {
+      "source": "ali-wong",
+      "target": "christina-pazsitzky",
+      "weight": 0.942
+    },
+    {
+      "source": "ali-wong",
+      "target": "bert-kreischer",
+      "weight": 0.604
+    },
+    {
+      "source": "ali-wong",
+      "target": "deon-cole",
+      "weight": 0.576
+    },
+    {
+      "source": "ali-wong",
+      "target": "ken-jeong",
+      "weight": 0.617
+    },
+    {
+      "source": "ali-wong",
+      "target": "ron-white",
+      "weight": 0.585
+    },
+    {
+      "source": "earthquake",
+      "target": "christina-pazsitzky",
+      "weight": 1.0
+    },
+    {
+      "source": "earthquake",
+      "target": "deon-cole",
+      "weight": 0.605
+    },
+    {
+      "source": "earthquake",
+      "target": "jim-jefferies",
+      "weight": 0.683
+    },
+    {
+      "source": "earthquake",
+      "target": "dave-chappelle",
+      "weight": 0.914
+    },
+    {
+      "source": "earthquake",
+      "target": "bill-burr",
+      "weight": 0.586
+    },
+    {
+      "source": "earthquake",
+      "target": "ron-white",
+      "weight": 0.607
+    },
+    {
+      "source": "earthquake",
+      "target": "dan-soder",
+      "weight": 0.942
+    },
+    {
+      "source": "jim-jefferies",
+      "target": "bill-burr",
+      "weight": 0.531
+    },
+    {
+      "source": "jim-jefferies",
+      "target": "christina-pazsitzky",
+      "weight": 0.676
+    },
+    {
+      "source": "jim-jefferies",
+      "target": "dave-chappelle",
+      "weight": 0.598
+    },
+    {
+      "source": "jim-jefferies",
+      "target": "doug-stanhope",
+      "weight": 0.892
+    },
+    {
+      "source": "jim-jefferies",
+      "target": "tom-segura",
+      "weight": 1.0
+    },
+    {
+      "source": "jim-jefferies",
+      "target": "bill-hicks",
+      "weight": 0.598
+    },
+    {
+      "source": "jim-jefferies",
+      "target": "patrice-o-neal",
+      "weight": 0.632
+    },
+    {
+      "source": "jim-jefferies",
+      "target": "ron-white",
+      "weight": 0.552
+    },
+    {
+      "source": "dave-chappelle",
+      "target": "christina-pazsitzky",
+      "weight": 0.914
+    },
+    {
+      "source": "dave-chappelle",
+      "target": "ricky-gervais",
+      "weight": 0.636
+    },
+    {
+      "source": "dave-chappelle",
+      "target": "ron-white",
+      "weight": 0.618
+    },
+    {
+      "source": "dave-chappelle",
+      "target": "tom-segura",
+      "weight": 0.593
+    },
+    {
+      "source": "dave-chappelle",
+      "target": "patrice-o-neal",
+      "weight": 0.585
+    },
+    {
+      "source": "eddie-murphy",
+      "target": "bert-kreischer",
+      "weight": 0.596
+    },
+    {
+      "source": "eddie-murphy",
+      "target": "ken-jeong",
+      "weight": 0.627
+    },
+    {
+      "source": "christina-pazsitzky",
+      "target": "bill-burr",
+      "weight": 0.594
+    },
+    {
+      "source": "christina-pazsitzky",
+      "target": "tom-segura",
+      "weight": 0.626
+    },
+    {
+      "source": "christina-pazsitzky",
+      "target": "dan-soder",
+      "weight": 0.942
+    },
+    {
+      "source": "beth-stelling",
+      "target": "kevin-bridges",
+      "weight": 0.899
+    },
+    {
+      "source": "beth-stelling",
+      "target": "katherine-ryan",
+      "weight": 0.568
+    },
+    {
+      "source": "beth-stelling",
+      "target": "taylor-tomlinson",
+      "weight": 0.564
+    },
+    {
+      "source": "kevin-bridges",
+      "target": "taylor-tomlinson",
+      "weight": 0.588
+    },
+    {
+      "source": "d-l-hughley",
+      "target": "bill-hicks",
+      "weight": 0.656
+    },
+    {
+      "source": "d-l-hughley",
+      "target": "patrice-o-neal",
+      "weight": 0.942
+    },
+    {
+      "source": "d-l-hughley",
+      "target": "katt-williams",
+      "weight": 0.871
+    },
+    {
+      "source": "patrice-o-neal",
+      "target": "deon-cole",
+      "weight": 0.914
+    },
+    {
+      "source": "patrice-o-neal",
+      "target": "tom-segura",
+      "weight": 0.609
+    },
+    {
+      "source": "patrice-o-neal",
+      "target": "bill-hicks",
+      "weight": 0.942
+    },
+    {
+      "source": "nikki-glaser",
+      "target": "taylor-tomlinson",
+      "weight": 0.55
+    },
+    {
+      "source": "nikki-glaser",
+      "target": "bert-kreischer",
+      "weight": 0.914
+    },
+    {
+      "source": "nikki-glaser",
+      "target": "ricky-gervais",
+      "weight": 0.914
+    },
+    {
+      "source": "ryan-hamilton",
+      "target": "dusty-slay",
+      "weight": 0.892
+    },
+    {
+      "source": "ryan-hamilton",
+      "target": "jim-gaffigan",
+      "weight": 0.699
+    },
+    {
+      "source": "ryan-hamilton",
+      "target": "nate-bargatze",
+      "weight": 0.628
+    },
+    {
+      "source": "hannibal-buress",
+      "target": "tig-notaro",
+      "weight": 0.619
+    },
+    {
+      "source": "tom-segura",
+      "target": "bert-kreischer",
+      "weight": 0.914
+    },
+    {
+      "source": "tom-segura",
+      "target": "dan-soder",
+      "weight": 0.565
+    },
+    {
+      "source": "tom-segura",
+      "target": "doug-stanhope",
+      "weight": 0.892
+    },
+    {
+      "source": "tom-segura",
+      "target": "ricky-gervais",
+      "weight": 0.604
+    },
+    {
+      "source": "tom-segura",
+      "target": "ron-white",
+      "weight": 0.813
+    },
+    {
+      "source": "bill-hicks",
+      "target": "bill-burr",
+      "weight": 0.565
+    },
+    {
+      "source": "bill-hicks",
+      "target": "doug-stanhope",
+      "weight": 0.64
+    },
+    {
+      "source": "bill-hicks",
+      "target": "katherine-ryan",
+      "weight": 0.53
+    },
+    {
+      "source": "katherine-ryan",
+      "target": "bill-burr",
+      "weight": 0.631
+    },
+    {
+      "source": "katherine-ryan",
+      "target": "nate-jackson",
+      "weight": 0.856
+    },
+    {
+      "source": "bill-burr",
+      "target": "doug-stanhope",
+      "weight": 0.565
+    },
+    {
+      "source": "taylor-tomlinson",
+      "target": "john-mulaney",
+      "weight": 0.551
+    },
+    {
+      "source": "taylor-tomlinson",
+      "target": "seth-meyers",
+      "weight": 0.892
+    },
+    {
+      "source": "michelle-wolf",
+      "target": "jeff-ross",
+      "weight": 0.549
+    },
+    {
+      "source": "bert-kreischer",
+      "target": "dan-soder",
+      "weight": 0.636
+    },
+    {
+      "source": "big-jay-oakerson",
+      "target": "nate-jackson",
+      "weight": 0.768
+    },
+    {
+      "source": "big-jay-oakerson",
+      "target": "jeff-ross",
+      "weight": 0.647
+    },
+    {
+      "source": "doug-stanhope",
+      "target": "ron-white",
+      "weight": 0.829
+    },
+    {
+      "source": "dusty-slay",
+      "target": "nate-bargatze",
+      "weight": 0.811
+    },
+    {
+      "source": "dusty-slay",
+      "target": "jim-gaffigan",
+      "weight": 0.692
+    },
+    {
+      "source": "dusty-slay",
+      "target": "seth-meyers",
+      "weight": 0.605
+    },
+    {
+      "source": "billy-gardell",
+      "target": "jim-gaffigan",
+      "weight": 0.766
+    },
+    {
+      "source": "billy-gardell",
+      "target": "seth-meyers",
+      "weight": 0.726
+    },
+    {
+      "source": "billy-gardell",
+      "target": "jeff-foxworthy",
+      "weight": 0.681
+    },
+    {
+      "source": "jim-gaffigan",
+      "target": "jeff-foxworthy",
+      "weight": 0.674
+    },
+    {
+      "source": "jim-gaffigan",
+      "target": "nate-bargatze",
+      "weight": 0.705
+    },
+    {
+      "source": "jim-gaffigan",
+      "target": "michael-mcintyre",
+      "weight": 0.892
+    },
+    {
+      "source": "jim-gaffigan",
+      "target": "seth-meyers",
+      "weight": 0.634
+    },
+    {
+      "source": "seth-meyers",
+      "target": "jeff-foxworthy",
+      "weight": 0.639
+    },
+    {
+      "source": "jeff-foxworthy",
+      "target": "michael-mcintyre",
+      "weight": 0.687
+    },
+    {
+      "source": "john-mulaney",
+      "target": "craig-ferguson",
+      "weight": 0.558
+    },
+    {
+      "source": "tig-notaro",
+      "target": "nate-bargatze",
+      "weight": 0.856
+    }
+  ],
+  "clusters": [
+    {
+      "id": 0,
+      "label": "loose / witty",
+      "color": "#ef4444",
+      "size": 14
+    },
+    {
+      "id": 1,
+      "label": "loose / raw",
+      "color": "#6366f1",
+      "size": 23
+    },
+    {
+      "id": 2,
+      "label": "loose / witty",
+      "color": "#22c55e",
+      "size": 6
+    },
+    {
+      "id": 3,
+      "label": "witty / raw",
+      "color": "#f59e0b",
+      "size": 12
+    },
+    {
+      "id": 4,
+      "label": "loose / charming",
+      "color": "#ec4899",
+      "size": 1
+    },
+    {
+      "id": 5,
+      "label": "witty / charming",
+      "color": "#06b6d4",
+      "size": 0
+    }
+  ]
+}

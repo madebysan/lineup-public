@@ -1,0 +1,116 @@
+{
+  "name": "Andrew Schulz",
+  "slug": "andrew-schulz",
+  "primary_category": "standup",
+  "mood_tags": [
+    "raw",
+    "witty",
+    "intimate",
+    "rewatchable",
+    "edgy",
+    "unhinged",
+    "dark humor"
+  ],
+  "persona": [
+    "confrontational",
+    "abrasive",
+    "vulgar",
+    "charming"
+  ],
+  "delivery": [
+    "high-energy",
+    "fast",
+    "riff-heavy"
+  ],
+  "edge": "mainstream-edgy",
+  "first_year": 2022,
+  "last_year": 2025,
+  "active_years_label": "2022–2025",
+  "style_description": "Andrew Schulz delivers high-energy, unapologetic stand-up with a heavy emphasis on crowd work. His material dives into taboo topics like race and gender with a confrontational yet playful edge. Recent special LIFE shows a more personal, intimate side while maintaining his raw comedic voice.",
+  "topics": [
+    "politics and Trump-era culture",
+    "race and racial stereotypes",
+    "abortion and gender politics",
+    "sex, birth control, and male and female dynamics",
+    "true-crime and serial killers",
+    "audience couples"
+  ],
+  "similar": [
+    {
+      "name": "Michael Che",
+      "slug": "michael-che",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "charming",
+        "confrontational",
+        "vulgar",
+        "fast",
+        "riff-heavy"
+      ],
+      "score": 0.653
+    },
+    {
+      "name": "Andrew Santino",
+      "slug": "andrew-santino",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "charming",
+        "confrontational",
+        "vulgar",
+        "high-energy"
+      ],
+      "score": 0.641
+    },
+    {
+      "name": "Patrice O'Neal",
+      "slug": "patrice-o-neal",
+      "shared_mood_tags": [
+        "taboo-heavy",
+        "abrasive",
+        "charming",
+        "confrontational",
+        "vulgar",
+        "riff-heavy"
+      ],
+      "score": 0.619
+    },
+    {
+      "name": "Matt Rife",
+      "slug": "matt-rife",
+      "shared_mood_tags": [
+        "charming",
+        "confrontational",
+        "vulgar",
+        "high-energy",
+        "riff-heavy",
+        "bit-driven"
+      ],
+      "score": 0.598
+    }
+  ],
+  "joke_mechanics": {
+    "dominant_types": [
+      "crowd-work",
+      "shock / taboo",
+      "rant / escalation",
+      "observational"
+    ],
+    "act_out_density": "moderate",
+    "callback_use": "moderate",
+    "crowd_work_ratio": "high",
+    "profanity_rate": "very high"
+  },
+  "videos": [
+    {
+      "key": "03LyjOA3ztM",
+      "name": "Andrew Schulz: LIFE — Trailer",
+      "kind": "trailer"
+    },
+    {
+      "key": "rCZkp023MdY",
+      "name": "Andrew Schulz - INFAMOUS (2022) FULL SPECIAL",
+      "kind": "clip"
+    }
+  ]
+}
