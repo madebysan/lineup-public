@@ -5,7 +5,7 @@ const toneTags = new Set(['taboo-heavy', 'mainstream-edgy', 'soft-to-medium', 'd
 
 export function SimilarSection({ comedian, bySlug, onSelectComedian }) {
   const [expanded, setExpanded] = useState(false)
-  const edges = comedian.similar?.length ? comedian.similar.slice(0, 8)
+  const edges = comedian.similar?.length ? comedian.similar
     : (comedian.related || []).slice(0, 6).map(item => ({
       slug: item.entity_id, name: item.display_name, reason: item.reason,
     }))

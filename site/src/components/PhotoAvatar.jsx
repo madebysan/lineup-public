@@ -43,7 +43,7 @@ export default function PhotoAvatar({
   if (stage === 0) {
     return (
       <img
-        src={`https://comedylineup.santiagoalonso.com/photos/${slug}.jpg`}
+        src={slug === 'shapel-lacey' ? '/photos/shapel-lacey.svg' : `https://comedylineup.santiagoalonso.com/photos/${slug}.jpg`}
         alt={name}
         width={size}
         height={size}

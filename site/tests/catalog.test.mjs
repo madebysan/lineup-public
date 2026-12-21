@@ -9,7 +9,8 @@ const graph = json('graph')
 const ids = new Set(index.map(row => row.slug))
 
 test('directory rows and recommendations resolve to profiles', () => {
-  assert.ok(ids.size > 0)
+  assert.equal(ids.size, 383)
+  assert.equal(index.reduce((sum, person) => sum + person.similar.length, 0), 3152)
   assert.equal(ids.size, index.length)
   for (const row of index) {
     assert.match(row.slug, /^[a-z0-9-]+$/)
@@ -19,9 +20,16 @@ test('directory rows and recommendations resolve to profiles', () => {
     for (const other of profile.similar) assert.ok(ids.has(other.slug))
   }
 })
-test('the sample graph is self-consistent and references hosted images', () => {
+test('the complete graph is self-consistent and references hosted images', () => {
+  assert.equal(graph.links.length, 2417)
+  assert.equal(graph.clusters.length, 6)
   assert.deepEqual(new Set(graph.nodes.map(n => n.id)), ids)
   for (const n of graph.nodes) {
+    if (n.id === 'shapel-lacey') {
+      assert.equal(n.img, '/photos/shapel-lacey.svg')
+      assert.ok(read('public' + n.img).includes('>SL<'))
+      continue
+    }
     const url = new URL(n.img)
     assert.equal(url.origin,'https://comedylineup.santiagoalonso.com')
     assert.equal(url.pathname, '/photos/' + n.id + '.jpg')
