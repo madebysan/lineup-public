@@ -1,5 +1,5 @@
 import { useMemo } from 'react'
-
+import { searchFold } from '../lib/catalogText.js'
 
 function browseSearchText(comedian) {
   if (comedian.search_text) return comedian.search_text
@@ -25,7 +25,7 @@ function browseTagText(comedian) {
 }
 
 function graphSearchText(comedian) {
-  return [
+  return searchFold([
     comedian.name,
     comedian.style_description,
     comedian.style_summary,
@@ -35,8 +35,7 @@ function graphSearchText(comedian) {
     ...(comedian.mood_tags || []),
   ]
     .filter(Boolean)
-    .join(' ')
-    .toLowerCase()
+    .join(' '))
 }
 
 function matchesBrowseFilters(comedian, filters) {
@@ -58,7 +57,7 @@ function matchesBrowseFilters(comedian, filters) {
 
 function matchesGraphFilters(comedian, filters) {
   if (!comedian) return false
-  const normalizedQuery = filters.query.trim().toLowerCase()
+  const normalizedQuery = searchFold(filters.query).trim()
   if (filters.category !== 'all' && comedian.primary_category !== filters.category) return false
   if (filters.tag && !browseTagText(comedian).includes(filters.tag.toLowerCase())) return false
   if (filters.mood && !(comedian.mood_tags || []).includes(filters.mood)) return false
@@ -91,13 +90,16 @@ export function useCatalogFilters({
 
     if (mode === 'graph') {
       const matches = comedians.filter((comedian) => matchesGraphFilters(comedian, filters))
-      const normalizedQuery = query.trim().toLowerCase()
+      const normalizedQuery = searchFold(query).trim()
       if (!normalizedQuery) return matches
       // Name matches first, so "bill" lists Billy Gardell before bios that mention bills.
-      const nameMatches = matches.filter((comedian) => String(comedian.name || '').toLowerCase().includes(normalizedQuery))
-      if (!nameMatches.length) return matches
-      const nameMatchSet = new Set(nameMatches)
-      return [...nameMatches, ...matches.filter((comedian) => !nameMatchSet.has(comedian))]
+      // Names spelled exactly as typed lead, so "D.L." still starts with D.L. Hughley.
+      const typedQuery = query.trim().toLowerCase()
+      const rank = ({ name }) => {
+        if (String(name || '').toLowerCase().includes(typedQuery)) return 0
+        return searchFold(name).includes(normalizedQuery) ? 1 : 2
+      }
+      return [0, 1, 2].flatMap((level) => matches.filter((comedian) => rank(comedian) === level))
     }
 
     return comedians.filter((comedian) => matchesBrowseFilters(comedian, filters))
