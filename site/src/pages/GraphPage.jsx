@@ -1,8 +1,9 @@
 import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
-import { useSearchParams } from 'react-router-dom'
+import { useLocation, useNavigationType, useSearchParams } from 'react-router-dom'
 import { Network, Orbit, RotateCcw, SearchX } from 'lucide-react'
 import ConnectionMap from '../components/ConnectionMap'
 import LineupBar from '../components/LineupBar'
+import LoadBoundary from '../components/LoadBoundary'
 import ProfileView from '../components/ProfileView'
 import PhotoAvatar from '../components/PhotoAvatar'
 import DirectoryFiltersSheet from '../components/DirectoryFiltersSheet'
@@ -20,6 +21,7 @@ import {
 import { useCatalogFilters } from '../hooks/useCatalogFilters'
 import { useDirectoryReturn } from '../hooks/useDirectoryReturn'
 import { useSelectedComedian } from '../hooks/useSelectedComedian'
+import { reloadWhenOnline } from '../lib/reloadPage'
 
 const DEFAULT_MAP_ZOOM_FACTOR = 1.2
 const DEFAULT_GRAPH_SORT = 'featured'
@@ -128,8 +130,20 @@ function ComedianListRow({ comedian, tasteScore, onHover, onSelect }) {
   )
 }
 
+function MapError({ onRetry }) {
+  return (
+    <>
+      <p>Couldn’t load the map. You can still use the directory.</p>
+      <button type="button" onClick={onRetry}>Retry map</button>
+    </>
+  )
+}
+
 export default function GraphPage() {
   const [searchParams, setSearchParams] = useSearchParams()
+  const location = useLocation()
+  const navigationType = useNavigationType()
+  const seenLocation = useRef(location.key)
   const selectedParam = searchParams.get('c') || ''
   const [comedians, setComedians] = useState([])
   const [graph, setGraph] = useState(null)
@@ -307,13 +321,27 @@ export default function GraphPage() {
     return next
   }, [activeCluster, activeMood, categoryFilter, query, selected, sortMode, tagFilter])
 
-  useEffect(() => {
+  // Before paint, so a tag click never flashes the unfiltered list.
+  useLayoutEffect(() => {
     if (dataStatus !== 'ready') return
     if (selected !== selectedParam) return
     const next = buildSearchParams()
+    const arrived = seenLocation.current !== location.key && navigationType !== 'REPLACE'
+    seenLocation.current = location.key
     if (next.toString() === searchParams.toString()) return
+    // A new address (tag, quick pick, logo, Back) sets the filters. This page's own
+    // writes are all REPLACE and may lag behind typing, so they never do.
+    if (arrived) {
+      setQuery(searchParams.get('q') || '')
+      setCategoryFilter(searchParams.get('category') || 'all')
+      setTagFilter(searchParams.get('tag') || '')
+      setActiveMood(searchParams.get('mood') || '')
+      setActiveCluster(searchParams.get('cluster') || '')
+      setSortMode(readGraphSortMode(searchParams.get('sort')))
+      return
+    }
     setSearchParams(next, { replace: true })
-  }, [buildSearchParams, dataStatus, searchParams, selected, selectedParam, setSearchParams])
+  }, [buildSearchParams, dataStatus, location.key, navigationType, searchParams, selected, selectedParam, setSearchParams])
 
   const { profileState, closeToDirectory } = useDirectoryReturn({
     selected, ready: dataStatus === 'ready', compact: isCompactGraphLayout, panelRef: panelBodyRef,
@@ -409,13 +437,7 @@ export default function GraphPage() {
   function filterByTag(tag) {
     const nextMood = MOOD_FILTERS.includes(tag) ? tag : ''
     const nextTag = nextMood ? '' : tag
-    clearSelectedComedian()
     setHover(null)
-    setQuery('')
-    setCategoryFilter('all')
-    setTagFilter(nextTag)
-    setActiveMood(nextMood)
-    setActiveCluster('')
     setSearchParams(buildSearchParams({
       selectedSlug: '',
       queryValue: '',
@@ -431,13 +453,7 @@ export default function GraphPage() {
       ? { ...DEFAULT_TASTE_TARGET, ...recipe.taste }
       : DEFAULT_TASTE_TARGET
 
-    clearSelectedComedian()
     setHover(null)
-    setQuery('')
-    setCategoryFilter(recipe.category || 'all')
-    setTagFilter(recipe.tag || '')
-    setActiveMood(recipe.mood || '')
-    setActiveCluster('')
     setTasteTarget(nextTasteTarget)
     setSearchParams(buildSearchParams({
       selectedSlug: '',
@@ -630,32 +646,35 @@ export default function GraphPage() {
             {!fullMap ? (
               <ConnectionMap people={comedians} centerSlug={centerSlug} selected={selected} onSelect={selectNode} />
             ) : graph ? (
-              <Suspense fallback={null}>
-                <D3ForceCanvas
-                  width={dims.width}
-                  height={dims.height}
-                  nodes={graphData.nodes}
-                  links={graphData.links}
-                  selectedId={selected}
-                  focusId={focus}
-                  hasGraphFilter={hasGraphFilter}
-                  visibleNodeIds={graphFilteredSlugs}
-                  fitRequest={fitRequest}
-                  onNodeHover={selected ? undefined : hoverNode}
-                  onNodeSelect={(slug) => selectNode(slug)}
-                  onBackgroundClick={clearSelection}
-                />
-              </Suspense>
+              <LoadBoundary fallback={(
+                <div className="catalog-message map-message" role="status">
+                  <MapError onRetry={reloadWhenOnline} />
+                </div>
+              )}>
+                <Suspense fallback={null}>
+                  <D3ForceCanvas
+                    width={dims.width}
+                    height={dims.height}
+                    nodes={graphData.nodes}
+                    links={graphData.links}
+                    selectedId={selected}
+                    focusId={focus}
+                    hasGraphFilter={hasGraphFilter}
+                    visibleNodeIds={graphFilteredSlugs}
+                    fitRequest={fitRequest}
+                    onNodeHover={selected ? undefined : hoverNode}
+                    onNodeSelect={(slug) => selectNode(slug)}
+                    onBackgroundClick={clearSelection}
+                  />
+                </Suspense>
+              </LoadBoundary>
             ) : (
               <div className="catalog-message map-message" role="status">
                 {graphError ? (
-                  <>
-                    <p>Couldn’t load the map. You can still use the directory.</p>
-                    <button type="button" onClick={() => {
-                      setGraphError(false)
-                      setGraphAttempt((value) => value + 1)
-                    }}>Retry map</button>
-                  </>
+                  <MapError onRetry={() => {
+                    setGraphError(false)
+                    setGraphAttempt((value) => value + 1)
+                  }} />
                 ) : <span className="lineup-loading-state">Loading the map…</span>}
               </div>
             )}
